@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1.12. </b> "
 ---
 
-# Week 12 Worklog
-
 **Reporting period:** 17 Dec 2026 – 20 Dec 2026  
 **Progress status:** `Planned — final period has not started as of 13 Dec 2026`
 

@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1.3. </b> "
 ---
 
-# Nhật ký công việc Tuần 3
-
 **Kỳ báo cáo:** 15/10/2026 – 21/10/2026  
 **Trạng thái tiến độ:** `Design artifacts present; weekly allocation reconstructed`
 

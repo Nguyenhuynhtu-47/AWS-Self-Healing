@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1.10. </b> "
 ---
 
-# Nhật ký công việc Tuần 10
-
 **Kỳ báo cáo:** 03/12/2026 – 09/12/2026  
 **Trạng thái tiến độ:** `Partially completed; readiness work and exact task timing require distinction`
 

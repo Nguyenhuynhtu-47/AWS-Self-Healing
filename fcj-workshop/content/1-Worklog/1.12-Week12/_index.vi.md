@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1.12. </b> "
 ---
 
-# Nhật ký công việc Tuần 12
-
 **Kỳ báo cáo:** 17/12/2026 – 20/12/2026  
 **Trạng thái tiến độ:** `Planned — final period has not started as of 13 Dec 2026`
 

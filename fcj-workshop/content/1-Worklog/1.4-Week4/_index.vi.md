@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1.4. </b> "
 ---
 
-# Nhật ký công việc Tuần 4
-
 **Kỳ báo cáo:** 22/10/2026 – 28/10/2026  
 **Trạng thái tiến độ:** `Infrastructure design implemented in repository; week allocation reconstructed`
 

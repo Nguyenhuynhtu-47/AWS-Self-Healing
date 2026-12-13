@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1.8. </b> "
 ---
 
-# Week 8 Worklog
-
 **Reporting period:** 19 Nov 2026 – 25 Nov 2026  
 **Progress status:** `Patch and GitHub safeguards implemented; review remains human-owned`
 

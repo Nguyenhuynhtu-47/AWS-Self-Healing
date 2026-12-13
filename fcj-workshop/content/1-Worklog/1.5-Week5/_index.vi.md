@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1.5. </b> "
 ---
 
-# Nhật ký công việc Tuần 5
-
 **Kỳ báo cáo:** 29/10/2026 – 04/11/2026  
 **Trạng thái tiến độ:** `Core application source implemented; exact week allocation reconstructed`
 

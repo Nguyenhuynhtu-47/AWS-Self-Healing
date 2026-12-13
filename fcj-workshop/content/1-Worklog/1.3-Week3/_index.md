@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1.3. </b> "
 ---
 
-# Week 3 Worklog
-
 **Reporting period:** 15 Oct 2026 – 21 Oct 2026  
 **Progress status:** `Design artifacts present; weekly allocation reconstructed`
 

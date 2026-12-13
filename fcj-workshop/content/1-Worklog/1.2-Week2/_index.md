@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1.2. </b> "
 ---
 
-# Week 2 Worklog
-
 **Reporting period:** 08 Oct 2026 – 14 Oct 2026  
 **Progress status:** `Architecture documented; weekly allocation reconstructed`
 

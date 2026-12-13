@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1.6. </b> "
 ---
 
-# Nhật ký công việc Tuần 6
-
 **Kỳ báo cáo:** 05/11/2026 – 11/11/2026  
 **Trạng thái tiến độ:** `Event/coordination controls implemented; offline verification reported at later checkpoints`
 

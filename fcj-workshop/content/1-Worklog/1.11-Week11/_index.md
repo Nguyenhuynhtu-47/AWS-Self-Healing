@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1.11. </b> "
 ---
 
-# Week 11 Worklog
-
 **Reporting period:** 10 Dec 2026 – 16 Dec 2026  
 **Progress status:** `Partially completed; offline checks reported and live outcome reported in handover`
 

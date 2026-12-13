@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1.9. </b> "
 ---
 
-# Nhật ký công việc Tuần 9
-
 **Kỳ báo cáo:** 26/11/2026 – 02/12/2026  
 **Trạng thái tiến độ:** `Reliability/security improvements implemented and tested offline at later checkpoints`
 

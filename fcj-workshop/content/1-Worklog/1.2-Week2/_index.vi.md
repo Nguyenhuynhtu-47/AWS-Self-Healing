@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1.2. </b> "
 ---
 
-# Nhật ký công việc Tuần 2
-
 **Kỳ báo cáo:** 08/10/2026 – 14/10/2026  
 **Trạng thái tiến độ:** `Architecture documented; weekly allocation reconstructed`
 

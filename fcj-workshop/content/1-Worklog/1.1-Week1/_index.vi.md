@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1.1. </b> "
 ---
 
-# Nhật ký công việc Tuần 1
-
 **Kỳ báo cáo:** 01/10/2026 – 07/10/2026  
 **Trạng thái tiến độ:** `Project scope documented; week placement reconstructed`
 

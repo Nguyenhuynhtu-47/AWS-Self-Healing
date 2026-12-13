@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1.4. </b> "
 ---
 
-# Week 4 Worklog
-
 **Reporting period:** 22 Oct 2026 – 28 Oct 2026  
 **Progress status:** `Infrastructure design implemented in repository; week allocation reconstructed`
 

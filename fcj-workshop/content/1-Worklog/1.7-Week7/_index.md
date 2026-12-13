@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1.7. </b> "
 ---
 
-# Week 7 Worklog
-
 **Reporting period:** 12 Nov 2026 – 18 Nov 2026  
 **Progress status:** `Evidence and model controls implemented; deployment state is separately reported`
 

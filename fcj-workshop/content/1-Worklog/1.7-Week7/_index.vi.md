@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1.7. </b> "
 ---
 
-# Nhật ký công việc Tuần 7
-
 **Kỳ báo cáo:** 12/11/2026 – 18/11/2026  
 **Trạng thái tiến độ:** `Evidence and model controls implemented; deployment state is separately reported`
 

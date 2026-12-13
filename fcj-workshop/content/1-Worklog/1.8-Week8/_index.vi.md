@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1.8. </b> "
 ---
 
-# Nhật ký công việc Tuần 8
-
 **Kỳ báo cáo:** 19/11/2026 – 25/11/2026  
 **Trạng thái tiến độ:** `Patch and GitHub safeguards implemented; review remains human-owned`
 

@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1.1. </b> "
 ---
 
-# Week 1 Worklog
-
 **Reporting period:** 01 Oct 2026 – 07 Oct 2026  
 **Progress status:** `Project scope documented; week placement reconstructed`
 

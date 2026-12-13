@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1.11. </b> "
 ---
 
-# Nhật ký công việc Tuần 11
-
 **Kỳ báo cáo:** 10/12/2026 – 16/12/2026  
 **Trạng thái tiến độ:** `Partially completed; offline checks reported and live outcome reported in handover`
 
