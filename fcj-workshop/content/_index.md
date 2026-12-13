@@ -15,8 +15,6 @@ AWS Self-Healing is an event-driven serverless project on AWS (`us-east-1`). It 
 
 ### Student Information
 
-<img src="/images/minhdanh.jpg" alt="Profile photo of Chau Võ Minh Danh" width="144">
-
 | Field | Information |
 |---|---|
 | Full Name | Chau Võ Minh Danh |
@@ -28,7 +26,9 @@ AWS Self-Healing is an event-driven serverless project on AWS (`us-east-1`). It 
 | Internship Position | Workforce Bootcamp - First Cloud AI Journey |
 | Internship Duration | 01 October 2026 – 20 December 2026 |
 
-### Report & Workshop Sections
+<img src="/images/minhdanh.jpg" alt="Profile photo of Chau Võ Minh Danh" width="144">
+
+### Report Content
 
 1. [Worklog](1-worklog/)
 2. [Proposal](2-proposal/)

@@ -15,8 +15,6 @@ AWS Self-Healing là dự án serverless hướng sự kiện trên AWS (`us-eas
 
 ### Thông tin sinh viên
 
-<img src="/images/minhdanh.jpg" alt="Ảnh chân dung Chau Võ Minh Danh" width="144">
-
 | Thông tin | Nội dung |
 |---|---|
 | Họ và tên | Chau Võ Minh Danh |
@@ -28,7 +26,9 @@ AWS Self-Healing là dự án serverless hướng sự kiện trên AWS (`us-eas
 | Vị trí thực tập | Workforce Bootcamp - First Cloud AI Journey |
 | Thời gian thực tập | 01/10/2026 – 20/12/2026 |
 
-### Mục lục báo cáo & Workshop
+<img src="/images/minhdanh.jpg" alt="Ảnh chân dung Chau Võ Minh Danh" width="144">
+
+### Nội dung báo cáo
 
 1. [Nhật ký công việc (Worklog)](1-worklog/)
 2. [Bản đề xuất (Proposal)](2-proposal/)
