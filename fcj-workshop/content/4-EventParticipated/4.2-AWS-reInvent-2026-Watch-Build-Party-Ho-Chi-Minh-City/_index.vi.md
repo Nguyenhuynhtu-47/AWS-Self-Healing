@@ -14,6 +14,13 @@ pre: " <b> 4.2. </b> "
 
 Sự kiện kết hợp phần theo dõi nhanh các session về Kiro tại AWS re:Invent 2026 với thử thách xây dựng sản phẩm trong thời gian giới hạn. Người tham dự được giới thiệu về Kiro và AI-SDLC, sau đó là thử thách xây dựng cửa hàng thiết bị tân trang full-stack trong mini-hackathon 90 phút, tiếp nối bằng Lucky Spin, trao giải và bế mạc.
 
+
+
+<figure>
+  <img src="/images/4-events/event2-1.jpg" alt="Photo from sự kiện AWS re:Invent Watch & Build Party ở Thành phố Hồ Chí Minh." loading="lazy" style="max-width:100%;height:auto;">
+  <figcaption>Ảnh tại sự kiện AWS re:Invent Watch & Build Party ở Thành phố Hồ Chí Minh.</figcaption>
+</figure>
+
 ## Đề bài và evidence từ repository
 
 Đề bài của ban tổ chức yêu cầu xây dựng cửa hàng trực tuyến bán laptop, điện thoại và máy tính bảng đã qua tân trang. Phạm vi bắt buộc gồm duyệt và lọc sản phẩm, trang chi tiết, giỏ hàng và checkout, cùng chức năng quản trị cơ bản cho sản phẩm và đơn hàng. README và tài liệu requirements của repository cũng nêu stack, dữ liệu sản phẩm mẫu, persistence và quy trình Kiro/AgentWorks được yêu cầu.

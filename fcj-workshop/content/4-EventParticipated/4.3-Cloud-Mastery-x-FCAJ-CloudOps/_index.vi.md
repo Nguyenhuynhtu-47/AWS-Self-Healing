@@ -24,6 +24,18 @@ Cloud Mastery x FCAJ: CloudOps gồm bốn phiên chia sẻ về phát hành an 
 
 Recap chương trình cũng ghi nhận hoạt động “Đồng lòng diệt Boss” do đội ngũ FCAJ phát triển, với gần 200 sinh viên tham gia và quà dành cho top 5 người chơi. Tôi không khẳng định mình thuộc top 5 hoặc tham gia phát triển nền tảng.
 
+
+
+<figure>
+  <img src="/images/4-events/event3-1.jpg" alt="Photo from sự kiện Cloud Mastery x FCAJ: CloudOps." loading="lazy" style="max-width:100%;height:auto;">
+  <figcaption>Ảnh tại sự kiện Cloud Mastery x FCAJ: CloudOps.</figcaption>
+</figure>
+
+<figure>
+  <img src="/images/4-events/event3-2.jpg" alt="Photo from sự kiện Cloud Mastery x FCAJ: CloudOps." loading="lazy" style="max-width:100%;height:auto;">
+  <figcaption>Ảnh tại sự kiện Cloud Mastery x FCAJ: CloudOps.</figcaption>
+</figure>
+
 ## Bài học và cảm nhận cá nhân
 
 Các phiên chia sẻ mở rộng góc nhìn của tôi về CloudOps: không chỉ có triển khai, mà cả an toàn khi phát hành, thiết kế mạng, phát hiện lỗi và khôi phục đều ảnh hưởng đến độ tin cậy của dịch vụ. Phiên “Build, Heal, Break” đặc biệt liên quan đến chủ đề thực tập vì mô tả vận hành như một vòng đời: xây dựng hệ thống, chủ động kiểm tra trước lỗi và cải thiện khả năng phục hồi an toàn.

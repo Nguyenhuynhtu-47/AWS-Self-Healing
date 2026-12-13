@@ -24,6 +24,18 @@ Cloud Mastery x FCAJ: CloudOps brought together four talks on secure releases, a
 
 The program recap also describes the “Đồng lòng diệt Boss” game, developed by the FCAJ team, with nearly 200 students participating and gifts for the top five players. I do not claim to have been among the top five or to have developed the platform.
 
+
+
+<figure>
+  <img src="/images/4-events/event3-1.jpg" alt="Photo from Cloud Mastery x FCAJ: CloudOps." loading="lazy" style="max-width:100%;height:auto;">
+  <figcaption>Photo from Cloud Mastery x FCAJ: CloudOps.</figcaption>
+</figure>
+
+<figure>
+  <img src="/images/4-events/event3-2.jpg" alt="Photo from Cloud Mastery x FCAJ: CloudOps." loading="lazy" style="max-width:100%;height:auto;">
+  <figcaption>Photo from Cloud Mastery x FCAJ: CloudOps.</figcaption>
+</figure>
+
 ## Key Takeaways and Personal Reflection
 
 The talks broadened my view of CloudOps beyond deployment alone: release safety, network design, failure detection and recovery all shape the reliability of a service. The “Build, Heal, Break” session was especially relevant to my internship topic because it framed operations as a lifecycle in which systems are built, deliberately tested against failure, and improved to recover safely.

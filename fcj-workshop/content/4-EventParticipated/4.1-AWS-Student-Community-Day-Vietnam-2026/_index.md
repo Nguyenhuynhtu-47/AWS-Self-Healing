@@ -26,6 +26,13 @@ One moment I remember from the day was going on stage to receive a gift. The pho
   <figcaption>Receiving a gift on stage at AWS Student Community Day Vietnam 2026.</figcaption>
 </figure>
 
+
+
+<figure>
+  <img src="/images/4-events/event1-2.jpg" alt="Photo from AWS Student Community Day Vietnam 2026." loading="lazy" style="max-width:100%;height:auto;">
+  <figcaption>Photo from AWS Student Community Day Vietnam 2026.</figcaption>
+</figure>
+
 ## Key Takeaways and Personal Reflection
 
 I came away with a stronger appreciation for student communities as places to exchange practical knowledge, not only to attend talks. The Cloud Security discussion gave me a broader view of the controls expected in enterprise environments, while hearing from student groups showed how peers can make technical topics approachable and relevant.

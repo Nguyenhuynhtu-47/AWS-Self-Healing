@@ -26,6 +26,13 @@ Một khoảnh khắc tôi nhớ trong ngày là được lên sân khấu nhậ
   <figcaption>Khoảnh khắc lên sân khấu nhận quà tại AWS Student Community Day Vietnam 2026.</figcaption>
 </figure>
 
+
+
+<figure>
+  <img src="/images/4-events/event1-2.jpg" alt="Photo from AWS Student Community Day Vietnam 2026." loading="lazy" style="max-width:100%;height:auto;">
+  <figcaption>Ảnh tại AWS Student Community Day Vietnam 2026.</figcaption>
+</figure>
+
 ## Bài học và cảm nhận cá nhân
 
 Sau sự kiện, tôi trân trọng hơn vai trò của cộng đồng sinh viên như một nơi trao đổi kiến thức thực tế, chứ không chỉ tham dự các buổi nói chuyện. Phần chia sẻ về Cloud Security giúp tôi mở rộng góc nhìn về những kiểm soát cần thiết trong môi trường doanh nghiệp; phần trình bày của các nhóm sinh viên cho thấy kiến thức kỹ thuật có thể được truyền đạt gần gũi và thiết thực.

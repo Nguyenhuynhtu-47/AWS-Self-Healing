@@ -14,6 +14,13 @@ pre: " <b> 4.2. </b> "
 
 The event combined a short watch-party program about Kiro sessions at AWS re:Invent 2026 with a hands-on, time-limited build challenge. Participants were introduced to Kiro and AI-SDLC, then invited to build a full-stack refurbished-device shop in a 90-minute mini-hackathon, followed by a Lucky Spin, awards and closing.
 
+
+
+<figure>
+  <img src="/images/4-events/event2-1.jpg" alt="Photo from the AWS re:Invent Watch & Build Party in Ho Chi Minh City." loading="lazy" style="max-width:100%;height:auto;">
+  <figcaption>Photo from the AWS re:Invent Watch & Build Party in Ho Chi Minh City.</figcaption>
+</figure>
+
 ## Challenge Brief and Repository Evidence
 
 The organizer’s challenge brief called for a web shop for refurbished laptops, phones and tablets. The required scope covered product browsing and filtering, product details, cart and checkout, plus basic administration for products and orders. The repository README and requirements also specify a stack, seeded products, persistence and a prescribed Kiro/AgentWorks workflow.
