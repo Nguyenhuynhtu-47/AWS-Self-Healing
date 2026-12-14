@@ -12,7 +12,7 @@ pre: " <b> 1.11. </b> "
 
 ## Week 11 Objectives
 
-Close the readiness and remediation review, preserve the boundary between offline verification and the later live handover, and assess what the run proves and does not prove.
+Consolidate dated verification and handover evidence, reporting offline checks and live outcomes with limits.
 
 ## Tasks to be carried out this week
 
@@ -20,7 +20,7 @@ Close the readiness and remediation review, preserve the boundary between offlin
 
 <div class="worklog-table">
 
-**Date and reconstruction note:** Start Date and Completion Date are calculated from the calendar weekdays (Monday–Friday) that fall within the existing reporting period above. A one-day activity has the same start and completion date. “Day 2”–“Day 6” are row labels, not weekday names. Daily task descriptions are editorial reconstructions from the existing weekly narrative and linked project artifacts; they are not contemporaneous timesheet records. The partial 17–20 December reporting period contains only Thursday 17 December and Friday 18 December as weekdays within the internship; the weekend dates are not assigned work rows.
+**Date and reconstruction note:** Start Date and Completion Date are calculated from the calendar weekdays (Monday–Friday) that fall within the existing reporting period above. A one-day activity has the same start and completion date. “Day 2”–“Day 6” are row labels, not weekday names. Daily task descriptions are editorial reconstructions from the existing weekly narrative and linked project artifacts; they are not contemporaneous timesheet records. The partial 17–20 December reporting period contains only Thursday 17 December and Friday 18 December as weekdays within the internship; weekend dates are not assigned work rows.
 
 <table><thead><tr>
 <th scope="col">Day</th>
@@ -29,17 +29,17 @@ Close the readiness and remediation review, preserve the boundary between offlin
 <th scope="col">Completion Date</th>
 <th scope="col">Reference Material</th>
 </tr></thead><tbody>
-<tr><td>Day 2</td><td>Compare the Phase A–G report checkpoint (206 offline tests) with later Phase L and Phase M/O snapshots; do not merge the counts into a live-test claim.</td><td>10/12/2026</td><td>10/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/phase-a-g-readiness-report.md">Phase a g readiness report.md</a></td></tr>
-<tr><td>Day 3</td><td>Record the Phase L snapshot of 224 passed tests as offline verification at that report checkpoint.</td><td>11/12/2026</td><td>11/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/phase-l-completion-report.md">Phase l completion report.md</a></td></tr>
-<tr><td>Day 4</td><td>Record the Phase M/O report of 225 passed tests across 19 modules as an offline test result.</td><td>14/12/2026</td><td>14/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/phase-m-o-completion-report.md">Phase m o completion report.md</a></td></tr>
-<tr><td>Day 5</td><td>Review the handover report and H-E2E records, which report a later deployed run reaching GitHub PR #2; identify this as reported evidence, not an independent current AWS check.</td><td>15/12/2026</td><td>15/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md">HANDOVER REPORT.md</a></td></tr>
-<tr><td>Day 6</td><td>Document what remains unverified: the PR is reported unmerged, and the proposed fix deployment and post-change service recovery are not established by these records.</td><td>16/12/2026</td><td>16/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md">HANDOVER REPORT.md</a></td></tr>
+<tr><td>Day 2</td><td>Compare Phase A–G, Phase L, and Phase M/O snapshots without combining their dates or scopes.</td><td>10/12/2026</td><td>10/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/phase-a-g-readiness-report.md">Phase A–G readiness report</a></td></tr>
+<tr><td>Day 3</td><td>Record the reported 224-pass Phase L checkpoint as offline verification, not AWS integration.</td><td>11/12/2026</td><td>11/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/phase-l-completion-report.md">Phase L completion report</a></td></tr>
+<tr><td>Day 4</td><td>Record 225 passing tests across 19 modules as the Phase M/O offline checkpoint.</td><td>14/12/2026</td><td>14/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/phase-m-o-completion-report.md">Phase M/O completion report</a></td></tr>
+<tr><td>Day 5</td><td>Review handover-reported AWS/Bedrock flow reaching PR #2 and note failure/retry and later resolution evidence.</td><td>15/12/2026</td><td>15/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md">Handover report</a></td></tr>
+<tr><td>Day 6</td><td>State limits: PR reported unmerged, no automatic merge/apply, and post-fix service recovery unverified.</td><td>16/12/2026</td><td>16/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md">Handover report</a></td></tr>
 </tbody></table>
 
 </div>
 
 ## Week 11 Achievements
 
-**Offline Verified (per dated reports):** the latest Phase M/O checkpoint reports 225 pytest cases passed across 19 modules; this is offline evidence. **Reported as deployed / live:** the later handover and H-E2E artifacts report stack deployment and one Bedrock run that opened PR #2 for human review. The PR is reported unmerged. Current AWS state was not independently rechecked here; merge, deployment of the proposed fix, and service recovery remain **Not Verified**.
+Offline reports record separate checkpoints. Handover reports a deployed Bedrock-to-GitHub PR run; PR #2 remained unmerged and post-change recovery is not established.
 
-[← Worklog overview](../) · [Week 10](../1.10-week10/) · [Week 12 →](../1.12-week12/)
+[← Week 10](../1.10-week10/) · [Week 12 →](../1.12-week12/)

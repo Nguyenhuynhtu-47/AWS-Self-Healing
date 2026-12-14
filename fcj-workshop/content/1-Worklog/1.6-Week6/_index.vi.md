@@ -12,7 +12,7 @@ pre: " <b> 1.6. </b> "
 
 ## Mục tiêu Tuần 6
 
-Kết nối observability với điều phối: phân biệt routing alarm, coordination theo incident và hai queue lỗi khác nhau.
+Hoàn thiện kiểm soát event và điều phối, sau đó chạy kiểm tra offline.
 
 ## Công việc cần thực hiện trong tuần
 
@@ -29,17 +29,17 @@ Kết nối observability với điều phối: phân biệt routing alarm, coor
 <th scope="col">Ngày hoàn tất</th>
 <th scope="col">Tài liệu tham khảo</th>
 </tr></thead><tbody>
-<tr><td>Ngày 2</td><td>Rà soát định nghĩa CloudWatch alarm và tín hiệu lỗi của demo function có kiểm soát.</td><td>05/11/2026</td><td>05/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/terraform">Terraform</a></td></tr>
-<tr><td>Ngày 3</td><td>Theo dõi contract của EventBridge rule và target, bao gồm cách gọi Orchestrator.</td><td>06/11/2026</td><td>06/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/tests/test_infrastructure_contract.py">Test infrastructure contract.py</a></td></tr>
-<tr><td>Ngày 4</td><td>Tìm hiểu điều phối incident và xử lý event trùng trong workflow Orchestrator.</td><td>09/11/2026</td><td>09/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/lambda/orchestrator">Orchestrator</a></td></tr>
-<tr><td>Ngày 5</td><td>Phân biệt dead-letter path của EventBridge với đích lỗi bất đồng bộ của Lambda trong tài liệu vận hành.</td><td>10/11/2026</td><td>10/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/troubleshooting.md">Troubleshooting.md</a></td></tr>
-<tr><td>Ngày 6</td><td>Ghi riêng hành vi retry/routing được test offline với kết quả live được báo cáo sau đó trong handover.</td><td>11/11/2026</td><td>11/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md">HANDOVER REPORT.md</a></td></tr>
+<tr><td>Ngày 2</td><td>Rà soát CloudWatch alarm và tín hiệu lỗi có kiểm soát của demo function.</td><td>05/11/2026</td><td>05/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/terraform/">Terraform configuration</a></td></tr>
+<tr><td>Ngày 3</td><td>Theo dõi EventBridge rule, target, quyền invocation và contract test.</td><td>06/11/2026</td><td>06/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/tests/test_infrastructure_contract.py">Infrastructure contract tests</a></td></tr>
+<tr><td>Ngày 4</td><td>Rà soát điều phối dựa trên DynamoDB và xử lý event trùng trong Orchestrator.</td><td>09/11/2026</td><td>09/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/lambda/orchestrator/coordination.py">Coordination module</a></td></tr>
+<tr><td>Ngày 5</td><td>So sánh EventBridge DLQ với asynchronous failure destination của Lambda.</td><td>10/11/2026</td><td>10/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/troubleshooting.md">Troubleshooting guide</a></td></tr>
+<tr><td>Ngày 6</td><td>Tổng hợp giả định retry/routing, phân biệt offline coverage với hành vi live được báo cáo sau.</td><td>11/11/2026</td><td>11/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md">Handover report</a></td></tr>
 </tbody></table>
 
 </div>
 
 ## Kết quả Tuần 6
 
-**Kết quả dự án — Implemented; kiểm tra offline được báo cáo ở checkpoint sau:** source định nghĩa alarm routing, coordination có điều kiện và queue tách biệt cho lỗi delivery với lỗi async handler. Hành vi retry/DLQ live được handover sau đó báo cáo, chưa được kiểm tra lại độc lập ở đây.
+Kiểm soát event/điều phối có trong source và contract test. Checkpoint offline sau này không ghi lùi về các ngày này.
 
-[← Tổng quan Worklog](../) · [Tuần 5](../1.5-week5/) · [Tuần 7 →](../1.7-week7/)
+[← Tuần 5](../1.5-week5/) · [Tuần 7 →](../1.7-week7/)

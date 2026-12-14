@@ -12,7 +12,7 @@ pre: " <b> 1.10. </b> "
 
 ## Mục tiêu Tuần 10
 
-Rà soát repository tích hợp và các vận hành gate, đối chiếu kế hoạch deploy với phần thực sự được xác minh và chuẩn bị handover có kiểm soát dựa trên evidence.
+Đánh giá deployment readiness và rà soát checkpoint offline có ngày, không gộp với live outcome.
 
 ## Công việc cần thực hiện trong tuần
 
@@ -29,17 +29,17 @@ Rà soát repository tích hợp và các vận hành gate, đối chiếu kế 
 <th scope="col">Ngày hoàn tất</th>
 <th scope="col">Tài liệu tham khảo</th>
 </tr></thead><tbody>
-<tr><td>Ngày 2</td><td>Đọc readiness checklist và xác định các deployment gate riêng biệt với việc viết source.</td><td>03/12/2026</td><td>03/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/planning/aws-deployment-readiness.md">Aws deployment readiness.md</a></td></tr>
-<tr><td>Ngày 3</td><td>Đối chiếu báo cáo offline tests và Terraform validation; giữ nguyên checkpoint có ngày và phạm vi offline.</td><td>04/12/2026</td><td>04/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/phase-a-g-readiness-report.md">Phase a g readiness report.md</a></td></tr>
-<tr><td>Ngày 4</td><td>Rà soát IAM, state backend và điều kiện cleanup được ghi cho triển khai có ủy quyền.</td><td>07/12/2026</td><td>07/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/planning/phase-i-approved-deployment-checklist.md">Phase i approved deployment checklist.md</a></td></tr>
-<tr><td>Ngày 5</td><td>Kiểm tra hướng dẫn deployment và cleanup về kiểm soát chi phí, an toàn state và yêu cầu xóa tài nguyên.</td><td>08/12/2026</td><td>08/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/workshop/deployment.md">Deployment.md</a></td></tr>
-<tr><td>Ngày 6</td><td>Liệt kê hạng mục readiness còn mở và phân biệt kế hoạch tiếp theo với công việc đã xác minh ở checkpoint báo cáo.</td><td>09/12/2026</td><td>09/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/planning/phase-l-remaining-blockers.md">Phase l remaining blockers.md</a></td></tr>
+<tr><td>Ngày 2</td><td>Rà soát gate readiness về identity, state, quyền, phê duyệt và rollback/cleanup.</td><td>03/12/2026</td><td>03/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/planning/aws-deployment-readiness.md">AWS deployment readiness</a></td></tr>
+<tr><td>Ngày 3</td><td>Đọc Phase A–G report và ghi phạm vi offline test cùng Terraform validation.</td><td>04/12/2026</td><td>04/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/phase-a-g-readiness-report.md">Phase A–G readiness report</a></td></tr>
+<tr><td>Ngày 4</td><td>Phân biệt prerequisite chưa giải quyết với công việc repository đã hoàn tất.</td><td>07/12/2026</td><td>07/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/planning/aws-deployment-readiness.md">AWS deployment readiness</a></td></tr>
+<tr><td>Ngày 5</td><td>Kiểm tra tài liệu deployment/cleanup về kiểm soát chi phí và an toàn state.</td><td>08/12/2026</td><td>08/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/workshop/deployment.md">Deployment guide</a></td></tr>
+<tr><td>Ngày 6</td><td>Chuẩn bị checklist cho lần chạy live sau được cấp quyền; readiness review không phải bằng chứng deployment.</td><td>09/12/2026</td><td>09/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/workshop/testing.md">Verification and testing</a></td></tr>
 </tbody></table>
 
 </div>
 
 ## Kết quả Tuần 10
 
-**Kết quả dự án — Partially completed:** dự án có hướng dẫn readiness/evidence, nhưng các báo cáo readiness có ngày 10–11/12, sau kỳ báo cáo này. Nhóm xác minh live Weeks 10–11 trong Proposal là kế hoạch; không tuyên bố kết quả AWS live ở Tuần 10.
+Readiness được phân biệt với deployment. Handover sau này không quy về tuần này.
 
-[← Tổng quan Worklog](../) · [Tuần 9](../1.9-week9/) · [Tuần 11 →](../1.11-week11/)
+[← Tuần 9](../1.9-week9/) · [Tuần 11 →](../1.11-week11/)

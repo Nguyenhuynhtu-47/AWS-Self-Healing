@@ -12,7 +12,7 @@ pre: " <b> 1.7. </b> "
 
 ## Mục tiêu Tuần 7
 
-Tìm hiểu cách giới hạn evidence, redaction heuristic, model adapter và response validation giới hạn đề xuất có AI hỗ trợ.
+Chuẩn bị nền tảng AWS deployment qua bootstrap state, IAM, dependency Terraform và guardrail.
 
 ## Công việc cần thực hiện trong tuần
 
@@ -29,17 +29,17 @@ Tìm hiểu cách giới hạn evidence, redaction heuristic, model adapter và 
 <th scope="col">Ngày hoàn tất</th>
 <th scope="col">Tài liệu tham khảo</th>
 </tr></thead><tbody>
-<tr><td>Ngày 2</td><td>Kiểm tra luồng thu thập evidence có giới hạn và xác định giới hạn dự kiến đối với log cùng dữ liệu repository.</td><td>12/11/2026</td><td>12/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/lambda/orchestrator">Orchestrator</a></td></tr>
-<tr><td>Ngày 3</td><td>Rà soát allowlist cho tệp GitHub và lý do bảo mật cần giới hạn đường dẫn repository.</td><td>13/11/2026</td><td>13/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/security.md">Security.md</a></td></tr>
-<tr><td>Ngày 4</td><td>Đọc redaction và các test liên quan; lưu ý redaction heuristic giảm nguy cơ lộ dữ liệu nhưng không chứng minh đã loại bỏ mọi dữ liệu nhạy cảm.</td><td>16/11/2026</td><td>16/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/tests/test_redaction.py">Test redaction.py</a></td></tr>
-<tr><td>Ngày 5</td><td>Theo dõi các chế độ model client và response validation để câu trả lời không cấu trúc không thể tự động trở thành patch.</td><td>17/11/2026</td><td>17/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/tests/test_model_response_validation.py">Test model response validation.py</a></td></tr>
-<tr><td>Ngày 6</td><td>Ghi rõ khác biệt giữa validation offline/mock và lần chạy Bedrock live được handover báo cáo sau đó.</td><td>18/11/2026</td><td>18/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md">HANDOVER REPORT.md</a></td></tr>
+<tr><td>Ngày 2</td><td>Kiểm tra Terraform bootstrap root riêng và xác định tài nguyên state dự kiến.</td><td>12/11/2026</td><td>12/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/terraform/bootstrap/">Terraform bootstrap</a></td></tr>
+<tr><td>Ngày 3</td><td>Rà soát remote-state, locking/versioning và prerequisite cho lần chạy được cấp quyền.</td><td>13/11/2026</td><td>13/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/workshop/deployment.md">Deployment guide</a></td></tr>
+<tr><td>Ngày 4</td><td>Rà soát IAM policy và quyền dịch vụ cần cho application stack.</td><td>16/11/2026</td><td>16/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/terraform/">Terraform configuration</a></td></tr>
+<tr><td>Ngày 5</td><td>Theo dõi dependency giữa Lambda, alarm, EventBridge, queue, DynamoDB và tài nguyên hỗ trợ.</td><td>17/11/2026</td><td>17/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/terraform/">Terraform configuration</a></td></tr>
+<tr><td>Ngày 6</td><td>Kiểm tra readiness và guardrail cost/cleanup trước khi xem deployment là hoàn tất.</td><td>18/11/2026</td><td>18/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/planning/aws-deployment-readiness.md">AWS deployment readiness</a></td></tr>
 </tbody></table>
 
 </div>
 
 ## Kết quả Tuần 7
 
-**Kết quả dự án — Implemented:** code có xử lý evidence giới hạn, redaction theo pattern, mock/Bedrock adapter và response validation. Redaction vẫn là heuristic; test offline không chứng minh chất lượng model, data governance hay quyền AWS live.
+Artifact Terraform/bootstrap và hướng dẫn deployment hỗ trợ giai đoạn này. Chỉ có source không chứng minh AWS đã apply.
 
-[← Tổng quan Worklog](../) · [Tuần 6](../1.6-week6/) · [Tuần 8 →](../1.8-week8/)
+[← Tuần 6](../1.6-week6/) · [Tuần 8 →](../1.8-week8/)

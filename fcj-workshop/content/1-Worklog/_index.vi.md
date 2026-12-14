@@ -10,7 +10,7 @@ pre: " <b> 1. </b> "
 
 Worklog này theo kỳ thực tập được cung cấp **01/10–20/12/2026**. Nội dung sắp xếp tiến trình dự án AWS Self-Healing và Workshop vào 12 kỳ báo cáo bên dưới. Các khoảng ngày công việc trong từng tuần là **cách nhóm biên tập** dựa trên timeline Proposal, lộ trình Workshop, artifact repository, báo cáo và handover hiện có; không phải timesheet ghi đồng thời hoặc bằng chứng rằng nhiệm vụ cụ thể diễn ra đúng từng ngày được liệt kê.
 
-Tiến trình đi từ phạm vi dự án và kiến trúc serverless (Tuần 1–3), qua Terraform và phát triển ứng dụng (Tuần 4–6), guardrails, luồng model/PR và reliability (Tuần 7–9), rà soát repository/readiness (Tuần 10), các báo cáo offline có ngày và evidence live được handover báo cáo sau đó (Tuần 11), rồi tới kế hoạch review/bàn giao cuối kỳ (Tuần 12). Trạng thái dự án được tách khỏi ngày làm việc theo tuần. Tuần 12 là kỳ cuối bốn ngày và vẫn ở trạng thái kế hoạch cho tới khi kỳ này diễn ra.
+Tiến trình theo timeline Proposal: nền tảng AWS/cloud và event-driven, nghiên cứu công nghệ và thiết kế kiến trúc (Tuần 1–3); yêu cầu, phát triển và offline test (Tuần 4–6); AWS bootstrap và deployment (Tuần 7–9); live verification và rà soát evidence (Tuần 10–11); tài liệu Workshop và handover (Tuần 12). Ngày theo tuần được dựng lại từ kỳ báo cáo đã thống nhất; evidence có ngày không ghi lùi. Tuần 12 chỉ có hai ngày trong tuần 17–18/12 và vẫn là kế hoạch tại checkpoint 13/12.
 
 ## Cách đọc các mục tuần
 
@@ -33,11 +33,11 @@ Mỗi trang có mục tiêu, công việc/nhóm ngày, liên kết tài liệu v
 
 ## Tóm tắt tiến trình dự án
 
-- **Phạm vi và kiến trúc:** xác định tình huống lỗi Lambda, lần theo CloudWatch/EventBridge/Orchestrator và xác định human-review/trust boundary.
-- **Triển khai:** rà soát Terraform và các thành phần Python Lambda, xử lý event, thu evidence có giới hạn, validation response model, patch và vòng đời GitHub PR.
-- **Reliability và bảo mật:** xem xét giới hạn redaction, điều phối incident, failure queue, đối soát thủ công và regression coverage.
-- **Xác minh và bàn giao:** tách các kiểm tra offline có ngày khỏi lần chạy AWS/Bedrock-to-PR được handover báo cáo sau đó; không khẳng định merge hoặc recovery sau remediation.
-- **Kỳ cuối:** chỉ hoàn tất review sau ngày 17–20/12 và cập nhật thành tựu theo kết quả thực tế.
+- **Nghiên cứu và thiết kế (Tuần 1–3):** học nền tảng AWS/event-driven, chọn công nghệ, xác định bài toán incident, kiến trúc và ranh giới an toàn.
+- **Yêu cầu, phát triển và offline test (Tuần 4–6):** hoàn thiện kiến trúc, xây dựng workflow Python cùng kiểm soát event/điều phối, đồng thời phân biệt offline test với hành vi AWS.
+- **AWS bootstrap và deployment (Tuần 7–9):** rà soát bootstrap state, prerequisite triển khai, thực thi hạ tầng và kiểm soát vận hành.
+- **Live verification và evidence (Tuần 10–11):** đánh giá readiness, giữ checkpoint offline có ngày và nêu giới hạn evidence live trong handover; không khẳng định merge hoặc recovery sau remediation.
+- **Workshop và handover (Tuần 12):** các dòng 17–18/12 vẫn là kế hoạch tại checkpoint 13/12; chỉ cập nhật theo kết quả thực tế.
 
 > [!NOTE]
 > Đây là tường thuật tiến trình dự án/learning được sắp xếp lại, không phải nhật ký chấm công từng ngày. Proposal đưa ra các mốc cấp giai đoạn; nhiệm vụ riêng được nhóm vào tuần để dễ đọc. Hãy xác nhận hoặc điều chỉnh nếu có nhật ký cá nhân ghi đồng thời.

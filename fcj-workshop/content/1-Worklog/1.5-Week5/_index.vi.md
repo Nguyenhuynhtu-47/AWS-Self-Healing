@@ -12,7 +12,7 @@ pre: " <b> 1.5. </b> "
 
 ## Mục tiêu Tuần 5
 
-Lần theo ranh giới ứng dụng Python từ lỗi demo xác định tới Orchestrator validation event, thu evidence và điều phối thay đổi đề xuất.
+Phát triển luồng Python Lambda cốt lõi và liên hệ trách nhiệm module với yêu cầu đã xác định.
 
 ## Công việc cần thực hiện trong tuần
 
@@ -29,17 +29,17 @@ Lần theo ranh giới ứng dụng Python từ lỗi demo xác định tới Or
 <th scope="col">Ngày hoàn tất</th>
 <th scope="col">Tài liệu tham khảo</th>
 </tr></thead><tbody>
-<tr><td>Ngày 2</td><td>Kiểm tra handler của demo Lambda và lỗi cấu hình có kiểm soát dùng làm tín hiệu incident.</td><td>29/10/2026</td><td>29/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/lambda/demo/handler.py">Handler.py</a></td></tr>
-<tr><td>Ngày 3</td><td>Rà soát điểm vào Orchestrator và phân biệt validation event với các hành động tiếp theo của workflow.</td><td>30/10/2026</td><td>30/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/lambda/orchestrator/handler.py">Handler.py</a></td></tr>
-<tr><td>Ngày 4</td><td>Theo dõi các module phối hợp incident context, evidence, kết quả model và chuẩn bị pull request.</td><td>02/11/2026</td><td>02/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/lambda/orchestrator">Orchestrator</a></td></tr>
-<tr><td>Ngày 5</td><td>Đọc offline pipeline tests để hiểu hành vi workflow nào được kiểm tra bằng test client có kiểm soát.</td><td>03/11/2026</td><td>03/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/tests/test_pipeline.py">Test pipeline.py</a></td></tr>
-<tr><td>Ngày 6</td><td>Đối chiếu trách nhiệm module với Workshop và ghi nhận khoảng trống mà không xem offline test là xác minh AWS live.</td><td>04/11/2026</td><td>04/11/2026</td><td><a href="https://mzanh289.github.io/AWS-Self-Healing/5-workshop/5.4-verification-and-testing/">Verification and testing</a></td></tr>
+<tr><td>Ngày 2</td><td>Kiểm tra demo handler và lỗi cấu hình có kiểm soát dùng tạo tín hiệu incident.</td><td>29/10/2026</td><td>29/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/lambda/demo/handler.py">Demo Lambda handler</a></td></tr>
+<tr><td>Ngày 3</td><td>Theo dõi bước parse và validation event của Orchestrator trước khi xử lý workflow.</td><td>30/10/2026</td><td>30/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/lambda/orchestrator/handler.py">Orchestrator source</a></td></tr>
+<tr><td>Ngày 4</td><td>Rà soát module điều phối, thu evidence, tương tác model và tạo đề xuất.</td><td>02/11/2026</td><td>02/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/lambda/orchestrator/handler.py">Orchestrator source</a></td></tr>
+<tr><td>Ngày 5</td><td>Đọc pipeline test để hiểu hành vi được chạy bằng client có kiểm soát và fake.</td><td>03/11/2026</td><td>03/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/tests/test_pipeline.py">Pipeline tests</a></td></tr>
+<tr><td>Ngày 6</td><td>Đối chiếu module với yêu cầu, không diễn giải offline test thành xác minh AWS live.</td><td>04/11/2026</td><td>04/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/tests/">Offline tests</a></td></tr>
 </tbody></table>
 
 </div>
 
 ## Kết quả Tuần 5
 
-**Kết quả dự án — Implemented:** repository có demo handler xác định được và Orchestrator chia module, cùng test local. Đây là mô tả artifact dự án; tuần triển khai cụ thể được sắp xếp lại theo tiến trình Proposal.
+Module ứng dụng cốt lõi và offline pipeline test có trong repository; thời điểm được dựng lại, không quy kết cá nhân.
 
-[← Tổng quan Worklog](../) · [Tuần 4](../1.4-week4/) · [Tuần 6 →](../1.6-week6/)
+[← Tuần 4](../1.4-week4/) · [Tuần 6 →](../1.6-week6/)

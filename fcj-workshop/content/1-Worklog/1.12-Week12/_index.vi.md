@@ -12,7 +12,7 @@ pre: " <b> 1.12. </b> "
 
 ## Mục tiêu Tuần 12
 
-Dùng kỳ báo cáo cuối bốn ngày để hoàn thiện báo cáo, đối soát evidence/giới hạn, rà soát Workshop và chỉ hoàn thành bàn giao sau khi công việc thực sự diễn ra.
+Dự kiến: hoàn tất Workshop và handover sau kỳ còn lại; chỉ cập nhật từ evidence ghi nhận đồng thời.
 
 ## Công việc cần thực hiện trong tuần
 
@@ -29,14 +29,14 @@ Dùng kỳ báo cáo cuối bốn ngày để hoàn thiện báo cáo, đối so
 <th scope="col">Ngày hoàn tất</th>
 <th scope="col">Tài liệu tham khảo</th>
 </tr></thead><tbody>
-<tr><td>Ngày 2</td><td>Dự kiến: rà soát mục tiêu kỳ báo cáo cuối và xác nhận hoạt động nào thực sự hoàn tất sau checkpoint tài liệu ngày 13/12. Dự kiến: thu thập ngày và evidence đồng thời cho công việc thực hiện trong 17–20/12; không suy luận hoạt động từ timestamp repository.</td><td>17/12/2026</td><td>17/12/2026</td><td><a href="https://mzanh289.github.io/AWS-Self-Healing/1-worklog/">Worklog</a> · <a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md">HANDOVER REPORT.md</a></td></tr>
-<tr><td>Ngày 3</td><td>Dự kiến: chỉ cập nhật handover Workshop bằng kết quả có thể dẫn tới source, test hoặc deployment evidence có ngày. Dự kiến: xác minh các việc deployment, pull request, cleanup và health check còn mở bằng evidence được cấp quyền trước khi đổi trạng thái. Dự kiến: hoàn tất reflection thực tập và xác nhận đóng góp cá nhân; trang này không khẳng định công việc dự kiến đã diễn ra.</td><td>18/12/2026</td><td>18/12/2026</td><td><a href="https://mzanh289.github.io/AWS-Self-Healing/5-workshop/">Workshop</a> · <a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/workshop/evidence-checklist.md">Evidence checklist.md</a> · <a href="https://mzanh289.github.io/AWS-Self-Healing/6-self-assessment/">Self assessment</a></td></tr>
+<tr><td>Ngày 2</td><td>Dự kiến: rà soát prerequisite và bảo đảm account, quyền, guardrail chi phí rõ ràng.</td><td>17/12/2026</td><td>17/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/fcj-workshop/content/5-Workshop/5.2-Prerequisites/_index.md">Workshop prerequisites</a></td></tr>
+<tr><td>Ngày 3</td><td>Dự kiến: sắp xếp hướng dẫn bootstrap/deployment, gồm state và gate cấp quyền.</td><td>18/12/2026</td><td>18/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/fcj-workshop/content/5-Workshop/_index.md">Workshop sequence</a></td></tr>
 </tbody></table>
 
 </div>
 
 ## Kết quả Tuần 12
 
-**Planned / In progress sau ngày 17/12:** kỳ báo cáo cuối chưa bắt đầu tại checkpoint 13/12/2026. Các việc trên là kế hoạch hoàn tất, không phải thành tựu. Cập nhật mục này sau 20/12 dựa trên kết quả review/bàn giao thực tế.
+Chỉ là kế hoạch tại checkpoint 13/12. Không khẳng định Workshop hoàn tất hay có đóng góp cá nhân mới.
 
-[← Tổng quan Worklog](../) · [Tuần 11](../1.11-week11/)
+[← Tuần 11](../1.11-week11/)

@@ -12,7 +12,7 @@ pre: " <b> 1.11. </b> "
 
 ## Mục tiêu Tuần 11
 
-Hoàn tất rà soát readiness/remediation, giữ ranh giới giữa xác minh offline và handover live sau đó, đánh giá điều lần chạy chứng minh và chưa chứng minh.
+Tổng hợp verification có ngày và handover evidence, báo cáo offline check và live outcome đúng giới hạn.
 
 ## Công việc cần thực hiện trong tuần
 
@@ -29,17 +29,17 @@ Hoàn tất rà soát readiness/remediation, giữ ranh giới giữa xác minh 
 <th scope="col">Ngày hoàn tất</th>
 <th scope="col">Tài liệu tham khảo</th>
 </tr></thead><tbody>
-<tr><td>Ngày 2</td><td>Đối chiếu checkpoint Phase A–G (206 offline tests) với các snapshot Phase L và Phase M/O; không gộp số liệu thành tuyên bố test live.</td><td>10/12/2026</td><td>10/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/phase-a-g-readiness-report.md">Phase a g readiness report.md</a></td></tr>
-<tr><td>Ngày 3</td><td>Ghi nhận snapshot Phase L gồm 224 test pass là xác minh offline tại checkpoint của báo cáo đó.</td><td>11/12/2026</td><td>11/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/phase-l-completion-report.md">Phase l completion report.md</a></td></tr>
-<tr><td>Ngày 4</td><td>Ghi nhận báo cáo Phase M/O gồm 225 test pass trên 19 module là kết quả test offline.</td><td>14/12/2026</td><td>14/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/phase-m-o-completion-report.md">Phase m o completion report.md</a></td></tr>
-<tr><td>Ngày 5</td><td>Đọc handover và H-E2E records, trong đó báo cáo một lần chạy đã triển khai đi đến GitHub PR #2; đây là evidence được báo cáo, không phải kiểm tra độc lập AWS hiện tại.</td><td>15/12/2026</td><td>15/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md">HANDOVER REPORT.md</a></td></tr>
-<tr><td>Ngày 6</td><td>Nêu rõ điều chưa xác minh: PR được báo cáo chưa merge; triển khai bản sửa và recovery sau thay đổi chưa được chứng minh bằng các bản ghi này.</td><td>16/12/2026</td><td>16/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md">HANDOVER REPORT.md</a></td></tr>
+<tr><td>Ngày 2</td><td>Đối chiếu Phase A–G, Phase L, Phase M/O không gộp ngày hoặc phạm vi.</td><td>10/12/2026</td><td>10/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/phase-a-g-readiness-report.md">Phase A–G readiness report</a></td></tr>
+<tr><td>Ngày 3</td><td>Ghi nhận Phase L 224 test pass là offline verification, không phải AWS integration.</td><td>11/12/2026</td><td>11/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/phase-l-completion-report.md">Phase L completion report</a></td></tr>
+<tr><td>Ngày 4</td><td>Ghi nhận 225 test pass trên 19 module là checkpoint offline Phase M/O.</td><td>14/12/2026</td><td>14/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/phase-m-o-completion-report.md">Phase M/O completion report</a></td></tr>
+<tr><td>Ngày 5</td><td>Rà soát luồng AWS/Bedrock được handover báo cáo đến PR #2, ghi nhận evidence lỗi/retry và xử lý sau.</td><td>15/12/2026</td><td>15/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md">Handover report</a></td></tr>
+<tr><td>Ngày 6</td><td>Nêu giới hạn: PR được báo cáo chưa merge, không tự merge/apply và recovery sau sửa chưa xác minh.</td><td>16/12/2026</td><td>16/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md">Handover report</a></td></tr>
 </tbody></table>
 
 </div>
 
 ## Kết quả Tuần 11
 
-**Offline Verified (theo báo cáo có ngày):** checkpoint Phase M/O mới nhất ghi 225 pytest case đạt trên 19 modules; đây là evidence offline. **Reported as deployed / live:** handover và artifact H-E2E sau đó báo cáo triển khai stack và một lần chạy Bedrock tạo PR #2 cần người review. PR được báo cáo là chưa merge. Không kiểm tra lại độc lập trạng thái AWS hiện tại; việc merge, deploy bản sửa và service recovery vẫn **Not Verified**.
+Báo cáo offline ghi checkpoint riêng. Handover báo cáo luồng Bedrock-to-GitHub PR đã deploy; PR #2 chưa merge và chưa xác lập recovery sau thay đổi.
 
-[← Tổng quan Worklog](../) · [Tuần 10](../1.10-week10/) · [Tuần 12 →](../1.12-week12/)
+[← Tuần 10](../1.10-week10/) · [Tuần 12 →](../1.12-week12/)

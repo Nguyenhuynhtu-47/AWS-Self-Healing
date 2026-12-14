@@ -12,7 +12,7 @@ pre: " <b> 1.8. </b> "
 
 ## Mục tiêu Tuần 8
 
-Lần theo cách response của model được giới hạn thành patch nhỏ và đưa ra PR để review thay vì tự áp dụng.
+Rà soát trình tự deployment được cấp quyền và checkpoint evidence state, không mặc định AWS đã apply vào các ngày dựng lại này.
 
 ## Công việc cần thực hiện trong tuần
 
@@ -29,17 +29,17 @@ Lần theo cách response của model được giới hạn thành patch nhỏ v
 <th scope="col">Ngày hoàn tất</th>
 <th scope="col">Tài liệu tham khảo</th>
 </tr></thead><tbody>
-<tr><td>Ngày 2</td><td>Rà soát quy tắc patch validation và các đường dẫn hoặc thay đổi ứng dụng sẽ từ chối.</td><td>19/11/2026</td><td>19/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/tests/test_patch_validation.py">Test patch validation.py</a></td></tr>
-<tr><td>Ngày 3</td><td>Theo dõi cách đề xuất đã validation được chuyển thành yêu cầu tạo branch và commit trên GitHub.</td><td>20/11/2026</td><td>20/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/lambda/orchestrator">Orchestrator</a></td></tr>
-<tr><td>Ngày 4</td><td>Rà soát bước tạo pull request và điều kiện cần con người review trước khi thay đổi được tiếp tục.</td><td>23/11/2026</td><td>23/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/security.md">Security.md</a></td></tr>
-<tr><td>Ngày 5</td><td>Kiểm tra GitHub payload tests về nội dung PR dự kiến, đồng thời ghi rõ phạm vi offline khi phù hợp.</td><td>24/11/2026</td><td>24/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/tests/test_github_payload.py">Test github payload.py</a></td></tr>
-<tr><td>Ngày 6</td><td>Ghi lại ranh giới tự động hóa: tạo PR không đồng nghĩa merge, triển khai bản sửa hoặc khôi phục dịch vụ.</td><td>25/11/2026</td><td>25/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md">HANDOVER REPORT.md</a></td></tr>
+<tr><td>Ngày 2</td><td>Rà soát gate deployment được phê duyệt trước thao tác Terraform.</td><td>19/11/2026</td><td>19/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/planning/aws-deployment-readiness.md">AWS deployment readiness</a></td></tr>
+<tr><td>Ngày 3</td><td>Tìm hiểu trình tự bootstrap state và prerequisite account/region được tài liệu hóa.</td><td>20/11/2026</td><td>20/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/terraform/bootstrap/">Terraform bootstrap</a></td></tr>
+<tr><td>Ngày 4</td><td>Rà soát evidence plan/apply của application stack riêng với cấu hình source.</td><td>23/11/2026</td><td>23/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md">Handover report</a></td></tr>
+<tr><td>Ngày 5</td><td>Kiểm tra điểm verification cho Lambda, alarm, event routing, queue và tài nguyên điều phối.</td><td>24/11/2026</td><td>24/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/workshop/testing.md">Verification and testing</a></td></tr>
+<tr><td>Ngày 6</td><td>Rà soát teardown và an toàn state; không xem tài nguyên có thể xóa tùy ý khi chưa được cấp quyền.</td><td>25/11/2026</td><td>25/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/workshop/cleanup.md">Cleanup guide</a></td></tr>
 </tbody></table>
 
 </div>
 
 ## Kết quả Tuần 8
 
-**Kết quả dự án — Implemented và kiểm thử offline:** patch validation và safeguard vòng đời PR có trong source/tests. Đầu ra hệ thống là đề xuất thay đổi cần con người review; hệ thống không có API merge/apply/deploy. Hành vi GitHub live và branch protection được handover báo cáo riêng.
+Bước deployment và evidence được phân biệt; phân bổ này không khẳng định thao tác Terraform diễn ra đúng ngày.
 
-[← Tổng quan Worklog](../) · [Tuần 7](../1.7-week7/) · [Tuần 9 →](../1.9-week9/)
+[← Tuần 7](../1.7-week7/) · [Tuần 9 →](../1.9-week9/)

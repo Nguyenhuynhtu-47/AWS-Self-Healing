@@ -12,7 +12,7 @@ pre: " <b> 1.2. </b> "
 
 ## Mục tiêu Tuần 2
 
-Xây dựng mô hình rõ ràng về luồng serverless, event-driven và phân biệt ranh giới AWS, ứng dụng, GitHub và người review.
+Tìm hiểu thành phần serverless và event-driven của AWS được dùng trong dự án cùng ranh giới bảo mật.
 
 ## Công việc cần thực hiện trong tuần
 
@@ -29,17 +29,17 @@ Xây dựng mô hình rõ ràng về luồng serverless, event-driven và phân 
 <th scope="col">Ngày hoàn tất</th>
 <th scope="col">Tài liệu tham khảo</th>
 </tr></thead><tbody>
-<tr><td>Ngày 2</td><td>Theo dõi tín hiệu incident từ demo Lambda và CloudWatch alarm đến EventBridge, dựa trên điều kiện kích hoạt được mô tả trong kiến trúc.</td><td>08/10/2026</td><td>08/10/2026</td><td><a href="https://mzanh289.github.io/AWS-Self-Healing/5-workshop/5.1-workshop-overview/">Workshop overview</a></td></tr>
-<tr><td>Ngày 3</td><td>Tìm hiểu bước bàn giao từ EventBridge sang Orchestrator và xác định các trường event cần validation trước khi xử lý.</td><td>09/10/2026</td><td>09/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/lambda/orchestrator/handler.py">Handler.py</a></td></tr>
-<tr><td>Ngày 4</td><td>Lập các giai đoạn và trạng thái của orchestration theo vòng đời xử lý incident đã tài liệu hóa.</td><td>12/10/2026</td><td>12/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/summary.md">Summary.md</a></td></tr>
-<tr><td>Ngày 5</td><td>Rà soát trust boundary của danh tính AWS, cấu hình runtime và quyền GitHub trước thao tác evidence hoặc patch.</td><td>13/10/2026</td><td>13/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/security.md">Security.md</a></td></tr>
-<tr><td>Ngày 6</td><td>Ghi riêng câu hỏi kiến trúc và giả định chưa giải quyết, không đánh đồng với hành vi đã triển khai hoặc xác minh.</td><td>14/10/2026</td><td>14/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/workshop/architecture.vi-en.md">Architecture.vi en.md</a></td></tr>
+<tr><td>Ngày 2</td><td>Tìm hiểu Lambda function, execution role và quan hệ giữa handler code với runtime configuration.</td><td>08/10/2026</td><td>08/10/2026</td><td><a href="https://docs.aws.amazon.com/lambda/latest/dg/welcome.html">AWS Lambda documentation</a></td></tr>
+<tr><td>Ngày 3</td><td>Rà soát CloudWatch Logs, metrics, alarm và cách quan sát tín hiệu lỗi.</td><td>09/10/2026</td><td>09/10/2026</td><td><a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html">CloudWatch documentation</a></td></tr>
+<tr><td>Ngày 4</td><td>Tìm hiểu EventBridge rule, target và tích hợp dịch vụ event-driven.</td><td>12/10/2026</td><td>12/10/2026</td><td><a href="https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-what-is.html">EventBridge documentation</a></td></tr>
+<tr><td>Ngày 5</td><td>Rà soát IAM least privilege và quyền service-to-service như ràng buộc thiết kế.</td><td>13/10/2026</td><td>13/10/2026</td><td><a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html">IAM documentation</a></td></tr>
+<tr><td>Ngày 6</td><td>Phác thảo luồng khái niệm từ tín hiệu lỗi Lambda qua event target đến orchestrator.</td><td>14/10/2026</td><td>14/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/workshop/architecture.vi-en.md">Architecture</a></td></tr>
 </tbody></table>
 
 </div>
 
 ## Kết quả Tuần 2
 
-**Kết quả dự án — Implemented:** Proposal và Workshop mô tả luồng event cùng trust boundary dựa trên source. Kiến trúc không gồm auto-merge, Terraform apply hoặc xác nhận health sau sửa lỗi. Việc gắn ngày/tuần là sắp xếp biên tập lại.
+Khái niệm serverless/event-driven được sắp xếp theo kiến trúc dự án; tuần nghiên cứu này không khẳng định tích hợp live.
 
-[← Tổng quan Worklog](../) · [Tuần 1](../1.1-week1/) · [Tuần 3 →](../1.3-week3/)
+[← Tuần 1](../1.1-week1/) · [Tuần 3 →](../1.3-week3/)

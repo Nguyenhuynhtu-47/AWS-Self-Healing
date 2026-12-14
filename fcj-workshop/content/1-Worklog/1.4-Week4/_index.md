@@ -12,7 +12,7 @@ pre: " <b> 1.4. </b> "
 
 ## Week 4 Objectives
 
-Understand how the application and bootstrap Terraform roots describe infrastructure, configuration, IAM intent, and state-management choices.
+Translate the project problem into requirements and a component-level architecture before implementation.
 
 ## Tasks to be carried out this week
 
@@ -20,7 +20,7 @@ Understand how the application and bootstrap Terraform roots describe infrastruc
 
 <div class="worklog-table">
 
-**Date and reconstruction note:** Start Date and Completion Date are calculated from the calendar weekdays (Monday–Friday) that fall within the existing reporting period above. A one-day activity has the same start and completion date. “Day 2”–“Day 6” are row labels, not weekday names. Daily task descriptions are editorial reconstructions from the existing weekly narrative and linked project artifacts; they are not contemporaneous timesheet records. The partial 17–20 December reporting period contains only Thursday 17 December and Friday 18 December as weekdays within the internship; the weekend dates are not assigned work rows.
+**Date and reconstruction note:** Start Date and Completion Date are calculated from the calendar weekdays (Monday–Friday) that fall within the existing reporting period above. A one-day activity has the same start and completion date. “Day 2”–“Day 6” are row labels, not weekday names. Daily task descriptions are editorial reconstructions from the existing weekly narrative and linked project artifacts; they are not contemporaneous timesheet records. The partial 17–20 December reporting period contains only Thursday 17 December and Friday 18 December as weekdays within the internship; weekend dates are not assigned work rows.
 
 <table><thead><tr>
 <th scope="col">Day</th>
@@ -29,17 +29,17 @@ Understand how the application and bootstrap Terraform roots describe infrastruc
 <th scope="col">Completion Date</th>
 <th scope="col">Reference Material</th>
 </tr></thead><tbody>
-<tr><td>Day 2</td><td>Inspect the Terraform application and bootstrap roots to understand which resources belong to state setup and which belong to the application stack.</td><td>22/10/2026</td><td>22/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/terraform">Terraform</a></td></tr>
-<tr><td>Day 3</td><td>Review how the infrastructure configuration represents the demo and Orchestrator Lambdas and their execution roles.</td><td>23/10/2026</td><td>23/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/terraform">Terraform</a></td></tr>
-<tr><td>Day 4</td><td>Trace the configured alarm, EventBridge, queue, and notification resources to their documented responsibilities.</td><td>26/10/2026</td><td>26/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/workshop/architecture.vi-en.md">Architecture.vi en.md</a></td></tr>
-<tr><td>Day 5</td><td>Review remote-state and deployment prerequisites; keep source configuration distinct from evidence of a live apply.</td><td>27/10/2026</td><td>27/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/workshop/deployment.md">Deployment.md</a></td></tr>
-<tr><td>Day 6</td><td>Record infrastructure validation and deployment claims with the scope stated in their dated reports rather than inferring a deployment from Terraform files.</td><td>28/10/2026</td><td>28/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/planning/terraform-state-backend.md">Terraform state backend.md</a></td></tr>
+<tr><td>Day 2</td><td>Specify the controlled missing-configuration failure and expected observable symptom for the demo Lambda.</td><td>22/10/2026</td><td>22/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/lambda/demo/handler.py">Demo Lambda handler</a></td></tr>
+<tr><td>Day 3</td><td>Map the alarm, EventBridge rule, Orchestrator, evidence sources, and proposal output as system components.</td><td>23/10/2026</td><td>23/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/workshop/architecture.vi-en.md">Architecture</a></td></tr>
+<tr><td>Day 4</td><td>Separate functional requirements from least privilege, bounded evidence, and cost-control requirements.</td><td>26/10/2026</td><td>26/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/fcj-workshop/content/2-Proposal/_index.md">Project Proposal</a></td></tr>
+<tr><td>Day 5</td><td>Define rejection/escalation conditions for invalid events, unsafe patches, and ambiguous external outcomes.</td><td>27/10/2026</td><td>27/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/security.md">Security documentation</a></td></tr>
+<tr><td>Day 6</td><td>Record acceptance boundaries: a proposed PR requires human review and does not prove remediation or recovery.</td><td>28/10/2026</td><td>28/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/fcj-workshop/content/2-Proposal/_index.md">Project Proposal</a></td></tr>
 </tbody></table>
 
 </div>
 
 ## Week 4 Achievements
 
-**Project outcome — Implemented / partially completed:** application Terraform and a separate bootstrap design exist. Readiness reports distinguish local/static configuration from deployed infrastructure; bootstrap/state work was not established by the early offline snapshots.
+Requirements and architecture boundaries are captured in project artifacts; this weekly placement is reconstructed.
 
-[← Worklog overview](../) · [Week 3](../1.3-week3/) · [Week 5 →](../1.5-week5/)
+[← Week 3](../1.3-week3/) · [Week 5 →](../1.5-week5/)

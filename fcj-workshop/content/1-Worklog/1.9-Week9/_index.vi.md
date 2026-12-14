@@ -12,7 +12,7 @@ pre: " <b> 1.9. </b> "
 
 ## Mục tiêu Tuần 9
 
-Tổng hợp failure mode, regression test, security review và giới hạn recovery trước khi xem thiết kế sẵn sàng deploy.
+Rà soát tiêu chí verification cho deployment, độ tin cậy và giới hạn vận hành trước khi xem live evidence là đã được xác lập.
 
 ## Công việc cần thực hiện trong tuần
 
@@ -29,17 +29,17 @@ Tổng hợp failure mode, regression test, security review và giới hạn rec
 <th scope="col">Ngày hoàn tất</th>
 <th scope="col">Tài liệu tham khảo</th>
 </tr></thead><tbody>
-<tr><td>Ngày 2</td><td>Rà soát test cho event sai định dạng và input bị từ chối để hiểu các nhánh validation lỗi.</td><td>26/11/2026</td><td>26/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/tests">Tests</a></td></tr>
-<tr><td>Ngày 3</td><td>Kiểm tra test retry, event trùng và trạng thái điều phối; phân biệt hành vi mô phỏng với cam kết của dịch vụ cloud.</td><td>27/11/2026</td><td>27/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/tests/test_pr_lifecycle_recovery.py">Test pr lifecycle recovery.py</a></td></tr>
-<tr><td>Ngày 4</td><td>Đọc troubleshooting và recovery note cho trường hợp kết quả PR từ API bên ngoài chưa rõ hoặc xử lý tự động bị dừng.</td><td>30/11/2026</td><td>30/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/troubleshooting.md">Troubleshooting.md</a></td></tr>
-<tr><td>Ngày 5</td><td>Rà soát infrastructure contract tests và bằng chứng Terraform validation theo đúng phạm vi được nêu.</td><td>01/12/2026</td><td>01/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/tests/test_infrastructure_contract.py">Test infrastructure contract.py</a></td></tr>
-<tr><td>Ngày 6</td><td>Tổng hợp giả định reliability còn cần kiểm tra live được cấp quyền, không suy ra từ offline tests.</td><td>02/12/2026</td><td>02/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/offline-finalization-report.md">Offline finalization report.md</a></td></tr>
+<tr><td>Ngày 2</td><td>Rà soát test event sai định dạng và input bị từ chối cho nhánh validation lỗi.</td><td>26/11/2026</td><td>26/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/tests/">Offline tests</a></td></tr>
+<tr><td>Ngày 3</td><td>Kiểm tra test retry, event trùng, recovery; phân biệt mô phỏng với cam kết cloud.</td><td>27/11/2026</td><td>27/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/tests/test_pr_lifecycle_recovery.py">PR lifecycle recovery tests</a></td></tr>
+<tr><td>Ngày 4</td><td>Rà soát ghi chú vận hành về kết quả GitHub chưa rõ, retry và failure destination.</td><td>30/11/2026</td><td>30/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/troubleshooting.md">Troubleshooting guide</a></td></tr>
+<tr><td>Ngày 5</td><td>Đối chiếu infrastructure-contract test với cấu hình AWS và xác định điều mỗi loại không chứng minh.</td><td>01/12/2026</td><td>01/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/tests/test_infrastructure_contract.py">Infrastructure contract tests</a></td></tr>
+<tr><td>Ngày 6</td><td>Liệt kê câu hỏi live verification và chỉ dùng evidence có ngày cho checkpoint được ghi nhận.</td><td>02/12/2026</td><td>02/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/phase-m-o-completion-report.md">Phase M/O completion report</a></td></tr>
 </tbody></table>
 
 </div>
 
 ## Kết quả Tuần 9
 
-**Kết quả dự án — Partially completed / offline verified ở checkpoint sau:** có regression coverage và hồ sơ remediation, nhưng checkpoint/số test thuộc các báo cáo tháng 12, không phải bằng chứng riêng của tuần này. Fake offline không chứng minh semantics live của DynamoDB/GitHub/AWS hoặc exactly-once.
+Artifact reliability/bảo mật có trong dự án; báo cáo offline sau này không ghi lùi thành live verification.
 
-[← Tổng quan Worklog](../) · [Tuần 8](../1.8-week8/) · [Tuần 10 →](../1.10-week10/)
+[← Tuần 8](../1.8-week8/) · [Tuần 10 →](../1.10-week10/)

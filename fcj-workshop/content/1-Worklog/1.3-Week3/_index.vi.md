@@ -12,7 +12,7 @@ pre: " <b> 1.3. </b> "
 
 ## Mục tiêu Tuần 3
 
-Chuyển ý tưởng dự án thành kiến trúc dễ hiểu và xác định điều kiện tiên quyết, ranh giới kiểm soát và kết quả cần quan sát.
+Nghiên cứu công nghệ hỗ trợ và xác định bài toán incident, kiến trúc, yêu cầu và ranh giới an toàn.
 
 ## Công việc cần thực hiện trong tuần
 
@@ -29,17 +29,17 @@ Chuyển ý tưởng dự án thành kiến trúc dễ hiểu và xác định �
 <th scope="col">Ngày hoàn tất</th>
 <th scope="col">Tài liệu tham khảo</th>
 </tr></thead><tbody>
-<tr><td>Ngày 2</td><td>Rà soát sơ đồ kiến trúc và mô tả trách nhiệm từng thành phần từ alarm routing đến pull request đề xuất.</td><td>15/10/2026</td><td>15/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/workshop/architecture.vi-en.md">Architecture.vi en.md</a></td></tr>
-<tr><td>Ngày 3</td><td>Đối chiếu trình tự Workshop với Proposal để tài liệu thực hành đi theo luồng triển khai.</td><td>16/10/2026</td><td>16/10/2026</td><td><a href="https://mzanh289.github.io/AWS-Self-Healing/5-workshop/">Workshop</a></td></tr>
-<tr><td>Ngày 4</td><td>Làm rõ ranh giới phê duyệt và ghi lại điều agent có thể đề xuất so với quyết định cần con người review.</td><td>19/10/2026</td><td>19/10/2026</td><td><a href="https://mzanh289.github.io/AWS-Self-Healing/2-proposal/">Proposal</a></td></tr>
-<tr><td>Ngày 5</td><td>Đối chiếu thuật ngữ song ngữ về incident, evidence, validation, đề xuất remediation và recovery để hai phiên bản tương đương.</td><td>20/10/2026</td><td>20/10/2026</td><td><a href="https://mzanh289.github.io/AWS-Self-Healing/5-workshop/5.1-workshop-overview/">Workshop overview</a></td></tr>
-<tr><td>Ngày 6</td><td>Chỉnh cách mô tả dự án để không gọi một pull request đề xuất là dịch vụ đã tự động khôi phục.</td><td>21/10/2026</td><td>21/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/summary.md">Summary.md</a></td></tr>
+<tr><td>Ngày 2</td><td>Nghiên cứu vai trò SQS, SNS, DynamoDB trong xử lý bất đồng bộ, thông báo và điều phối.</td><td>15/10/2026</td><td>15/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/fcj-workshop/content/2-Proposal/_index.md">Project Proposal</a></td></tr>
+<tr><td>Ngày 3</td><td>Rà soát Python Lambda và GitHub API cần cho workflow đề xuất remediation có kiểm soát.</td><td>16/10/2026</td><td>16/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/workshop/architecture.vi-en.md">Architecture</a></td></tr>
+<tr><td>Ngày 4</td><td>Tìm hiểu Amazon Bedrock và phát triển có AI hỗ trợ như thành phần suy luận có đầu ra được validation.</td><td>19/10/2026</td><td>19/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/fcj-workshop/content/2-Proposal/_index.md">Project Proposal</a></td></tr>
+<tr><td>Ngày 5</td><td>Nghiên cứu Terraform/IaC, gồm mối quan tâm riêng về bootstrap state và ứng dụng.</td><td>20/10/2026</td><td>20/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/terraform/">Terraform configuration</a></td></tr>
+<tr><td>Ngày 6</td><td>Xác định incident, yêu cầu và ranh giới an toàn: đề xuất PR để người review, không tự động recovery production.</td><td>21/10/2026</td><td>21/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/fcj-workshop/content/2-Proposal/_index.md">Project Proposal</a></td></tr>
 </tbody></table>
 
 </div>
 
 ## Kết quả Tuần 3
 
-**Kết quả dự án — Implemented:** dự án có source kiến trúc và tài liệu Workshop song ngữ mô tả luồng dịch vụ, approval gate và ranh giới PR-không-phải-recovery. Không có ghi nhận chính xác tuần tạo từng artifact thiết kế.
+Lựa chọn công nghệ, kiến trúc và ranh giới an toàn được tài liệu hóa ở cấp dự án. Tuần này dành cho nghiên cứu và thiết kế; phần hướng dẫn chỉ thuộc giai đoạn cuối.
 
-[← Tổng quan Worklog](../) · [Tuần 2](../1.2-week2/) · [Tuần 4 →](../1.4-week4/)
+[← Tuần 2](../1.2-week2/) · [Tuần 4 →](../1.4-week4/)

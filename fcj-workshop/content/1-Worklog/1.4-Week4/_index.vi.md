@@ -12,7 +12,7 @@ pre: " <b> 1.4. </b> "
 
 ## Mục tiêu Tuần 4
 
-Hiểu cách hai Terraform root của ứng dụng và bootstrap mô tả hạ tầng, cấu hình, ý định IAM và lựa chọn quản lý state.
+Chuyển bài toán dự án thành yêu cầu và kiến trúc cấp thành phần trước khi triển khai.
 
 ## Công việc cần thực hiện trong tuần
 
@@ -29,17 +29,17 @@ Hiểu cách hai Terraform root của ứng dụng và bootstrap mô tả hạ t
 <th scope="col">Ngày hoàn tất</th>
 <th scope="col">Tài liệu tham khảo</th>
 </tr></thead><tbody>
-<tr><td>Ngày 2</td><td>Kiểm tra hai thư mục Terraform application và bootstrap, phân biệt tài nguyên khởi tạo state với stack ứng dụng.</td><td>22/10/2026</td><td>22/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/terraform">Terraform</a></td></tr>
-<tr><td>Ngày 3</td><td>Rà soát cấu hình hạ tầng của demo Lambda, Orchestrator Lambda và execution role.</td><td>23/10/2026</td><td>23/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/terraform">Terraform</a></td></tr>
-<tr><td>Ngày 4</td><td>Theo dõi cấu hình alarm, EventBridge, queue và notification theo vai trò được mô tả trong kiến trúc.</td><td>26/10/2026</td><td>26/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/workshop/architecture.vi-en.md">Architecture.vi en.md</a></td></tr>
-<tr><td>Ngày 5</td><td>Đọc yêu cầu remote state và điều kiện triển khai; phân biệt cấu hình trong source với bằng chứng apply trên môi trường live.</td><td>27/10/2026</td><td>27/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/workshop/deployment.md">Deployment.md</a></td></tr>
-<tr><td>Ngày 6</td><td>Ghi nhận phạm vi validation hạ tầng và tuyên bố deployment theo báo cáo có ngày, không suy luận deployment chỉ từ tệp Terraform.</td><td>28/10/2026</td><td>28/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/planning/terraform-state-backend.md">Terraform state backend.md</a></td></tr>
+<tr><td>Ngày 2</td><td>Đặc tả lỗi thiếu cấu hình có kiểm soát và dấu hiệu quan sát dự kiến ở demo Lambda.</td><td>22/10/2026</td><td>22/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/lambda/demo/handler.py">Demo Lambda handler</a></td></tr>
+<tr><td>Ngày 3</td><td>Lập sơ đồ alarm, EventBridge rule, Orchestrator, nguồn evidence và đầu ra đề xuất như thành phần hệ thống.</td><td>23/10/2026</td><td>23/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/workshop/architecture.vi-en.md">Architecture</a></td></tr>
+<tr><td>Ngày 4</td><td>Phân biệt yêu cầu chức năng với yêu cầu least privilege, evidence có giới hạn và kiểm soát chi phí.</td><td>26/10/2026</td><td>26/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/fcj-workshop/content/2-Proposal/_index.md">Project Proposal</a></td></tr>
+<tr><td>Ngày 5</td><td>Xác định điều kiện từ chối/escalation cho event không hợp lệ, patch không an toàn và kết quả ngoài chưa rõ.</td><td>27/10/2026</td><td>27/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/security.md">Security documentation</a></td></tr>
+<tr><td>Ngày 6</td><td>Ghi nhận ranh giới acceptance: PR đề xuất cần người review, không chứng minh remediation hay recovery.</td><td>28/10/2026</td><td>28/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/fcj-workshop/content/2-Proposal/_index.md">Project Proposal</a></td></tr>
 </tbody></table>
 
 </div>
 
 ## Kết quả Tuần 4
 
-**Kết quả dự án — Implemented / partially completed:** Terraform ứng dụng và thiết kế bootstrap riêng hiện có trong repository. Báo cáo readiness phân biệt cấu hình local/tĩnh với hạ tầng đã deploy; các snapshot offline ban đầu chưa xác nhận bootstrap/state đã được thực hiện.
+Yêu cầu và ranh giới kiến trúc có trong artifact dự án; việc phân bổ tuần được dựng lại.
 
-[← Tổng quan Worklog](../) · [Tuần 3](../1.3-week3/) · [Tuần 5 →](../1.5-week5/)
+[← Tuần 3](../1.3-week3/) · [Tuần 5 →](../1.5-week5/)

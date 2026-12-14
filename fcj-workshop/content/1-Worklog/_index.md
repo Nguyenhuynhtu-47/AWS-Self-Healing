@@ -10,7 +10,7 @@ pre: " <b> 1. </b> "
 
 This Worklog follows the supplied internship period **01 October–20 December 2026**. It organizes the AWS Self-Healing project and Workshop progression into the 12 reporting windows below. The task date ranges inside each week are **editorial groupings** based on the Proposal timeline, Workshop learning path, repository artifacts, reports, and available handover evidence; they are not a contemporaneous timesheet or proof that a specific task occurred on each listed day.
 
-The progression moves from project scope and serverless architecture (Weeks 1–3), through Terraform and application development (Weeks 4–6), guardrails, model/PR workflow and reliability (Weeks 7–9), repository/readiness review (Week 10), dated offline reports and later handover-reported live evidence (Week 11), then a planned final review and handover (Week 12). Project status and week-specific dates are kept distinct. Week 12 is a four-day final period and remains planned until it has taken place.
+The progression follows the Proposal timeline: AWS/cloud and event-driven fundamentals, technology research and architecture design (Weeks 1–3); requirements, development, and offline tests (Weeks 4–6); AWS bootstrap and deployment (Weeks 7–9); live verification and evidence review (Weeks 10–11); and Workshop documentation and handover (Week 12). Week-specific dates are reconstructed from the agreed reporting windows; dated evidence is not backdated. Project status and week-specific dates are kept distinct. Week 12 is a four-day final period and remains planned until it has taken place.
 
 ## How to read the weekly entries
 
@@ -33,11 +33,11 @@ Each page contains objectives, grouped task/date ranges, reference links and ach
 
 ## Project progression at a glance
 
-- **Scope and architecture:** identify the Lambda incident scenario, map CloudWatch/EventBridge/Orchestrator flow, and define human-review and trust boundaries.
-- **Implementation:** inspect Terraform and Python Lambda components, event handling, bounded evidence collection, model response validation, patch validation and GitHub PR lifecycle.
-- **Reliability and security:** review redaction limitations, incident coordination, failure queues, manual reconciliation and regression coverage.
-- **Verification and handover:** keep dated offline checks separate from the later handover-reported AWS/Bedrock-to-PR run; no merge or post-remediation recovery is asserted.
-- **Final period:** complete the final review only after 17–20 December and update achievements from actual outcomes.
+- **Research and design (Weeks 1–3):** learn AWS and event-driven fundamentals, select technologies, and define the incident problem, architecture, and safety boundaries.
+- **Requirements, development, and offline tests (Weeks 4–6):** refine the architecture, build the Python workflow and event/coordination controls, then distinguish offline tests from AWS behavior.
+- **AWS bootstrap and deployment (Weeks 7–9):** review state bootstrap, deployment prerequisites, infrastructure execution, and operational controls.
+- **Live verification and evidence (Weeks 10–11):** assess readiness, preserve dated offline checkpoints, and qualify later handover-reported live evidence; no merge or post-remediation recovery is asserted.
+- **Workshop and handover (Week 12):** the 17–18 December weekday entries remain planned as of the 13 December checkpoint; update them only from actual outcomes.
 
 > [!NOTE]
 > This is a reconstructed project-learning narrative, not a day-by-day attendance record. The Proposal gives phase-level time blocks; individual tasks are organized across supplied weeks for readability. Confirm or adjust the grouping if a contemporaneous personal log is available.

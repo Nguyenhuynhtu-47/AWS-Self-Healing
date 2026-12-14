@@ -12,7 +12,7 @@ pre: " <b> 1.3. </b> "
 
 ## Week 3 Objectives
 
-Turn the project idea into an understandable architecture and identify prerequisites, control boundaries, and measurable outputs.
+Research supporting technologies and define the incident problem, architecture, requirements, and safety boundaries.
 
 ## Tasks to be carried out this week
 
@@ -20,7 +20,7 @@ Turn the project idea into an understandable architecture and identify prerequis
 
 <div class="worklog-table">
 
-**Date and reconstruction note:** Start Date and Completion Date are calculated from the calendar weekdays (Monday–Friday) that fall within the existing reporting period above. A one-day activity has the same start and completion date. “Day 2”–“Day 6” are row labels, not weekday names. Daily task descriptions are editorial reconstructions from the existing weekly narrative and linked project artifacts; they are not contemporaneous timesheet records. The partial 17–20 December reporting period contains only Thursday 17 December and Friday 18 December as weekdays within the internship; the weekend dates are not assigned work rows.
+**Date and reconstruction note:** Start Date and Completion Date are calculated from the calendar weekdays (Monday–Friday) that fall within the existing reporting period above. A one-day activity has the same start and completion date. “Day 2”–“Day 6” are row labels, not weekday names. Daily task descriptions are editorial reconstructions from the existing weekly narrative and linked project artifacts; they are not contemporaneous timesheet records. The partial 17–20 December reporting period contains only Thursday 17 December and Friday 18 December as weekdays within the internship; weekend dates are not assigned work rows.
 
 <table><thead><tr>
 <th scope="col">Day</th>
@@ -29,17 +29,17 @@ Turn the project idea into an understandable architecture and identify prerequis
 <th scope="col">Completion Date</th>
 <th scope="col">Reference Material</th>
 </tr></thead><tbody>
-<tr><td>Day 2</td><td>Review the architecture diagrams and describe the component responsibilities from alarm routing through the proposed pull request.</td><td>15/10/2026</td><td>15/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/workshop/architecture.vi-en.md">Architecture.vi en.md</a></td></tr>
-<tr><td>Day 3</td><td>Compare the Workshop sequence with the project proposal so that learning material follows the implementation flow.</td><td>16/10/2026</td><td>16/10/2026</td><td><a href="https://mzanh289.github.io/AWS-Self-Healing/5-workshop/">Workshop</a></td></tr>
-<tr><td>Day 4</td><td>Clarify the approval boundary and document what the agent can propose versus what a human must review and decide.</td><td>19/10/2026</td><td>19/10/2026</td><td><a href="https://mzanh289.github.io/AWS-Self-Healing/2-proposal/">Proposal</a></td></tr>
-<tr><td>Day 5</td><td>Check bilingual terminology for incident, evidence, validation, remediation proposal, and recovery so the two versions remain aligned.</td><td>20/10/2026</td><td>20/10/2026</td><td><a href="https://mzanh289.github.io/AWS-Self-Healing/5-workshop/5.1-workshop-overview/">Workshop overview</a></td></tr>
-<tr><td>Day 6</td><td>Update the project explanation to avoid describing a proposed pull request as an automatically recovered service.</td><td>21/10/2026</td><td>21/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/summary.md">Summary.md</a></td></tr>
+<tr><td>Day 2</td><td>Research SQS, SNS, and DynamoDB roles in asynchronous processing, notifications, and coordination.</td><td>15/10/2026</td><td>15/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/fcj-workshop/content/2-Proposal/_index.md">Project Proposal</a></td></tr>
+<tr><td>Day 3</td><td>Review Python Lambda and GitHub API concepts needed for a controlled remediation-proposal workflow.</td><td>16/10/2026</td><td>16/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/workshop/architecture.vi-en.md">Architecture</a></td></tr>
+<tr><td>Day 4</td><td>Study Amazon Bedrock and AI-assisted development as a reasoning component with validated outputs.</td><td>19/10/2026</td><td>19/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/fcj-workshop/content/2-Proposal/_index.md">Project Proposal</a></td></tr>
+<tr><td>Day 5</td><td>Research Terraform and Infrastructure as Code, including separate state-bootstrap and application concerns.</td><td>20/10/2026</td><td>20/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/terraform/">Terraform configuration</a></td></tr>
+<tr><td>Day 6</td><td>Define the controlled incident, requirements, and safety boundary: propose a PR for human review, not automatic production recovery.</td><td>21/10/2026</td><td>21/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/fcj-workshop/content/2-Proposal/_index.md">Project Proposal</a></td></tr>
 </tbody></table>
 
 </div>
 
 ## Week 3 Achievements
 
-**Project outcome — Implemented:** the project has an architecture source and bilingual Workshop material describing the service flow, approval gates, and PR-not-recovery boundary. The exact week in which each design artifact was produced is not recorded.
+Technology choices, architecture, and safety boundaries are documented at project level. This week is allocated to research and design; instructional delivery is reserved for the final phase.
 
-[← Worklog overview](../) · [Week 2](../1.2-week2/) · [Week 4 →](../1.4-week4/)
+[← Week 2](../1.2-week2/) · [Week 4 →](../1.4-week4/)
