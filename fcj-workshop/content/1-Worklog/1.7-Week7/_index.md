@@ -20,7 +20,7 @@ Learn how bounded evidence, heuristic redaction, model adapters, and response va
 
 <div class="worklog-table">
 
-**Daily-entry note:** The five Day 2–Day 6 entries below are editorial reconstructions from the existing weekly narrative and linked project artifacts, not contemporaneous timesheet records. Exact task-level dates were not available, so dates are marked “Not recorded”; the reporting period above is preserved. Report dates identify evidence checkpoints, not necessarily when the underlying work occurred.
+**Date and reconstruction note:** Start Date and Completion Date are calculated from the calendar weekdays (Monday–Friday) that fall within the existing reporting period above. A one-day activity has the same start and completion date. “Day 2”–“Day 6” are row labels, not weekday names. Daily task descriptions are editorial reconstructions from the existing weekly narrative and linked project artifacts; they are not contemporaneous timesheet records. The partial 17–20 December reporting period contains only Thursday 17 December and Friday 18 December as weekdays within the internship; the weekend dates are not assigned work rows.
 
 <table><thead><tr>
 <th scope="col">Day</th>
@@ -29,11 +29,11 @@ Learn how bounded evidence, heuristic redaction, model adapters, and response va
 <th scope="col">Completion Date</th>
 <th scope="col">Reference Material</th>
 </tr></thead><tbody>
-<tr><td>Day 2</td><td>Inspect the bounded evidence-collection path and identify the intended limits on log and repository data.</td><td>Not recorded</td><td>Not recorded</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/lambda/orchestrator">Orchestrator</a></td></tr>
-<tr><td>Day 3</td><td>Review the allowlist used for GitHub file collection and the security rationale for restricting repository paths.</td><td>Not recorded</td><td>Not recorded</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/security.md">Security.md</a></td></tr>
-<tr><td>Day 4</td><td>Study redaction and its tests; note that heuristic redaction reduces exposure but does not prove all sensitive data is removed.</td><td>Not recorded</td><td>Not recorded</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/tests/test_redaction.py">Test redaction.py</a></td></tr>
-<tr><td>Day 5</td><td>Trace the model client modes and response validation that prevent an unstructured model answer from becoming a patch automatically.</td><td>Not recorded</td><td>Not recorded</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/tests/test_model_response_validation.py">Test model response validation.py</a></td></tr>
-<tr><td>Day 6</td><td>Document the distinction between offline/mock validation and the later handover-reported live Bedrock run.</td><td>Not recorded</td><td>Not recorded</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md">HANDOVER REPORT.md</a></td></tr>
+<tr><td>Day 2</td><td>Inspect the bounded evidence-collection path and identify the intended limits on log and repository data.</td><td>12/11/2026</td><td>12/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/lambda/orchestrator">Orchestrator</a></td></tr>
+<tr><td>Day 3</td><td>Review the allowlist used for GitHub file collection and the security rationale for restricting repository paths.</td><td>13/11/2026</td><td>13/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/security.md">Security.md</a></td></tr>
+<tr><td>Day 4</td><td>Study redaction and its tests; note that heuristic redaction reduces exposure but does not prove all sensitive data is removed.</td><td>16/11/2026</td><td>16/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/tests/test_redaction.py">Test redaction.py</a></td></tr>
+<tr><td>Day 5</td><td>Trace the model client modes and response validation that prevent an unstructured model answer from becoming a patch automatically.</td><td>17/11/2026</td><td>17/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/tests/test_model_response_validation.py">Test model response validation.py</a></td></tr>
+<tr><td>Day 6</td><td>Document the distinction between offline/mock validation and the later handover-reported live Bedrock run.</td><td>18/11/2026</td><td>18/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md">HANDOVER REPORT.md</a></td></tr>
 </tbody></table>
 
 </div>

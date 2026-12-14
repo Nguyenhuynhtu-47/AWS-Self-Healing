@@ -20,7 +20,7 @@ Lần theo ranh giới ứng dụng Python từ lỗi demo xác định tới Or
 
 <div class="worklog-table">
 
-**Ghi chú về các mục theo ngày:** Năm mục Day 2–Day 6 dưới đây là nội dung biên tập dựng lại từ tường thuật tuần và artifact dự án được liên kết, không phải timesheet được ghi đồng thời. Không có ngày cụ thể cho từng công việc nên các ô ngày ghi “Chưa được ghi nhận”; kỳ báo cáo ở trên được giữ nguyên. Ngày trong báo cáo là checkpoint của evidence, không nhất thiết là ngày công việc gốc diễn ra.
+**Ghi chú về ngày và nội dung dựng lại:** Ngày bắt đầu và ngày hoàn tất được tính theo các ngày trong tuần (Thứ Hai–Thứ Sáu) nằm trong kỳ báo cáo hiện có ở trên. Với công việc trong một ngày, hai ngày này giống nhau. “Ngày 2”–“Ngày 6” là nhãn dòng, không phải tên thứ. Mô tả công việc hằng ngày được biên tập dựng lại từ nội dung tường thuật tuần và artifact dự án đã liên kết; đây không phải timesheet được ghi đồng thời. Kỳ báo cáo rút gọn 17–20/12 chỉ có Thứ Năm 17/12 và Thứ Sáu 18/12 là ngày trong tuần trước khi kết thúc kỳ thực tập; hai ngày cuối tuần không được tính thành dòng công việc.
 
 <table><thead><tr>
 <th scope="col">Ngày</th>
@@ -29,11 +29,11 @@ Lần theo ranh giới ứng dụng Python từ lỗi demo xác định tới Or
 <th scope="col">Ngày hoàn tất</th>
 <th scope="col">Tài liệu tham khảo</th>
 </tr></thead><tbody>
-<tr><td>Ngày 2</td><td>Kiểm tra handler của demo Lambda và lỗi cấu hình có kiểm soát dùng làm tín hiệu incident.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/lambda/demo/handler.py">Handler.py</a></td></tr>
-<tr><td>Ngày 3</td><td>Rà soát điểm vào Orchestrator và phân biệt validation event với các hành động tiếp theo của workflow.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/lambda/orchestrator/handler.py">Handler.py</a></td></tr>
-<tr><td>Ngày 4</td><td>Theo dõi các module phối hợp incident context, evidence, kết quả model và chuẩn bị pull request.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/lambda/orchestrator">Orchestrator</a></td></tr>
-<tr><td>Ngày 5</td><td>Đọc offline pipeline tests để hiểu hành vi workflow nào được kiểm tra bằng test client có kiểm soát.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/tests/test_pipeline.py">Test pipeline.py</a></td></tr>
-<tr><td>Ngày 6</td><td>Đối chiếu trách nhiệm module với Workshop và ghi nhận khoảng trống mà không xem offline test là xác minh AWS live.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://mzanh289.github.io/AWS-Self-Healing/5-workshop/5.4-verification-and-testing/">Verification and testing</a></td></tr>
+<tr><td>Ngày 2</td><td>Kiểm tra handler của demo Lambda và lỗi cấu hình có kiểm soát dùng làm tín hiệu incident.</td><td>29/10/2026</td><td>29/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/lambda/demo/handler.py">Handler.py</a></td></tr>
+<tr><td>Ngày 3</td><td>Rà soát điểm vào Orchestrator và phân biệt validation event với các hành động tiếp theo của workflow.</td><td>30/10/2026</td><td>30/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/lambda/orchestrator/handler.py">Handler.py</a></td></tr>
+<tr><td>Ngày 4</td><td>Theo dõi các module phối hợp incident context, evidence, kết quả model và chuẩn bị pull request.</td><td>02/11/2026</td><td>02/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/lambda/orchestrator">Orchestrator</a></td></tr>
+<tr><td>Ngày 5</td><td>Đọc offline pipeline tests để hiểu hành vi workflow nào được kiểm tra bằng test client có kiểm soát.</td><td>03/11/2026</td><td>03/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/tests/test_pipeline.py">Test pipeline.py</a></td></tr>
+<tr><td>Ngày 6</td><td>Đối chiếu trách nhiệm module với Workshop và ghi nhận khoảng trống mà không xem offline test là xác minh AWS live.</td><td>04/11/2026</td><td>04/11/2026</td><td><a href="https://mzanh289.github.io/AWS-Self-Healing/5-workshop/5.4-verification-and-testing/">Verification and testing</a></td></tr>
 </tbody></table>
 
 </div>

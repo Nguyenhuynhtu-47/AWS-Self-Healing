@@ -13,17 +13,20 @@ Chào mừng bạn đến với báo cáo thực tập và Workshop song ngữ *
 
 AWS Self-Healing là dự án serverless hướng sự kiện trên AWS (`us-east-1`). Hệ thống mô phỏng một lỗi cấu hình Lambda có kiểm soát, chuyển cảnh báo qua CloudWatch và EventBridge, thu thập log trong phạm vi giới hạn cùng các tệp GitHub trong allowlist, kiểm tra đề xuất remediation có cấu trúc, rồi mở **GitHub Pull Request cần con người review**. Hệ thống không tự merge hoặc tự áp dụng thay đổi đề xuất vào production.
 
-### Thông tin sinh viên
+### Thông tin sinh viên:
 
 <div class="student-profile">
-  <img class="student-profile-photo" src="/images/minhdanh.jpg" alt="Ảnh của Chau Võ Minh Danh" loading="lazy">
-  <table>
-    <tbody>
-      <tr><th scope="row">Họ và tên</th><td>Chau Võ Minh Danh</td></tr>
-      <tr><th scope="row">Trường đại học</th><td>Trường Đại học Sư phạm Kỹ thuật Thành phố Hồ Chí Minh (HCMUTE)</td></tr>
-      <tr><th scope="row">Thời gian thực tập</th><td>01/10/2026 – 20/12/2026</td></tr>
-    </tbody>
-  </table>
+  <div class="student-profile-fields">
+    <p><strong>Họ và tên:</strong> Chau Võ Minh Danh</p>
+    <p><strong>Số điện thoại:</strong> 0846297967</p>
+    <p><strong>Email:</strong> minhdanh2824@gmail.com</p>
+    <p><strong>Trường:</strong> Trường Đại học Sư phạm Kỹ thuật Thành phố Hồ Chí Minh (HCMUTE)</p>
+    <p><strong>Chuyên ngành:</strong> Kỹ thuật phần mềm</p>
+    <p><strong>Đơn vị thực tập:</strong> Amazon Web Services Viet Nam Company Limited</p>
+    <p><strong>Vị trí thực tập:</strong> Workforce Bootcamp - First Cloud AI Journey</p>
+    <p><strong>Thời gian thực tập:</strong> 01/10/2026 – 20/12/2026</p>
+  </div>
+  <img class="student-profile-photo" src="/images/minhdanh.jpg" alt="Ảnh chân dung Chau Võ Minh Danh" loading="lazy">
 </div>
 
 ### Nội dung báo cáo

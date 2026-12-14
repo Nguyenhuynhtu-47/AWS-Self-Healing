@@ -20,7 +20,7 @@ Consolidate failure modes, regression testing, security review, and recovery lim
 
 <div class="worklog-table">
 
-**Daily-entry note:** The five Day 2–Day 6 entries below are editorial reconstructions from the existing weekly narrative and linked project artifacts, not contemporaneous timesheet records. Exact task-level dates were not available, so dates are marked “Not recorded”; the reporting period above is preserved. Report dates identify evidence checkpoints, not necessarily when the underlying work occurred.
+**Date and reconstruction note:** Start Date and Completion Date are calculated from the calendar weekdays (Monday–Friday) that fall within the existing reporting period above. A one-day activity has the same start and completion date. “Day 2”–“Day 6” are row labels, not weekday names. Daily task descriptions are editorial reconstructions from the existing weekly narrative and linked project artifacts; they are not contemporaneous timesheet records. The partial 17–20 December reporting period contains only Thursday 17 December and Friday 18 December as weekdays within the internship; the weekend dates are not assigned work rows.
 
 <table><thead><tr>
 <th scope="col">Day</th>
@@ -29,11 +29,11 @@ Consolidate failure modes, regression testing, security review, and recovery lim
 <th scope="col">Completion Date</th>
 <th scope="col">Reference Material</th>
 </tr></thead><tbody>
-<tr><td>Day 2</td><td>Review tests for malformed events and rejected inputs to understand negative-path validation.</td><td>Not recorded</td><td>Not recorded</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/tests">Tests</a></td></tr>
-<tr><td>Day 3</td><td>Inspect tests for retries, duplicate events, and coordination state; distinguish modeled behavior from cloud-service guarantees.</td><td>Not recorded</td><td>Not recorded</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/tests/test_pr_lifecycle_recovery.py">Test pr lifecycle recovery.py</a></td></tr>
-<tr><td>Day 4</td><td>Read troubleshooting and recovery notes for cases where an external PR outcome is ambiguous or automated processing stops.</td><td>Not recorded</td><td>Not recorded</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/troubleshooting.md">Troubleshooting.md</a></td></tr>
-<tr><td>Day 5</td><td>Review infrastructure contract tests and Terraform validation evidence for their explicit scope.</td><td>Not recorded</td><td>Not recorded</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/tests/test_infrastructure_contract.py">Test infrastructure contract.py</a></td></tr>
-<tr><td>Day 6</td><td>Summarize remaining reliability assumptions that require authorized live testing rather than inferring them from offline tests.</td><td>Not recorded</td><td>Not recorded</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/offline-finalization-report.md">Offline finalization report.md</a></td></tr>
+<tr><td>Day 2</td><td>Review tests for malformed events and rejected inputs to understand negative-path validation.</td><td>26/11/2026</td><td>26/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/tests">Tests</a></td></tr>
+<tr><td>Day 3</td><td>Inspect tests for retries, duplicate events, and coordination state; distinguish modeled behavior from cloud-service guarantees.</td><td>27/11/2026</td><td>27/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/tests/test_pr_lifecycle_recovery.py">Test pr lifecycle recovery.py</a></td></tr>
+<tr><td>Day 4</td><td>Read troubleshooting and recovery notes for cases where an external PR outcome is ambiguous or automated processing stops.</td><td>30/11/2026</td><td>30/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/troubleshooting.md">Troubleshooting.md</a></td></tr>
+<tr><td>Day 5</td><td>Review infrastructure contract tests and Terraform validation evidence for their explicit scope.</td><td>01/12/2026</td><td>01/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/tests/test_infrastructure_contract.py">Test infrastructure contract.py</a></td></tr>
+<tr><td>Day 6</td><td>Summarize remaining reliability assumptions that require authorized live testing rather than inferring them from offline tests.</td><td>02/12/2026</td><td>02/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/offline-finalization-report.md">Offline finalization report.md</a></td></tr>
 </tbody></table>
 
 </div>

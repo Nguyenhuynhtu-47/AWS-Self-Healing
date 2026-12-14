@@ -20,7 +20,7 @@ Dùng kỳ báo cáo cuối bốn ngày để hoàn thiện báo cáo, đối so
 
 <div class="worklog-table">
 
-**Ghi chú về các mục theo ngày:** Năm mục Day 2–Day 6 dưới đây là nội dung biên tập dựng lại từ tường thuật tuần và artifact dự án được liên kết, không phải timesheet được ghi đồng thời. Không có ngày cụ thể cho từng công việc nên các ô ngày ghi “Chưa được ghi nhận”; kỳ báo cáo ở trên được giữ nguyên. Ngày trong báo cáo là checkpoint của evidence, không nhất thiết là ngày công việc gốc diễn ra.
+**Ghi chú về ngày và nội dung dựng lại:** Ngày bắt đầu và ngày hoàn tất được tính theo các ngày trong tuần (Thứ Hai–Thứ Sáu) nằm trong kỳ báo cáo hiện có ở trên. Với công việc trong một ngày, hai ngày này giống nhau. “Ngày 2”–“Ngày 6” là nhãn dòng, không phải tên thứ. Mô tả công việc hằng ngày được biên tập dựng lại từ nội dung tường thuật tuần và artifact dự án đã liên kết; đây không phải timesheet được ghi đồng thời. Kỳ báo cáo rút gọn 17–20/12 chỉ có Thứ Năm 17/12 và Thứ Sáu 18/12 là ngày trong tuần trước khi kết thúc kỳ thực tập; hai ngày cuối tuần không được tính thành dòng công việc.
 
 <table><thead><tr>
 <th scope="col">Ngày</th>
@@ -29,11 +29,8 @@ Dùng kỳ báo cáo cuối bốn ngày để hoàn thiện báo cáo, đối so
 <th scope="col">Ngày hoàn tất</th>
 <th scope="col">Tài liệu tham khảo</th>
 </tr></thead><tbody>
-<tr><td>Ngày 2</td><td>Dự kiến: rà soát mục tiêu kỳ báo cáo cuối và xác nhận hoạt động nào thực sự hoàn tất sau checkpoint tài liệu ngày 13/12.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://mzanh289.github.io/AWS-Self-Healing/1-worklog/">Worklog</a></td></tr>
-<tr><td>Ngày 3</td><td>Dự kiến: thu thập ngày và evidence đồng thời cho công việc thực hiện từ 17–20/12; không suy luận công việc từ timestamp repository.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md">HANDOVER REPORT.md</a></td></tr>
-<tr><td>Ngày 4</td><td>Dự kiến: chỉ cập nhật handover Workshop bằng kết quả có thể dẫn tới source, test hoặc deployment evidence có ngày.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://mzanh289.github.io/AWS-Self-Healing/5-workshop/">Workshop</a></td></tr>
-<tr><td>Ngày 5</td><td>Dự kiến: xác minh các việc deployment, pull request, cleanup và health check còn mở bằng evidence được cấp quyền trước khi đổi trạng thái.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/workshop/evidence-checklist.md">Evidence checklist.md</a></td></tr>
-<tr><td>Ngày 6</td><td>Dự kiến: hoàn tất reflection thực tập và xác nhận đóng góp cá nhân; trang này không khẳng định công việc dự kiến đã diễn ra.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://mzanh289.github.io/AWS-Self-Healing/6-self-assessment/">Self assessment</a></td></tr>
+<tr><td>Ngày 2</td><td>Dự kiến: rà soát mục tiêu kỳ báo cáo cuối và xác nhận hoạt động nào thực sự hoàn tất sau checkpoint tài liệu ngày 13/12. Dự kiến: thu thập ngày và evidence đồng thời cho công việc thực hiện trong 17–20/12; không suy luận hoạt động từ timestamp repository.</td><td>17/12/2026</td><td>17/12/2026</td><td><a href="https://mzanh289.github.io/AWS-Self-Healing/1-worklog/">Worklog</a> · <a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md">HANDOVER REPORT.md</a></td></tr>
+<tr><td>Ngày 3</td><td>Dự kiến: chỉ cập nhật handover Workshop bằng kết quả có thể dẫn tới source, test hoặc deployment evidence có ngày. Dự kiến: xác minh các việc deployment, pull request, cleanup và health check còn mở bằng evidence được cấp quyền trước khi đổi trạng thái. Dự kiến: hoàn tất reflection thực tập và xác nhận đóng góp cá nhân; trang này không khẳng định công việc dự kiến đã diễn ra.</td><td>18/12/2026</td><td>18/12/2026</td><td><a href="https://mzanh289.github.io/AWS-Self-Healing/5-workshop/">Workshop</a> · <a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/workshop/evidence-checklist.md">Evidence checklist.md</a> · <a href="https://mzanh289.github.io/AWS-Self-Healing/6-self-assessment/">Self assessment</a></td></tr>
 </tbody></table>
 
 </div>

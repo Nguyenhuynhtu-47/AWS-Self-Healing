@@ -20,7 +20,7 @@ Hoàn tất rà soát readiness/remediation, giữ ranh giới giữa xác minh 
 
 <div class="worklog-table">
 
-**Ghi chú về các mục theo ngày:** Năm mục Day 2–Day 6 dưới đây là nội dung biên tập dựng lại từ tường thuật tuần và artifact dự án được liên kết, không phải timesheet được ghi đồng thời. Không có ngày cụ thể cho từng công việc nên các ô ngày ghi “Chưa được ghi nhận”; kỳ báo cáo ở trên được giữ nguyên. Ngày trong báo cáo là checkpoint của evidence, không nhất thiết là ngày công việc gốc diễn ra.
+**Ghi chú về ngày và nội dung dựng lại:** Ngày bắt đầu và ngày hoàn tất được tính theo các ngày trong tuần (Thứ Hai–Thứ Sáu) nằm trong kỳ báo cáo hiện có ở trên. Với công việc trong một ngày, hai ngày này giống nhau. “Ngày 2”–“Ngày 6” là nhãn dòng, không phải tên thứ. Mô tả công việc hằng ngày được biên tập dựng lại từ nội dung tường thuật tuần và artifact dự án đã liên kết; đây không phải timesheet được ghi đồng thời. Kỳ báo cáo rút gọn 17–20/12 chỉ có Thứ Năm 17/12 và Thứ Sáu 18/12 là ngày trong tuần trước khi kết thúc kỳ thực tập; hai ngày cuối tuần không được tính thành dòng công việc.
 
 <table><thead><tr>
 <th scope="col">Ngày</th>
@@ -29,11 +29,11 @@ Hoàn tất rà soát readiness/remediation, giữ ranh giới giữa xác minh 
 <th scope="col">Ngày hoàn tất</th>
 <th scope="col">Tài liệu tham khảo</th>
 </tr></thead><tbody>
-<tr><td>Ngày 2</td><td>Đối chiếu checkpoint Phase A–G (206 offline tests) với các snapshot Phase L và Phase M/O; không gộp số liệu thành tuyên bố test live.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/phase-a-g-readiness-report.md">Phase a g readiness report.md</a></td></tr>
-<tr><td>Ngày 3</td><td>Ghi nhận snapshot Phase L gồm 224 test pass là xác minh offline tại checkpoint của báo cáo đó.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/phase-l-completion-report.md">Phase l completion report.md</a></td></tr>
-<tr><td>Ngày 4</td><td>Ghi nhận báo cáo Phase M/O gồm 225 test pass trên 19 module là kết quả test offline.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/phase-m-o-completion-report.md">Phase m o completion report.md</a></td></tr>
-<tr><td>Ngày 5</td><td>Đọc handover và H-E2E records, trong đó báo cáo một lần chạy đã triển khai đi đến GitHub PR #2; đây là evidence được báo cáo, không phải kiểm tra độc lập AWS hiện tại.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md">HANDOVER REPORT.md</a></td></tr>
-<tr><td>Ngày 6</td><td>Nêu rõ điều chưa xác minh: PR được báo cáo chưa merge; triển khai bản sửa và recovery sau thay đổi chưa được chứng minh bằng các bản ghi này.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md">HANDOVER REPORT.md</a></td></tr>
+<tr><td>Ngày 2</td><td>Đối chiếu checkpoint Phase A–G (206 offline tests) với các snapshot Phase L và Phase M/O; không gộp số liệu thành tuyên bố test live.</td><td>10/12/2026</td><td>10/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/phase-a-g-readiness-report.md">Phase a g readiness report.md</a></td></tr>
+<tr><td>Ngày 3</td><td>Ghi nhận snapshot Phase L gồm 224 test pass là xác minh offline tại checkpoint của báo cáo đó.</td><td>11/12/2026</td><td>11/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/phase-l-completion-report.md">Phase l completion report.md</a></td></tr>
+<tr><td>Ngày 4</td><td>Ghi nhận báo cáo Phase M/O gồm 225 test pass trên 19 module là kết quả test offline.</td><td>14/12/2026</td><td>14/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/phase-m-o-completion-report.md">Phase m o completion report.md</a></td></tr>
+<tr><td>Ngày 5</td><td>Đọc handover và H-E2E records, trong đó báo cáo một lần chạy đã triển khai đi đến GitHub PR #2; đây là evidence được báo cáo, không phải kiểm tra độc lập AWS hiện tại.</td><td>15/12/2026</td><td>15/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md">HANDOVER REPORT.md</a></td></tr>
+<tr><td>Ngày 6</td><td>Nêu rõ điều chưa xác minh: PR được báo cáo chưa merge; triển khai bản sửa và recovery sau thay đổi chưa được chứng minh bằng các bản ghi này.</td><td>16/12/2026</td><td>16/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md">HANDOVER REPORT.md</a></td></tr>
 </tbody></table>
 
 </div>
