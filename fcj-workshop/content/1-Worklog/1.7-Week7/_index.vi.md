@@ -9,7 +9,6 @@ pre: " <b> 1.7. </b> "
 **Kỳ báo cáo:** 12/11/2026 – 18/11/2026  
 **Trạng thái tiến độ:** `Evidence and model controls implemented; deployment state is separately reported`
 
-**Lưu ý về ngày:** Các khoảng ngày trong bảng là cách nhóm biên tập bên trong kỳ báo cáo do người dùng cung cấp, sắp theo tiến trình Proposal/Workshop; không phải nhật ký chấm công hằng ngày được ghi đồng thời. Với báo cáo/evidence có ngày, bảng ghi checkpoint của tài liệu, không nhất thiết là thời điểm thực hiện công việc gốc.
 
 ## Mục tiêu Tuần 7
 
@@ -17,15 +16,27 @@ Tìm hiểu cách giới hạn evidence, redaction heuristic, model adapter và 
 
 ## Công việc cần thực hiện trong tuần
 
-Công việc được nhóm theo các khoảng hợp lý; không giả định mọi ngày trong lịch đều là ngày làm việc.
+### Nhật ký công việc hằng ngày
 
-### Nhật ký công việc
+<div class="worklog-table">
 
-| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
-|---|---|---|---|---|
-| Ngày 1–3 | Rà soát giới hạn thu thập evidence và allowlist file GitHub; xác định lý do logs/văn bản repository được coi là input không đáng tin. | 12/11/2026 | 14/11/2026 | [Evidence collector](https://github.com/mzanh289/AWS-Self-Healing/blob/main/lambda/orchestrator/evidence.py) · [Prompt builder](https://github.com/mzanh289/AWS-Self-Healing/blob/main/lambda/orchestrator/prompt.py) |
-| Ngày 4–5 | So sánh mock adapter xác định với Bedrock Converse adapter và lần theo kiểm tra schema trước GitHub write. | 15/11/2026 | 16/11/2026 | [Model client](https://github.com/mzanh289/AWS-Self-Healing/blob/main/lambda/orchestrator/model_client.py) · [Response validation](https://github.com/mzanh289/AWS-Self-Healing/blob/main/lambda/orchestrator/response_validation.py) |
-| Ngày 6–7 | Tìm hiểu phạm vi redaction và rủi ro còn lại; tách kết quả mock/offline khỏi evidence Bedrock live phát sinh sau đó. | 17/11/2026 | 18/11/2026 | [Redaction utilities](https://github.com/mzanh289/AWS-Self-Healing/blob/main/lambda/orchestrator/redaction.py) · [Recovery & Guardrails](https://mzanh289.github.io/AWS-Self-Healing/5-workshop/5.5-recovery-and-guardrails/) · [Phase L report](https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/phase-l-completion-report.md) |
+**Ghi chú về các mục theo ngày:** Năm mục Day 2–Day 6 dưới đây là nội dung biên tập dựng lại từ tường thuật tuần và artifact dự án được liên kết, không phải timesheet được ghi đồng thời. Không có ngày cụ thể cho từng công việc nên các ô ngày ghi “Chưa được ghi nhận”; kỳ báo cáo ở trên được giữ nguyên. Ngày trong báo cáo là checkpoint của evidence, không nhất thiết là ngày công việc gốc diễn ra.
+
+<table><thead><tr>
+<th scope="col">Ngày</th>
+<th scope="col">Công việc</th>
+<th scope="col">Ngày bắt đầu</th>
+<th scope="col">Ngày hoàn tất</th>
+<th scope="col">Tài liệu tham khảo</th>
+</tr></thead><tbody>
+<tr><td>Ngày 2</td><td>Kiểm tra luồng thu thập evidence có giới hạn và xác định giới hạn dự kiến đối với log cùng dữ liệu repository.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/lambda/orchestrator">Orchestrator</a></td></tr>
+<tr><td>Ngày 3</td><td>Rà soát allowlist cho tệp GitHub và lý do bảo mật cần giới hạn đường dẫn repository.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/security.md">Security.md</a></td></tr>
+<tr><td>Ngày 4</td><td>Đọc redaction và các test liên quan; lưu ý redaction heuristic giảm nguy cơ lộ dữ liệu nhưng không chứng minh đã loại bỏ mọi dữ liệu nhạy cảm.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/tests/test_redaction.py">Test redaction.py</a></td></tr>
+<tr><td>Ngày 5</td><td>Theo dõi các chế độ model client và response validation để câu trả lời không cấu trúc không thể tự động trở thành patch.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/tests/test_model_response_validation.py">Test model response validation.py</a></td></tr>
+<tr><td>Ngày 6</td><td>Ghi rõ khác biệt giữa validation offline/mock và lần chạy Bedrock live được handover báo cáo sau đó.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md">HANDOVER REPORT.md</a></td></tr>
+</tbody></table>
+
+</div>
 
 ## Kết quả Tuần 7
 

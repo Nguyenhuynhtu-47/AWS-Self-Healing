@@ -9,7 +9,6 @@ pre: " <b> 1.8. </b> "
 **Kỳ báo cáo:** 19/11/2026 – 25/11/2026  
 **Trạng thái tiến độ:** `Patch and GitHub safeguards implemented; review remains human-owned`
 
-**Lưu ý về ngày:** Các khoảng ngày trong bảng là cách nhóm biên tập bên trong kỳ báo cáo do người dùng cung cấp, sắp theo tiến trình Proposal/Workshop; không phải nhật ký chấm công hằng ngày được ghi đồng thời. Với báo cáo/evidence có ngày, bảng ghi checkpoint của tài liệu, không nhất thiết là thời điểm thực hiện công việc gốc.
 
 ## Mục tiêu Tuần 8
 
@@ -17,15 +16,27 @@ Lần theo cách response của model được giới hạn thành patch nhỏ v
 
 ## Công việc cần thực hiện trong tuần
 
-Công việc được nhóm theo các khoảng hợp lý; không giả định mọi ngày trong lịch đều là ngày làm việc.
+### Nhật ký công việc hằng ngày
 
-### Nhật ký công việc
+<div class="worklog-table">
 
-| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
-|---|---|---|---|---|
-| Ngày 1–3 | Kiểm tra giới hạn path/syntax của patch: file Terraform trong allowlist, assignment literal, giới hạn kích thước và từ chối cấu trúc không an toàn. | 19/11/2026 | 21/11/2026 | [Patch validator](https://github.com/mzanh289/AWS-Self-Healing/blob/main/lambda/orchestrator/patch_validation.py) · [Patch validation tests](https://github.com/mzanh289/AWS-Self-Healing/blob/main/tests/test_patch_validation.py) |
-| Ngày 4–5 | Rà soát vòng đời branch/commit/PR của GitHub và phân biệt nội dung đề xuất do model tạo với thay đổi file đã validation. | 22/11/2026 | 23/11/2026 | [GitHub client](https://github.com/mzanh289/AWS-Self-Healing/blob/main/lambda/orchestrator/github_client.py) · [Orchestrator pipeline](https://github.com/mzanh289/AWS-Self-Healing/blob/main/lambda/orchestrator/handler.py) |
-| Ngày 6–7 | Ghi nhận human review bắt buộc và xử lý lỗi khi tạo PR chưa rõ kết quả; không gọi tạo PR là merge, deploy hoặc recovery. | 24/11/2026 | 25/11/2026 | [Recovery & Guardrails](https://mzanh289.github.io/AWS-Self-Healing/5-workshop/5.5-recovery-and-guardrails/) · [PR lifecycle recovery tests](https://github.com/mzanh289/AWS-Self-Healing/blob/main/tests/test_pr_lifecycle_recovery.py) |
+**Ghi chú về các mục theo ngày:** Năm mục Day 2–Day 6 dưới đây là nội dung biên tập dựng lại từ tường thuật tuần và artifact dự án được liên kết, không phải timesheet được ghi đồng thời. Không có ngày cụ thể cho từng công việc nên các ô ngày ghi “Chưa được ghi nhận”; kỳ báo cáo ở trên được giữ nguyên. Ngày trong báo cáo là checkpoint của evidence, không nhất thiết là ngày công việc gốc diễn ra.
+
+<table><thead><tr>
+<th scope="col">Ngày</th>
+<th scope="col">Công việc</th>
+<th scope="col">Ngày bắt đầu</th>
+<th scope="col">Ngày hoàn tất</th>
+<th scope="col">Tài liệu tham khảo</th>
+</tr></thead><tbody>
+<tr><td>Ngày 2</td><td>Rà soát quy tắc patch validation và các đường dẫn hoặc thay đổi ứng dụng sẽ từ chối.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/tests/test_patch_validation.py">Test patch validation.py</a></td></tr>
+<tr><td>Ngày 3</td><td>Theo dõi cách đề xuất đã validation được chuyển thành yêu cầu tạo branch và commit trên GitHub.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/lambda/orchestrator">Orchestrator</a></td></tr>
+<tr><td>Ngày 4</td><td>Rà soát bước tạo pull request và điều kiện cần con người review trước khi thay đổi được tiếp tục.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/security.md">Security.md</a></td></tr>
+<tr><td>Ngày 5</td><td>Kiểm tra GitHub payload tests về nội dung PR dự kiến, đồng thời ghi rõ phạm vi offline khi phù hợp.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/tests/test_github_payload.py">Test github payload.py</a></td></tr>
+<tr><td>Ngày 6</td><td>Ghi lại ranh giới tự động hóa: tạo PR không đồng nghĩa merge, triển khai bản sửa hoặc khôi phục dịch vụ.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md">HANDOVER REPORT.md</a></td></tr>
+</tbody></table>
+
+</div>
 
 ## Kết quả Tuần 8
 

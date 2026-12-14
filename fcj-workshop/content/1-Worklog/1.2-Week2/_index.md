@@ -9,7 +9,6 @@ pre: " <b> 1.2. </b> "
 **Reporting period:** 08 Oct 2026 – 14 Oct 2026  
 **Progress status:** `Architecture documented; weekly allocation reconstructed`
 
-**Date note:** Task date ranges are editorial groupings within the supplied reporting window, organized from the Proposal and Workshop progression; they are not contemporaneous daily time records. For dated report/evidence entries, the table identifies a report checkpoint, not necessarily the time the underlying work was performed.
 
 ## Week 2 Objectives
 
@@ -17,15 +16,27 @@ Build a clear mental model of the serverless, event-driven path and identify the
 
 ## Tasks to be carried out this week
 
-Tasks are grouped into realistic work blocks; not every calendar day is represented as a working day.
-
 ### Daily Worklog
 
-| Day | Task | Start Date | Completion Date | Reference Material |
-|---|---|---|---|---|
-| Days 1–3 | Trace the conceptual path from a Demo Lambda error through CloudWatch Alarm and EventBridge to the Orchestrator. | 08/10/2026 | 10/10/2026 | [Workshop overview](https://mzanh289.github.io/AWS-Self-Healing/5-workshop/5.1-workshop-overview/) · [CloudWatch Terraform](https://github.com/mzanh289/AWS-Self-Healing/blob/main/terraform/cloudwatch.tf) · [EventBridge Terraform](https://github.com/mzanh289/AWS-Self-Healing/blob/main/terraform/eventbridge.tf) |
-| Days 4–5 | Separate application components (validation, evidence collection, model adapter) from AWS resources and the external GitHub API. | 11/10/2026 | 12/10/2026 | [Orchestrator source](https://github.com/mzanh289/AWS-Self-Healing/blob/main/lambda/orchestrator/handler.py) · [Project summary](https://github.com/mzanh289/AWS-Self-Healing/blob/main/summary.md) |
-| Days 6–7 | Review where the automated workflow stops and why a reviewer is still required before a change is accepted. | 13/10/2026 | 14/10/2026 | [Proposal](https://mzanh289.github.io/AWS-Self-Healing/2-proposal/) · [Workshop overview](https://mzanh289.github.io/AWS-Self-Healing/5-workshop/5.1-workshop-overview/) |
+<div class="worklog-table">
+
+**Daily-entry note:** The five Day 2–Day 6 entries below are editorial reconstructions from the existing weekly narrative and linked project artifacts, not contemporaneous timesheet records. Exact task-level dates were not available, so dates are marked “Not recorded”; the reporting period above is preserved. Report dates identify evidence checkpoints, not necessarily when the underlying work occurred.
+
+<table><thead><tr>
+<th scope="col">Day</th>
+<th scope="col">Task</th>
+<th scope="col">Start Date</th>
+<th scope="col">Completion Date</th>
+<th scope="col">Reference Material</th>
+</tr></thead><tbody>
+<tr><td>Day 2</td><td>Trace the incident signal from the demo Lambda and CloudWatch alarm to EventBridge, noting the trigger conditions described by the architecture.</td><td>Not recorded</td><td>Not recorded</td><td><a href="https://mzanh289.github.io/AWS-Self-Healing/5-workshop/5.1-workshop-overview/">Workshop overview</a></td></tr>
+<tr><td>Day 3</td><td>Study the EventBridge-to-Orchestrator handoff and identify the event fields that require validation before processing.</td><td>Not recorded</td><td>Not recorded</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/lambda/orchestrator/handler.py">Handler.py</a></td></tr>
+<tr><td>Day 4</td><td>Map the orchestration stages and their statuses against the documented incident lifecycle.</td><td>Not recorded</td><td>Not recorded</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/summary.md">Summary.md</a></td></tr>
+<tr><td>Day 5</td><td>Review trust boundaries around AWS identity, runtime configuration, and GitHub access before any evidence or patch operation.</td><td>Not recorded</td><td>Not recorded</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/security.md">Security.md</a></td></tr>
+<tr><td>Day 6</td><td>Record architecture questions and unresolved assumptions separately from implemented or verified behavior.</td><td>Not recorded</td><td>Not recorded</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/workshop/architecture.vi-en.md">Architecture.vi en.md</a></td></tr>
+</tbody></table>
+
+</div>
 
 ## Week 2 Achievements
 

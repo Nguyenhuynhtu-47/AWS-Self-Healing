@@ -9,7 +9,6 @@ pre: " <b> 1.4. </b> "
 **Kỳ báo cáo:** 22/10/2026 – 28/10/2026  
 **Trạng thái tiến độ:** `Infrastructure design implemented in repository; week allocation reconstructed`
 
-**Lưu ý về ngày:** Các khoảng ngày trong bảng là cách nhóm biên tập bên trong kỳ báo cáo do người dùng cung cấp, sắp theo tiến trình Proposal/Workshop; không phải nhật ký chấm công hằng ngày được ghi đồng thời. Với báo cáo/evidence có ngày, bảng ghi checkpoint của tài liệu, không nhất thiết là thời điểm thực hiện công việc gốc.
 
 ## Mục tiêu Tuần 4
 
@@ -17,15 +16,27 @@ Hiểu cách hai Terraform root của ứng dụng và bootstrap mô tả hạ t
 
 ## Công việc cần thực hiện trong tuần
 
-Công việc được nhóm theo các khoảng hợp lý; không giả định mọi ngày trong lịch đều là ngày làm việc.
+### Nhật ký công việc hằng ngày
 
-### Nhật ký công việc
+<div class="worklog-table">
 
-| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
-|---|---|---|---|---|
-| Ngày 1–3 | Kiểm tra cấu trúc Terraform và phân biệt tài nguyên ứng dụng với bootstrap S3 state được đề xuất. | 22/10/2026 | 24/10/2026 | [State & triển khai AWS](https://mzanh289.github.io/AWS-Self-Healing/5-workshop/5.3-state-and-deploy/) · [Terraform application root](https://github.com/mzanh289/AWS-Self-Healing/tree/main/terraform) |
-| Ngày 4–5 | Rà soát variables, runtime configuration và ranh giới IAM; phân biệt ý định tĩnh trong HCL với quyền hiệu lực của account. | 25/10/2026 | 26/10/2026 | [Terraform variables](https://github.com/mzanh289/AWS-Self-Healing/blob/main/terraform/variables.tf) · [Terraform IAM](https://github.com/mzanh289/AWS-Self-Healing/blob/main/terraform/iam.tf) · [Phase A–G readiness report](https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/phase-a-g-readiness-report.md) |
-| Ngày 6–7 | Tìm hiểu nguồn gốc state, locking, migration và deployment approval gate; không xem hướng dẫn backend là migration đã thực hiện. | 27/10/2026 | 28/10/2026 | [Terraform state design](https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/planning/terraform-state-backend.md) · [Điều kiện tiên quyết](https://mzanh289.github.io/AWS-Self-Healing/5-workshop/5.2-prerequisites/) |
+**Ghi chú về các mục theo ngày:** Năm mục Day 2–Day 6 dưới đây là nội dung biên tập dựng lại từ tường thuật tuần và artifact dự án được liên kết, không phải timesheet được ghi đồng thời. Không có ngày cụ thể cho từng công việc nên các ô ngày ghi “Chưa được ghi nhận”; kỳ báo cáo ở trên được giữ nguyên. Ngày trong báo cáo là checkpoint của evidence, không nhất thiết là ngày công việc gốc diễn ra.
+
+<table><thead><tr>
+<th scope="col">Ngày</th>
+<th scope="col">Công việc</th>
+<th scope="col">Ngày bắt đầu</th>
+<th scope="col">Ngày hoàn tất</th>
+<th scope="col">Tài liệu tham khảo</th>
+</tr></thead><tbody>
+<tr><td>Ngày 2</td><td>Kiểm tra hai thư mục Terraform application và bootstrap, phân biệt tài nguyên khởi tạo state với stack ứng dụng.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/terraform">Terraform</a></td></tr>
+<tr><td>Ngày 3</td><td>Rà soát cấu hình hạ tầng của demo Lambda, Orchestrator Lambda và execution role.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/terraform">Terraform</a></td></tr>
+<tr><td>Ngày 4</td><td>Theo dõi cấu hình alarm, EventBridge, queue và notification theo vai trò được mô tả trong kiến trúc.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/workshop/architecture.vi-en.md">Architecture.vi en.md</a></td></tr>
+<tr><td>Ngày 5</td><td>Đọc yêu cầu remote state và điều kiện triển khai; phân biệt cấu hình trong source với bằng chứng apply trên môi trường live.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/workshop/deployment.md">Deployment.md</a></td></tr>
+<tr><td>Ngày 6</td><td>Ghi nhận phạm vi validation hạ tầng và tuyên bố deployment theo báo cáo có ngày, không suy luận deployment chỉ từ tệp Terraform.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/planning/terraform-state-backend.md">Terraform state backend.md</a></td></tr>
+</tbody></table>
+
+</div>
 
 ## Kết quả Tuần 4
 

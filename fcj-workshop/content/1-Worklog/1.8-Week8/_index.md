@@ -9,7 +9,6 @@ pre: " <b> 1.8. </b> "
 **Reporting period:** 19 Nov 2026 – 25 Nov 2026  
 **Progress status:** `Patch and GitHub safeguards implemented; review remains human-owned`
 
-**Date note:** Task date ranges are editorial groupings within the supplied reporting window, organized from the Proposal and Workshop progression; they are not contemporaneous daily time records. For dated report/evidence entries, the table identifies a report checkpoint, not necessarily the time the underlying work was performed.
 
 ## Week 8 Objectives
 
@@ -17,15 +16,27 @@ Trace how a model response is reduced to a narrowly scoped patch and delivered a
 
 ## Tasks to be carried out this week
 
-Tasks are grouped into realistic work blocks; not every calendar day is represented as a working day.
-
 ### Daily Worklog
 
-| Day | Task | Start Date | Completion Date | Reference Material |
-|---|---|---|---|---|
-| Days 1–3 | Inspect patch path and syntax checks: allowlisted Terraform target, literal environment assignment, size bound, and rejection of unsafe constructs. | 19/11/2026 | 21/11/2026 | [Patch validator](https://github.com/mzanh289/AWS-Self-Healing/blob/main/lambda/orchestrator/patch_validation.py) · [Patch validation tests](https://github.com/mzanh289/AWS-Self-Healing/blob/main/tests/test_patch_validation.py) |
-| Days 4–5 | Review the GitHub branch/commit/PR lifecycle and the distinction between model-generated proposal text and validated file changes. | 22/11/2026 | 23/11/2026 | [GitHub client](https://github.com/mzanh289/AWS-Self-Healing/blob/main/lambda/orchestrator/github_client.py) · [Orchestrator pipeline](https://github.com/mzanh289/AWS-Self-Healing/blob/main/lambda/orchestrator/handler.py) |
-| Days 6–7 | Document mandatory human review and failure handling for ambiguous PR creation; do not describe PR creation as merge, deployment, or recovery. | 24/11/2026 | 25/11/2026 | [Recovery & Guardrails](https://mzanh289.github.io/AWS-Self-Healing/5-workshop/5.5-recovery-and-guardrails/) · [PR lifecycle recovery tests](https://github.com/mzanh289/AWS-Self-Healing/blob/main/tests/test_pr_lifecycle_recovery.py) |
+<div class="worklog-table">
+
+**Daily-entry note:** The five Day 2–Day 6 entries below are editorial reconstructions from the existing weekly narrative and linked project artifacts, not contemporaneous timesheet records. Exact task-level dates were not available, so dates are marked “Not recorded”; the reporting period above is preserved. Report dates identify evidence checkpoints, not necessarily when the underlying work occurred.
+
+<table><thead><tr>
+<th scope="col">Day</th>
+<th scope="col">Task</th>
+<th scope="col">Start Date</th>
+<th scope="col">Completion Date</th>
+<th scope="col">Reference Material</th>
+</tr></thead><tbody>
+<tr><td>Day 2</td><td>Review patch validation rules and the paths or changes that the application will reject.</td><td>Not recorded</td><td>Not recorded</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/tests/test_patch_validation.py">Test patch validation.py</a></td></tr>
+<tr><td>Day 3</td><td>Trace how a validated proposal is converted into a branch and commit request for GitHub.</td><td>Not recorded</td><td>Not recorded</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/lambda/orchestrator">Orchestrator</a></td></tr>
+<tr><td>Day 4</td><td>Review pull-request creation and the conditions that require human review before a change can proceed.</td><td>Not recorded</td><td>Not recorded</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/security.md">Security.md</a></td></tr>
+<tr><td>Day 5</td><td>Inspect GitHub payload tests for expected PR content and ensure test evidence is described as offline where applicable.</td><td>Not recorded</td><td>Not recorded</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/tests/test_github_payload.py">Test github payload.py</a></td></tr>
+<tr><td>Day 6</td><td>Record the non-automatic boundary: PR creation does not mean merge, deployment of the fix, or service recovery.</td><td>Not recorded</td><td>Not recorded</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md">HANDOVER REPORT.md</a></td></tr>
+</tbody></table>
+
+</div>
 
 ## Week 8 Achievements
 

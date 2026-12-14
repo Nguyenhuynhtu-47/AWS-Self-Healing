@@ -14,7 +14,20 @@ pre: " <b> 4.2. </b> "
 
 Sự kiện kết hợp phần theo dõi nhanh các session về Kiro tại AWS re:Invent 2026 với thử thách xây dựng sản phẩm trong thời gian giới hạn. Người tham dự được giới thiệu về Kiro và AI-SDLC, sau đó là thử thách xây dựng cửa hàng thiết bị tân trang full-stack trong mini-hackathon 90 phút, tiếp nối bằng Lucky Spin, trao giải và bế mạc.
 
+## Mục tiêu sự kiện
 
+- Chia sẻ một số session Kiro chọn lọc từ AWS re:Invent 2026.
+- Giới thiệu Kiro và cách tiếp cận AI-SDLC.
+- Tạo cơ hội thực hành qua thử thách xây dựng ứng dụng full-stack trong thời gian giới hạn.
+- Khuyến khích thử nghiệm thực tế và học hỏi lẫn nhau.
+
+## Diễn giả
+
+Tài liệu sự kiện hiện có ghi nhận IT An và Danh Hoàng Hiếu Nghị là ban tổ chức. Tài liệu không cung cấp tên đã xác minh của diễn giả kỹ thuật hoặc người dẫn từng session; vì vậy không gán vai trò diễn giả cho ban tổ chức.
+
+## Điểm nổi bật
+
+Chương trình kết hợp nội dung Kiro/re:Invent chọn lọc với thử thách xây dựng cửa hàng thiết bị tân trang full-stack trong 90 phút, sau đó là Lucky Spin, trao giải và bế mạc.
 
 <figure>
   <img src="/images/4-events/event2-1.jpg" alt="Photo from sự kiện AWS re:Invent Watch & Build Party ở Thành phố Hồ Chí Minh." loading="lazy" style="max-width:100%;height:auto;">

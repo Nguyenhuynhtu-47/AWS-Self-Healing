@@ -9,7 +9,6 @@ pre: " <b> 1.2. </b> "
 **Kỳ báo cáo:** 08/10/2026 – 14/10/2026  
 **Trạng thái tiến độ:** `Architecture documented; weekly allocation reconstructed`
 
-**Lưu ý về ngày:** Các khoảng ngày trong bảng là cách nhóm biên tập bên trong kỳ báo cáo do người dùng cung cấp, sắp theo tiến trình Proposal/Workshop; không phải nhật ký chấm công hằng ngày được ghi đồng thời. Với báo cáo/evidence có ngày, bảng ghi checkpoint của tài liệu, không nhất thiết là thời điểm thực hiện công việc gốc.
 
 ## Mục tiêu Tuần 2
 
@@ -17,15 +16,27 @@ Xây dựng mô hình rõ ràng về luồng serverless, event-driven và phân 
 
 ## Công việc cần thực hiện trong tuần
 
-Công việc được nhóm theo các khoảng hợp lý; không giả định mọi ngày trong lịch đều là ngày làm việc.
+### Nhật ký công việc hằng ngày
 
-### Nhật ký công việc
+<div class="worklog-table">
 
-| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
-|---|---|---|---|---|
-| Ngày 1–3 | Lần theo luồng khái niệm từ lỗi Demo Lambda qua CloudWatch Alarm và EventBridge tới Orchestrator. | 08/10/2026 | 10/10/2026 | [Tổng quan Workshop](https://mzanh289.github.io/AWS-Self-Healing/5-workshop/5.1-workshop-overview/) · [CloudWatch Terraform](https://github.com/mzanh289/AWS-Self-Healing/blob/main/terraform/cloudwatch.tf) · [EventBridge Terraform](https://github.com/mzanh289/AWS-Self-Healing/blob/main/terraform/eventbridge.tf) |
-| Ngày 4–5 | Phân biệt thành phần ứng dụng (validation, thu thập evidence, model adapter) với tài nguyên AWS và GitHub API bên ngoài. | 11/10/2026 | 12/10/2026 | [Orchestrator source](https://github.com/mzanh289/AWS-Self-Healing/blob/main/lambda/orchestrator/handler.py) · [Project summary](https://github.com/mzanh289/AWS-Self-Healing/blob/main/summary.md) |
-| Ngày 6–7 | Rà soát điểm dừng của luồng tự động và lý do vẫn cần reviewer trước khi chấp nhận thay đổi. | 13/10/2026 | 14/10/2026 | [Proposal](https://mzanh289.github.io/AWS-Self-Healing/2-proposal/) · [Tổng quan Workshop](https://mzanh289.github.io/AWS-Self-Healing/5-workshop/5.1-workshop-overview/) |
+**Ghi chú về các mục theo ngày:** Năm mục Day 2–Day 6 dưới đây là nội dung biên tập dựng lại từ tường thuật tuần và artifact dự án được liên kết, không phải timesheet được ghi đồng thời. Không có ngày cụ thể cho từng công việc nên các ô ngày ghi “Chưa được ghi nhận”; kỳ báo cáo ở trên được giữ nguyên. Ngày trong báo cáo là checkpoint của evidence, không nhất thiết là ngày công việc gốc diễn ra.
+
+<table><thead><tr>
+<th scope="col">Ngày</th>
+<th scope="col">Công việc</th>
+<th scope="col">Ngày bắt đầu</th>
+<th scope="col">Ngày hoàn tất</th>
+<th scope="col">Tài liệu tham khảo</th>
+</tr></thead><tbody>
+<tr><td>Ngày 2</td><td>Theo dõi tín hiệu incident từ demo Lambda và CloudWatch alarm đến EventBridge, dựa trên điều kiện kích hoạt được mô tả trong kiến trúc.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://mzanh289.github.io/AWS-Self-Healing/5-workshop/5.1-workshop-overview/">Workshop overview</a></td></tr>
+<tr><td>Ngày 3</td><td>Tìm hiểu bước bàn giao từ EventBridge sang Orchestrator và xác định các trường event cần validation trước khi xử lý.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/lambda/orchestrator/handler.py">Handler.py</a></td></tr>
+<tr><td>Ngày 4</td><td>Lập các giai đoạn và trạng thái của orchestration theo vòng đời xử lý incident đã tài liệu hóa.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/summary.md">Summary.md</a></td></tr>
+<tr><td>Ngày 5</td><td>Rà soát trust boundary của danh tính AWS, cấu hình runtime và quyền GitHub trước thao tác evidence hoặc patch.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/security.md">Security.md</a></td></tr>
+<tr><td>Ngày 6</td><td>Ghi riêng câu hỏi kiến trúc và giả định chưa giải quyết, không đánh đồng với hành vi đã triển khai hoặc xác minh.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/workshop/architecture.vi-en.md">Architecture.vi en.md</a></td></tr>
+</tbody></table>
+
+</div>
 
 ## Kết quả Tuần 2
 

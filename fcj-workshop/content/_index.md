@@ -15,18 +15,16 @@ AWS Self-Healing is an event-driven serverless project on AWS (`us-east-1`). It 
 
 ### Student Information
 
-| Field | Information |
-|---|---|
-| Full Name | Chau Võ Minh Danh |
-| Phone Number | 0846297967 |
-| Email | minhdanh2824@gmail.com |
-| University | Ho Chi Minh City University of Technology and Education (HCMUTE) |
-| Major | Software Engineering |
-| Internship Company | Amazon Web Services Viet Nam Company Limited |
-| Internship Position | Workforce Bootcamp - First Cloud AI Journey |
-| Internship Duration | 01 October 2026 – 20 December 2026 |
-
-<img src="/images/minhdanh.jpg" alt="Profile photo of Chau Võ Minh Danh" width="144">
+<div class="student-profile">
+  <img class="student-profile-photo" src="/images/minhdanh.jpg" alt="Profile photo of Chau Võ Minh Danh" loading="lazy">
+  <table>
+    <tbody>
+      <tr><th scope="row">Full Name</th><td>Chau Võ Minh Danh</td></tr>
+      <tr><th scope="row">University</th><td>Ho Chi Minh City University of Technology and Education (HCMUTE)</td></tr>
+      <tr><th scope="row">Internship Duration</th><td>01 October 2026 – 20 December 2026</td></tr>
+    </tbody>
+  </table>
+</div>
 
 ### Report Content
 
@@ -35,5 +33,5 @@ AWS Self-Healing is an event-driven serverless project on AWS (`us-east-1`). It 
 3. [Translated Blogs](3-blogsposted/)
 4. [Events Participated](4-eventparticipated/)
 5. [**Workshop: AWS Self-Healing Agent**](5-workshop/) *(Bilingual hands-on material with project and verification evidence)*
-6. [Self-Evaluation](6-self-evaluation/)
+6. [Self-Assessment](6-self-assessment/)
 7. [Sharing and Feedback](7-feedback/)

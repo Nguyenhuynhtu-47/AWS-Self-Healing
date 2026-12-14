@@ -9,7 +9,6 @@ pre: " <b> 1.11. </b> "
 **Reporting period:** 10 Dec 2026 – 16 Dec 2026  
 **Progress status:** `Partially completed; offline checks reported and live outcome reported in handover`
 
-**Date note:** Task date ranges are editorial groupings within the supplied reporting window, organized from the Proposal and Workshop progression; they are not contemporaneous daily time records. For dated report/evidence entries, the table identifies a report checkpoint, not necessarily the time the underlying work was performed.
 
 ## Week 11 Objectives
 
@@ -17,15 +16,27 @@ Close the readiness and remediation review, preserve the boundary between offlin
 
 ## Tasks to be carried out this week
 
-Tasks are grouped into realistic work blocks; not every calendar day is represented as a working day.
-
 ### Daily Worklog
 
-| Day | Task | Start Date | Completion Date | Reference Material |
-|---|---|---|---|---|
-| 10–11 Dec — report checkpoint | Review the Phase A–G readiness report: it records 206 offline tests and states that AWS deployment/live integrations were not performed at that checkpoint. | 10/12/2026 | 11/12/2026 | [Phase A–G report](https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/phase-a-g-readiness-report.md) |
-| 11 Dec — offline verification | Compare later Phase L and Phase M/O snapshots: 224 passed in Phase L and 225 passed across 19 modules in Phase M/O. Keep each count attached to its own report; all are offline tests. | 11/12/2026 | 11/12/2026 | [Phase L report](https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/phase-l-completion-report.md) · [Phase M/O report](https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/phase-m-o-completion-report.md) |
-| 11–12 Dec — handover record | Review the handover and linked H-E2E evidence reporting deployment and one live Bedrock-to-GitHub-PR run. This is a reported result, not an independent check of the current AWS environment. | 11/12/2026 | 12/12/2026 | [Deployment & evidence handover](https://github.com/mzanh289/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md) · [H-E2E-07 log evidence](https://github.com/mzanh289/AWS-Self-Healing/blob/main/evidence/H-E2E-07_M-17_cloudwatch-orchestrator-bedrock-success.png) · [H-E2E-08 PR evidence](https://github.com/mzanh289/AWS-Self-Healing/blob/main/evidence/H-E2E-08_M-17_github-pr2-bedrock-conversation.jpg) · [H-E2E-09 diff evidence](https://github.com/mzanh289/AWS-Self-Healing/blob/main/evidence/H-E2E-09_M-17_github-pr2-bedrock-files-changed.png) |
+<div class="worklog-table">
+
+**Daily-entry note:** The five Day 2–Day 6 entries below are editorial reconstructions from the existing weekly narrative and linked project artifacts, not contemporaneous timesheet records. Exact task-level dates were not available, so dates are marked “Not recorded”; the reporting period above is preserved. Report dates identify evidence checkpoints, not necessarily when the underlying work occurred.
+
+<table><thead><tr>
+<th scope="col">Day</th>
+<th scope="col">Task</th>
+<th scope="col">Start Date</th>
+<th scope="col">Completion Date</th>
+<th scope="col">Reference Material</th>
+</tr></thead><tbody>
+<tr><td>Day 2</td><td>Compare the Phase A–G report checkpoint (206 offline tests) with later Phase L and Phase M/O snapshots; do not merge the counts into a live-test claim.</td><td>Not recorded</td><td>Not recorded</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/phase-a-g-readiness-report.md">Phase a g readiness report.md</a></td></tr>
+<tr><td>Day 3</td><td>Record the Phase L snapshot of 224 passed tests as offline verification at that report checkpoint.</td><td>Not recorded</td><td>Not recorded</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/phase-l-completion-report.md">Phase l completion report.md</a></td></tr>
+<tr><td>Day 4</td><td>Record the Phase M/O report of 225 passed tests across 19 modules as an offline test result.</td><td>Not recorded</td><td>Not recorded</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/phase-m-o-completion-report.md">Phase m o completion report.md</a></td></tr>
+<tr><td>Day 5</td><td>Review the handover report and H-E2E records, which report a later deployed run reaching GitHub PR #2; identify this as reported evidence, not an independent current AWS check.</td><td>Not recorded</td><td>Not recorded</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md">HANDOVER REPORT.md</a></td></tr>
+<tr><td>Day 6</td><td>Document what remains unverified: the PR is reported unmerged, and the proposed fix deployment and post-change service recovery are not established by these records.</td><td>Not recorded</td><td>Not recorded</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md">HANDOVER REPORT.md</a></td></tr>
+</tbody></table>
+
+</div>
 
 ## Week 11 Achievements
 

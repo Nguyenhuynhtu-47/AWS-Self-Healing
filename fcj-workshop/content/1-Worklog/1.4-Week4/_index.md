@@ -9,7 +9,6 @@ pre: " <b> 1.4. </b> "
 **Reporting period:** 22 Oct 2026 – 28 Oct 2026  
 **Progress status:** `Infrastructure design implemented in repository; week allocation reconstructed`
 
-**Date note:** Task date ranges are editorial groupings within the supplied reporting window, organized from the Proposal and Workshop progression; they are not contemporaneous daily time records. For dated report/evidence entries, the table identifies a report checkpoint, not necessarily the time the underlying work was performed.
 
 ## Week 4 Objectives
 
@@ -17,15 +16,27 @@ Understand how the application and bootstrap Terraform roots describe infrastruc
 
 ## Tasks to be carried out this week
 
-Tasks are grouped into realistic work blocks; not every calendar day is represented as a working day.
-
 ### Daily Worklog
 
-| Day | Task | Start Date | Completion Date | Reference Material |
-|---|---|---|---|---|
-| Days 1–3 | Inspect the Terraform resource layout and separate application resources from the proposed S3 state-bootstrap root. | 22/10/2026 | 24/10/2026 | [State & AWS Deployment](https://mzanh289.github.io/AWS-Self-Healing/5-workshop/5.3-state-and-deploy/) · [Terraform application root](https://github.com/mzanh289/AWS-Self-Healing/tree/main/terraform) |
-| Days 4–5 | Review variables, runtime configuration, and IAM boundaries; distinguish static HCL intent from effective account permissions. | 25/10/2026 | 26/10/2026 | [Terraform variables](https://github.com/mzanh289/AWS-Self-Healing/blob/main/terraform/variables.tf) · [Terraform IAM](https://github.com/mzanh289/AWS-Self-Healing/blob/main/terraform/iam.tf) · [Phase A–G readiness report](https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/phase-a-g-readiness-report.md) |
-| Days 6–7 | Study state provenance, locking, migration, and deployment approval gates; do not treat backend guidance as an executed migration. | 27/10/2026 | 28/10/2026 | [Terraform state design](https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/planning/terraform-state-backend.md) · [Prerequisites](https://mzanh289.github.io/AWS-Self-Healing/5-workshop/5.2-prerequisites/) |
+<div class="worklog-table">
+
+**Daily-entry note:** The five Day 2–Day 6 entries below are editorial reconstructions from the existing weekly narrative and linked project artifacts, not contemporaneous timesheet records. Exact task-level dates were not available, so dates are marked “Not recorded”; the reporting period above is preserved. Report dates identify evidence checkpoints, not necessarily when the underlying work occurred.
+
+<table><thead><tr>
+<th scope="col">Day</th>
+<th scope="col">Task</th>
+<th scope="col">Start Date</th>
+<th scope="col">Completion Date</th>
+<th scope="col">Reference Material</th>
+</tr></thead><tbody>
+<tr><td>Day 2</td><td>Inspect the Terraform application and bootstrap roots to understand which resources belong to state setup and which belong to the application stack.</td><td>Not recorded</td><td>Not recorded</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/terraform">Terraform</a></td></tr>
+<tr><td>Day 3</td><td>Review how the infrastructure configuration represents the demo and Orchestrator Lambdas and their execution roles.</td><td>Not recorded</td><td>Not recorded</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/terraform">Terraform</a></td></tr>
+<tr><td>Day 4</td><td>Trace the configured alarm, EventBridge, queue, and notification resources to their documented responsibilities.</td><td>Not recorded</td><td>Not recorded</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/workshop/architecture.vi-en.md">Architecture.vi en.md</a></td></tr>
+<tr><td>Day 5</td><td>Review remote-state and deployment prerequisites; keep source configuration distinct from evidence of a live apply.</td><td>Not recorded</td><td>Not recorded</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/workshop/deployment.md">Deployment.md</a></td></tr>
+<tr><td>Day 6</td><td>Record infrastructure validation and deployment claims with the scope stated in their dated reports rather than inferring a deployment from Terraform files.</td><td>Not recorded</td><td>Not recorded</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/planning/terraform-state-backend.md">Terraform state backend.md</a></td></tr>
+</tbody></table>
+
+</div>
 
 ## Week 4 Achievements
 

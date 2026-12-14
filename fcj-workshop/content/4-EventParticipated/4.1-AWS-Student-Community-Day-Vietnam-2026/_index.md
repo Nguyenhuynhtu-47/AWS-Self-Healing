@@ -15,7 +15,18 @@ pre: " <b> 4.1. </b> "
 
 The event brought together student communities to share practical technology perspectives and connect with other learners. The supplied event information identifies Cloud Security in enterprise environments as a central technical topic. I am recording the date and venue without specifying an end time because the available event descriptions differ on that detail.
 
-## Activities and Highlights
+## Event Objectives
+
+- Expose students to practical Cloud and AI knowledge.
+- Share enterprise Cloud Security perspectives.
+- Encourage knowledge exchange among AWS Student Builder Groups.
+- Strengthen connections within the student technology community.
+
+## Speakers
+
+The available event recap identifies expert sharing on enterprise Cloud Security and presentations by representatives of the AWS Student Builder Groups at HUFLIT, HCMUTE, PTIT, and SGU. It does not provide a complete verified list of individual speaker names, so names and specific roles are not inferred here.
+
+## Key Highlights
 
 The program included expert sharing on enterprise Cloud Security, presentations from representatives of the four AWS Student Builder Groups, the Quiz Quest and Word Quest minigames, and opportunities for students to exchange experience and meet others interested in AWS, Cloud and AI.
 

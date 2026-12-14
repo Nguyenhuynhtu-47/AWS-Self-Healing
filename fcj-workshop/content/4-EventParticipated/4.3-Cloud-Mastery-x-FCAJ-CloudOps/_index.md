@@ -15,7 +15,21 @@ pre: " <b> 4.3. </b> "
 
 Cloud Mastery x FCAJ: CloudOps brought together four talks on secure releases, autonomous operations, network connectivity and resilience during an Availability Zone failure. The program also included the FCAJ-built “Đồng lòng diệt Boss” interactive game.
 
-## Talks and Activities
+## Event Objectives
+
+- Introduce enterprise CloudOps practices.
+- Explain secure software release and deployment strategies.
+- Explore autonomous Cloud Operations and self-healing concepts.
+- Improve understanding of resilient AWS networking and multi-AZ architecture.
+
+## Speakers
+
+- **Duy Khánh — NAB:** “From Secure Code to Safe Release.” The available recap does not state a more specific job title.
+- **Phuc Khang — FCAJ Member:** “Build, Heal, Break: The Journey Toward Autonomous Cloud Operations on AWS.”
+- **Lê Lực — LPC Co., Ltd.** and **Duy Khiêm — Styl Solutions:** “VPC Peering & Transit Gateway: Connecting the Sky.” The recap does not specify their individual titles.
+- **Đỗ Hoàng Hiếu — LPC Co., Ltd.:** “Collapse or Survive: Khi một Availability Zone (AZ) sập.” The available recap does not state a more specific job title.
+
+## Key Highlights
 
 1. **From Secure Code to Safe Release — Duy Khánh (NAB):** enterprise CloudOps, Shift-Left Security and Snyk, rolling / blue-green / canary deployment, feature flags and limiting downtime during releases.
 2. **Build, Heal, Break: The Journey Toward Autonomous Cloud Operations on AWS — Phuc Khang (FCAJ Member):** Cloud Operations automation, Backstage and pull-request ephemeral environments, chaos engineering with AWS Fault Injection Service (AWS FIS), and the direction toward self-healing loops and Agentic Operations.
@@ -44,7 +58,7 @@ The other sessions added useful context around this idea. Secure-release control
 
 ## Relevance to My AWS Self-Healing Internship
 
-This event had the closest technical connection to AWS Self-Healing. The project’s documented workflow detects a controlled Lambda failure, routes an alarm to an Orchestrator, collects bounded evidence and prepares a validated GitHub pull request for human review. That is a limited remediation proposal workflow—not a complete autonomous operations platform, chaos-engineering system or AZ failover solution. The session helped me place the project’s detection and human-review boundary within the broader direction of CloudOps automation.
+This event had the closest technical connection to AWS Self-Healing. The project’s documented workflow detects a controlled Lambda failure, routes an alarm to an Orchestrator, collects bounded evidence and prepares a validated GitHub pull request for human review. The “Build, Heal, Break” session placed this kind of response within broader Automated Cloud Operations and Agentic Operations: incident detection and response can feed a self-healing workflow, while deliberate failure injection through Chaos Engineering can test how that workflow behaves. Our project uses a controlled failure scenario, but the available artifacts do not show an implemented AWS Fault Injection Service or a general-purpose chaos-engineering platform. This remains a limited remediation-proposal workflow—not a complete autonomous operations platform or AZ failover solution.
 
 ## References
 

@@ -9,7 +9,6 @@ pre: " <b> 1.10. </b> "
 **Kỳ báo cáo:** 03/12/2026 – 09/12/2026  
 **Trạng thái tiến độ:** `Partially completed; readiness work and exact task timing require distinction`
 
-**Lưu ý về ngày:** Các khoảng ngày trong bảng là cách nhóm biên tập bên trong kỳ báo cáo do người dùng cung cấp, sắp theo tiến trình Proposal/Workshop; không phải nhật ký chấm công hằng ngày được ghi đồng thời. Với báo cáo/evidence có ngày, bảng ghi checkpoint của tài liệu, không nhất thiết là thời điểm thực hiện công việc gốc.
 
 ## Mục tiêu Tuần 10
 
@@ -17,15 +16,27 @@ Rà soát repository tích hợp và các vận hành gate, đối chiếu kế 
 
 ## Công việc cần thực hiện trong tuần
 
-Công việc được nhóm theo các khoảng hợp lý; không giả định mọi ngày trong lịch đều là ngày làm việc.
+### Nhật ký công việc hằng ngày
 
-### Nhật ký công việc
+<div class="worklog-table">
 
-| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
-|---|---|---|---|---|
-| Ngày 1–3 | Đối chiếu code, Terraform, tests và hướng dẫn deploy với Proposal; liệt kê phụ thuộc về state, owner, IAM, chi phí và phê duyệt. | 03/12/2026 | 05/12/2026 | [Proposal](https://mzanh289.github.io/AWS-Self-Healing/2-proposal/) · [End-to-end tracker](https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/planning/end-to-end-completion-tracker.md) · [Điều kiện tiên quyết](https://mzanh289.github.io/AWS-Self-Healing/5-workshop/5.2-prerequisites/) |
-| Ngày 4–6 | Chuẩn bị readiness review bằng cách tách kiểm tra offline khỏi thao tác cloud và xác định evidence cần cho từng gate. | 06/12/2026 | 08/12/2026 | [Deployment readiness audit](https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/aws-pre-deployment-readiness-audit.md) · [Deployment runbook](https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/runbooks/aws-deployment-runbook.md) |
-| Ngày 7 — mốc chronology | Mục Git history sớm nhất hiện có timestamp 09/12. Chỉ dùng làm chronology repository, không xem là bằng chứng ngày hoặc thời lượng làm việc. | 09/12/2026 | 09/12/2026 | [Repository history](https://github.com/mzanh289/AWS-Self-Healing/commits/main/) · [Offline finalization report](https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/offline-finalization-report.md) |
+**Ghi chú về các mục theo ngày:** Năm mục Day 2–Day 6 dưới đây là nội dung biên tập dựng lại từ tường thuật tuần và artifact dự án được liên kết, không phải timesheet được ghi đồng thời. Không có ngày cụ thể cho từng công việc nên các ô ngày ghi “Chưa được ghi nhận”; kỳ báo cáo ở trên được giữ nguyên. Ngày trong báo cáo là checkpoint của evidence, không nhất thiết là ngày công việc gốc diễn ra.
+
+<table><thead><tr>
+<th scope="col">Ngày</th>
+<th scope="col">Công việc</th>
+<th scope="col">Ngày bắt đầu</th>
+<th scope="col">Ngày hoàn tất</th>
+<th scope="col">Tài liệu tham khảo</th>
+</tr></thead><tbody>
+<tr><td>Ngày 2</td><td>Đọc readiness checklist và xác định các deployment gate riêng biệt với việc viết source.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/planning/aws-deployment-readiness.md">Aws deployment readiness.md</a></td></tr>
+<tr><td>Ngày 3</td><td>Đối chiếu báo cáo offline tests và Terraform validation; giữ nguyên checkpoint có ngày và phạm vi offline.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/phase-a-g-readiness-report.md">Phase a g readiness report.md</a></td></tr>
+<tr><td>Ngày 4</td><td>Rà soát IAM, state backend và điều kiện cleanup được ghi cho triển khai có ủy quyền.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/planning/phase-i-approved-deployment-checklist.md">Phase i approved deployment checklist.md</a></td></tr>
+<tr><td>Ngày 5</td><td>Kiểm tra hướng dẫn deployment và cleanup về kiểm soát chi phí, an toàn state và yêu cầu xóa tài nguyên.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/workshop/deployment.md">Deployment.md</a></td></tr>
+<tr><td>Ngày 6</td><td>Liệt kê hạng mục readiness còn mở và phân biệt kế hoạch tiếp theo với công việc đã xác minh ở checkpoint báo cáo.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/planning/phase-l-remaining-blockers.md">Phase l remaining blockers.md</a></td></tr>
+</tbody></table>
+
+</div>
 
 ## Kết quả Tuần 10
 

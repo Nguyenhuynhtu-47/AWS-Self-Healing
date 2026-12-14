@@ -15,7 +15,18 @@ pre: " <b> 4.1. </b> "
 
 Sự kiện kết nối các cộng đồng sinh viên để chia sẻ góc nhìn công nghệ thực tế và giao lưu với những người cùng học tập. Thông tin sự kiện được cung cấp xác định Cloud Security trong môi trường doanh nghiệp là một chủ đề kỹ thuật trọng tâm. Tôi chỉ ghi ngày và địa điểm, không nêu giờ kết thúc vì các mô tả hiện có chưa thống nhất chi tiết này.
 
-## Hoạt động và điểm đáng chú ý
+## Mục tiêu sự kiện
+
+- Giúp sinh viên tiếp cận kiến thức thực tiễn về Cloud và AI.
+- Chia sẻ góc nhìn về Cloud Security trong môi trường doanh nghiệp.
+- Khuyến khích trao đổi kiến thức giữa các AWS Student Builder Group.
+- Tăng cường kết nối trong cộng đồng sinh viên công nghệ.
+
+## Diễn giả
+
+Recap sự kiện hiện có xác nhận phần chia sẻ của chuyên gia về Cloud Security trong doanh nghiệp và phần trình bày của đại diện các AWS Student Builder Group tại HUFLIT, HCMUTE, PTIT và SGU. Tài liệu không cung cấp danh sách đầy đủ đã xác minh về tên từng diễn giả, vì vậy nội dung này không suy đoán tên hoặc chức danh cá nhân.
+
+## Điểm nổi bật
 
 Chương trình gồm phần chia sẻ của chuyên gia về Cloud Security trong doanh nghiệp, phần trình bày của đại diện bốn AWS Student Builder Group, hai minigame Quiz Quest và Word Quest, cùng thời gian để sinh viên trao đổi kinh nghiệm và kết nối với những người quan tâm AWS, Cloud và AI.
 

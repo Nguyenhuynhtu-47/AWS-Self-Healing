@@ -9,7 +9,6 @@ pre: " <b> 1.3. </b> "
 **Kỳ báo cáo:** 15/10/2026 – 21/10/2026  
 **Trạng thái tiến độ:** `Design artifacts present; weekly allocation reconstructed`
 
-**Lưu ý về ngày:** Các khoảng ngày trong bảng là cách nhóm biên tập bên trong kỳ báo cáo do người dùng cung cấp, sắp theo tiến trình Proposal/Workshop; không phải nhật ký chấm công hằng ngày được ghi đồng thời. Với báo cáo/evidence có ngày, bảng ghi checkpoint của tài liệu, không nhất thiết là thời điểm thực hiện công việc gốc.
 
 ## Mục tiêu Tuần 3
 
@@ -17,15 +16,27 @@ Chuyển ý tưởng dự án thành kiến trúc dễ hiểu và xác định �
 
 ## Công việc cần thực hiện trong tuần
 
-Công việc được nhóm theo các khoảng hợp lý; không giả định mọi ngày trong lịch đều là ngày làm việc.
+### Nhật ký công việc hằng ngày
 
-### Nhật ký công việc
+<div class="worklog-table">
 
-| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
-|---|---|---|---|---|
-| Ngày 1–3 | Rà soát sơ đồ kiến trúc và ghép từng dịch vụ với trách nhiệm; giữ GitHub và người review ngoài trust boundary AWS. | 15/10/2026 | 17/10/2026 | [Tổng quan Workshop](https://mzanh289.github.io/AWS-Self-Healing/5-workshop/5.1-workshop-overview/) · [Architecture source](https://github.com/mzanh289/AWS-Self-Healing/blob/main/workshop/architecture.vi-en.md) |
-| Ngày 4–5 | Rà soát prerequisites, ý định least-privilege, ranh giới model/data và yêu cầu owner phê duyệt trước thao tác live. | 18/10/2026 | 19/10/2026 | [Điều kiện tiên quyết](https://mzanh289.github.io/AWS-Self-Healing/5-workshop/5.2-prerequisites/) · [Security guide](https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/security.md) |
-| Ngày 6–7 | Định nghĩa thành công ở giai đoạn đề xuất là patch đã validation và PR có thể review; chỉ xác nhận recovery sau merge/deploy/health check riêng. | 20/10/2026 | 21/10/2026 | [Proposal](https://mzanh289.github.io/AWS-Self-Healing/2-proposal/) · [Bedrock & GitHub PR](https://mzanh289.github.io/AWS-Self-Healing/5-workshop/5.4-verification-and-testing/5.4.2-bedrock-and-pr/) |
+**Ghi chú về các mục theo ngày:** Năm mục Day 2–Day 6 dưới đây là nội dung biên tập dựng lại từ tường thuật tuần và artifact dự án được liên kết, không phải timesheet được ghi đồng thời. Không có ngày cụ thể cho từng công việc nên các ô ngày ghi “Chưa được ghi nhận”; kỳ báo cáo ở trên được giữ nguyên. Ngày trong báo cáo là checkpoint của evidence, không nhất thiết là ngày công việc gốc diễn ra.
+
+<table><thead><tr>
+<th scope="col">Ngày</th>
+<th scope="col">Công việc</th>
+<th scope="col">Ngày bắt đầu</th>
+<th scope="col">Ngày hoàn tất</th>
+<th scope="col">Tài liệu tham khảo</th>
+</tr></thead><tbody>
+<tr><td>Ngày 2</td><td>Rà soát sơ đồ kiến trúc và mô tả trách nhiệm từng thành phần từ alarm routing đến pull request đề xuất.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/workshop/architecture.vi-en.md">Architecture.vi en.md</a></td></tr>
+<tr><td>Ngày 3</td><td>Đối chiếu trình tự Workshop với Proposal để tài liệu thực hành đi theo luồng triển khai.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://mzanh289.github.io/AWS-Self-Healing/5-workshop/">Workshop</a></td></tr>
+<tr><td>Ngày 4</td><td>Làm rõ ranh giới phê duyệt và ghi lại điều agent có thể đề xuất so với quyết định cần con người review.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://mzanh289.github.io/AWS-Self-Healing/2-proposal/">Proposal</a></td></tr>
+<tr><td>Ngày 5</td><td>Đối chiếu thuật ngữ song ngữ về incident, evidence, validation, đề xuất remediation và recovery để hai phiên bản tương đương.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://mzanh289.github.io/AWS-Self-Healing/5-workshop/5.1-workshop-overview/">Workshop overview</a></td></tr>
+<tr><td>Ngày 6</td><td>Chỉnh cách mô tả dự án để không gọi một pull request đề xuất là dịch vụ đã tự động khôi phục.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/summary.md">Summary.md</a></td></tr>
+</tbody></table>
+
+</div>
 
 ## Kết quả Tuần 3
 

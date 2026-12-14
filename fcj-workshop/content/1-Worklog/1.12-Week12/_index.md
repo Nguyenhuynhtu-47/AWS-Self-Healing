@@ -9,7 +9,6 @@ pre: " <b> 1.12. </b> "
 **Reporting period:** 17 Dec 2026 – 20 Dec 2026  
 **Progress status:** `Planned — final period has not started as of 13 Dec 2026`
 
-**Date note:** Task date ranges are editorial groupings within the supplied reporting window, organized from the Proposal and Workshop progression; they are not contemporaneous daily time records. For dated report/evidence entries, the table identifies a report checkpoint, not necessarily the time the underlying work was performed.
 
 ## Week 12 Objectives
 
@@ -17,16 +16,27 @@ Use the four-day final reporting window to close the report, reconcile evidence 
 
 ## Tasks to be carried out this week
 
-Tasks are grouped into realistic work blocks; not every calendar day is represented as a working day.
-
 ### Daily Worklog
 
-| Day | Task | Start Date | Completion Date | Reference Material |
-|---|---|---|---|---|
-| 17 Dec — planned | Review final documentation and update the Worklog with confirmed outcomes and any corrections from the author. | 17/12/2026 | 17/12/2026 | [Proposal](https://mzanh289.github.io/AWS-Self-Healing/2-proposal/) · [Phase M/O handoff](https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/phase-m-o-completion-report.md) |
-| 18 Dec — planned | Consolidate source, test reports, and handover references; keep offline and reported-live evidence separately labeled. | 18/12/2026 | 18/12/2026 | [Evidence handover](https://github.com/mzanh289/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md) · [Phase M/O report](https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/phase-m-o-completion-report.md) |
-| 19 Dec — planned | Review limitations, self-evaluation, reflection, and feedback for accuracy and bilingual parity. | 19/12/2026 | 19/12/2026 | [Self-Evaluation](https://mzanh289.github.io/AWS-Self-Healing/6-self-evaluation/) · [Sharing and Feedback](https://mzanh289.github.io/AWS-Self-Healing/7-feedback/) |
-| 20 Dec — planned | Complete the final report/handover and record only work actually completed during the final period; no cleanup or post-merge recovery is presumed. | 20/12/2026 | 20/12/2026 | [Cost & Cleanup](https://mzanh289.github.io/AWS-Self-Healing/5-workshop/5.6-cleanup/) · [Post-deployment verification runbook](https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/runbooks/aws-post-deployment-verification.md) |
+<div class="worklog-table">
+
+**Daily-entry note:** The five Day 2–Day 6 entries below are editorial reconstructions from the existing weekly narrative and linked project artifacts, not contemporaneous timesheet records. Exact task-level dates were not available, so dates are marked “Not recorded”; the reporting period above is preserved. Report dates identify evidence checkpoints, not necessarily when the underlying work occurred.
+
+<table><thead><tr>
+<th scope="col">Day</th>
+<th scope="col">Task</th>
+<th scope="col">Start Date</th>
+<th scope="col">Completion Date</th>
+<th scope="col">Reference Material</th>
+</tr></thead><tbody>
+<tr><td>Day 2</td><td>Planned: review the final reporting-period objectives and confirm which activities were actually completed after the 13 December documentation checkpoint.</td><td>Not recorded</td><td>Not recorded</td><td><a href="https://mzanh289.github.io/AWS-Self-Healing/1-worklog/">Worklog</a></td></tr>
+<tr><td>Day 3</td><td>Planned: collect contemporaneous dates and evidence for any work completed during 17–20 December; do not infer work from repository timestamps.</td><td>Not recorded</td><td>Not recorded</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md">HANDOVER REPORT.md</a></td></tr>
+<tr><td>Day 4</td><td>Planned: update the Workshop handover only with results that can be linked to dated source, test, or deployment evidence.</td><td>Not recorded</td><td>Not recorded</td><td><a href="https://mzanh289.github.io/AWS-Self-Healing/5-workshop/">Workshop</a></td></tr>
+<tr><td>Day 5</td><td>Planned: verify any open deployment, pull-request, cleanup, and service-health follow-up through authorized evidence before changing status.</td><td>Not recorded</td><td>Not recorded</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/workshop/evidence-checklist.md">Evidence checklist.md</a></td></tr>
+<tr><td>Day 6</td><td>Planned: finalize the internship reflection and identify personal contributions for confirmation; this page is not evidence that the planned work occurred.</td><td>Not recorded</td><td>Not recorded</td><td><a href="https://mzanh289.github.io/AWS-Self-Healing/6-self-assessment/">Self assessment</a></td></tr>
+</tbody></table>
+
+</div>
 
 ## Week 12 Achievements
 

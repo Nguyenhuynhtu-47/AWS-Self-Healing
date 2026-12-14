@@ -15,18 +15,16 @@ AWS Self-Healing là dự án serverless hướng sự kiện trên AWS (`us-eas
 
 ### Thông tin sinh viên
 
-| Thông tin | Nội dung |
-|---|---|
-| Họ và tên | Chau Võ Minh Danh |
-| Số điện thoại | 0846297967 |
-| Email | minhdanh2824@gmail.com |
-| Trường | Trường Đại học Sư phạm Kỹ thuật Thành phố Hồ Chí Minh (HCMUTE) |
-| Chuyên ngành | Kỹ thuật phần mềm |
-| Đơn vị thực tập | Amazon Web Services Viet Nam Company Limited |
-| Vị trí thực tập | Workforce Bootcamp - First Cloud AI Journey |
-| Thời gian thực tập | 01/10/2026 – 20/12/2026 |
-
-<img src="/images/minhdanh.jpg" alt="Ảnh chân dung Chau Võ Minh Danh" width="144">
+<div class="student-profile">
+  <img class="student-profile-photo" src="/images/minhdanh.jpg" alt="Ảnh của Chau Võ Minh Danh" loading="lazy">
+  <table>
+    <tbody>
+      <tr><th scope="row">Họ và tên</th><td>Chau Võ Minh Danh</td></tr>
+      <tr><th scope="row">Trường đại học</th><td>Trường Đại học Sư phạm Kỹ thuật Thành phố Hồ Chí Minh (HCMUTE)</td></tr>
+      <tr><th scope="row">Thời gian thực tập</th><td>01/10/2026 – 20/12/2026</td></tr>
+    </tbody>
+  </table>
+</div>
 
 ### Nội dung báo cáo
 
@@ -35,5 +33,5 @@ AWS Self-Healing là dự án serverless hướng sự kiện trên AWS (`us-eas
 3. [Bài viết đã dịch (Blogs)](3-blogsposted/)
 4. [Sự kiện đã tham gia](4-eventparticipated/)
 5. [**Workshop: Hệ thống AWS Self-Healing Agent**](5-workshop/) *(Tài liệu thực hành song ngữ cùng evidence dự án và xác minh)*
-6. [Tự đánh giá](6-self-evaluation/)
+6. [Tự đánh giá](6-self-assessment/)
 7. [Chia sẻ và đóng góp ý kiến](7-feedback/)

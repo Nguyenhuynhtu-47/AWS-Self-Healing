@@ -14,7 +14,20 @@ pre: " <b> 4.2. </b> "
 
 The event combined a short watch-party program about Kiro sessions at AWS re:Invent 2026 with a hands-on, time-limited build challenge. Participants were introduced to Kiro and AI-SDLC, then invited to build a full-stack refurbished-device shop in a 90-minute mini-hackathon, followed by a Lucky Spin, awards and closing.
 
+## Event Objectives
 
+- Share selected AWS re:Invent 2026 Kiro sessions.
+- Introduce Kiro and the AI-SDLC approach.
+- Provide hands-on experience through a time-limited full-stack application challenge.
+- Encourage practical experimentation and peer learning.
+
+## Speakers
+
+The available event materials identify IT An and Danh Hoàng Hiếu Nghị as organizers. They do not provide verified names for the technical speakers or hosts of individual sessions; the organizers are therefore not presented here as speakers.
+
+## Key Highlights
+
+The program paired selected Kiro/re:Invent content with a 90-minute full-stack refurbished-device shop challenge, followed by a Lucky Spin, awards, and closing.
 
 <figure>
   <img src="/images/4-events/event2-1.jpg" alt="Photo from the AWS re:Invent Watch & Build Party in Ho Chi Minh City." loading="lazy" style="max-width:100%;height:auto;">

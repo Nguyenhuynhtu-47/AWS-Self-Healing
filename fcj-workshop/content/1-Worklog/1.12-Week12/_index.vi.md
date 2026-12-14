@@ -9,7 +9,6 @@ pre: " <b> 1.12. </b> "
 **Kỳ báo cáo:** 17/12/2026 – 20/12/2026  
 **Trạng thái tiến độ:** `Planned — final period has not started as of 13 Dec 2026`
 
-**Lưu ý về ngày:** Các khoảng ngày trong bảng là cách nhóm biên tập bên trong kỳ báo cáo do người dùng cung cấp, sắp theo tiến trình Proposal/Workshop; không phải nhật ký chấm công hằng ngày được ghi đồng thời. Với báo cáo/evidence có ngày, bảng ghi checkpoint của tài liệu, không nhất thiết là thời điểm thực hiện công việc gốc.
 
 ## Mục tiêu Tuần 12
 
@@ -17,16 +16,27 @@ Dùng kỳ báo cáo cuối bốn ngày để hoàn thiện báo cáo, đối so
 
 ## Công việc cần thực hiện trong tuần
 
-Công việc được nhóm theo các khoảng hợp lý; không giả định mọi ngày trong lịch đều là ngày làm việc.
+### Nhật ký công việc hằng ngày
 
-### Nhật ký công việc
+<div class="worklog-table">
 
-| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
-|---|---|---|---|---|
-| 17/12 — dự kiến | Rà soát tài liệu cuối và cập nhật Worklog bằng kết quả đã xác nhận cùng các điều chỉnh của người viết. | 17/12/2026 | 17/12/2026 | [Proposal](https://mzanh289.github.io/AWS-Self-Healing/2-proposal/) · [Phase M/O handoff](https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/phase-m-o-completion-report.md) |
-| 18/12 — dự kiến | Tổng hợp source, báo cáo test và tham chiếu handover; giữ nhãn evidence offline và live-reported riêng biệt. | 18/12/2026 | 18/12/2026 | [Evidence handover](https://github.com/mzanh289/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md) · [Phase M/O report](https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/phase-m-o-completion-report.md) |
-| 19/12 — dự kiến | Rà soát giới hạn, tự đánh giá, reflection và feedback về độ chính xác và tương đương song ngữ. | 19/12/2026 | 19/12/2026 | [Tự đánh giá](https://mzanh289.github.io/AWS-Self-Healing/6-self-evaluation/) · [Chia sẻ và đóng góp ý kiến](https://mzanh289.github.io/AWS-Self-Healing/7-feedback/) |
-| 20/12 — dự kiến | Hoàn tất báo cáo/bàn giao và chỉ ghi công việc thực sự hoàn thành trong kỳ cuối; không mặc định đã cleanup hoặc recovery sau merge. | 20/12/2026 | 20/12/2026 | [Chi phí & Cleanup](https://mzanh289.github.io/AWS-Self-Healing/5-workshop/5.6-cleanup/) · [Post-deployment verification runbook](https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/runbooks/aws-post-deployment-verification.md) |
+**Ghi chú về các mục theo ngày:** Năm mục Day 2–Day 6 dưới đây là nội dung biên tập dựng lại từ tường thuật tuần và artifact dự án được liên kết, không phải timesheet được ghi đồng thời. Không có ngày cụ thể cho từng công việc nên các ô ngày ghi “Chưa được ghi nhận”; kỳ báo cáo ở trên được giữ nguyên. Ngày trong báo cáo là checkpoint của evidence, không nhất thiết là ngày công việc gốc diễn ra.
+
+<table><thead><tr>
+<th scope="col">Ngày</th>
+<th scope="col">Công việc</th>
+<th scope="col">Ngày bắt đầu</th>
+<th scope="col">Ngày hoàn tất</th>
+<th scope="col">Tài liệu tham khảo</th>
+</tr></thead><tbody>
+<tr><td>Ngày 2</td><td>Dự kiến: rà soát mục tiêu kỳ báo cáo cuối và xác nhận hoạt động nào thực sự hoàn tất sau checkpoint tài liệu ngày 13/12.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://mzanh289.github.io/AWS-Self-Healing/1-worklog/">Worklog</a></td></tr>
+<tr><td>Ngày 3</td><td>Dự kiến: thu thập ngày và evidence đồng thời cho công việc thực hiện từ 17–20/12; không suy luận công việc từ timestamp repository.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md">HANDOVER REPORT.md</a></td></tr>
+<tr><td>Ngày 4</td><td>Dự kiến: chỉ cập nhật handover Workshop bằng kết quả có thể dẫn tới source, test hoặc deployment evidence có ngày.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://mzanh289.github.io/AWS-Self-Healing/5-workshop/">Workshop</a></td></tr>
+<tr><td>Ngày 5</td><td>Dự kiến: xác minh các việc deployment, pull request, cleanup và health check còn mở bằng evidence được cấp quyền trước khi đổi trạng thái.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/workshop/evidence-checklist.md">Evidence checklist.md</a></td></tr>
+<tr><td>Ngày 6</td><td>Dự kiến: hoàn tất reflection thực tập và xác nhận đóng góp cá nhân; trang này không khẳng định công việc dự kiến đã diễn ra.</td><td>Chưa được ghi nhận</td><td>Chưa được ghi nhận</td><td><a href="https://mzanh289.github.io/AWS-Self-Healing/6-self-assessment/">Self assessment</a></td></tr>
+</tbody></table>
+
+</div>
 
 ## Kết quả Tuần 12
 
