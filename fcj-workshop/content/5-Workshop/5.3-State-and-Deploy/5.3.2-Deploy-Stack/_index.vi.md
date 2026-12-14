@@ -14,8 +14,24 @@ Tạo tệp kế hoạch thực thi `deployment-lab.tfplan` để kiểm duyệt
 terraform -chdir=terraform plan -out="deployment-lab.tfplan"
 ```
 
-Kiểm tra dòng tổng kết hiển thị `Plan: 27 to add, 0 to change, 0 to destroy.`, không có giá trị bí mật trong phần đầu ra và khóa S3 state được giải phóng bình thường:
+Kiểm tra toàn bộ kế hoạch triển khai đủ 27 tài nguyên AWS (`Plan: 27 to add, 0 to change, 0 to destroy.`), không có giá trị bí mật trong outputs:
 
+![Terraform Plan — Phần 1/16](/images/5-workshop/H-PLAN-STEP-01.png)
+![Terraform Plan — Phần 2/16](/images/5-workshop/H-PLAN-STEP-02.png)
+![Terraform Plan — Phần 3/16](/images/5-workshop/H-PLAN-STEP-03.png)
+![Terraform Plan — Phần 4/16](/images/5-workshop/H-PLAN-STEP-04.png)
+![Terraform Plan — Phần 5/16](/images/5-workshop/H-PLAN-STEP-05.png)
+![Terraform Plan — Phần 6/16](/images/5-workshop/H-PLAN-STEP-06.png)
+![Terraform Plan — Phần 7/16](/images/5-workshop/H-PLAN-STEP-07.png)
+![Terraform Plan — Phần 8/16](/images/5-workshop/H-PLAN-STEP-08.png)
+![Terraform Plan — Phần 9/16](/images/5-workshop/H-PLAN-STEP-09.png)
+![Terraform Plan — Phần 10/16](/images/5-workshop/H-PLAN-STEP-10.png)
+![Terraform Plan — Phần 11/16](/images/5-workshop/H-PLAN-STEP-11.png)
+![Terraform Plan — Phần 12/16](/images/5-workshop/H-PLAN-STEP-12.png)
+![Terraform Plan — Phần 13/16](/images/5-workshop/H-PLAN-STEP-13.png)
+![Terraform Plan — Phần 14/16](/images/5-workshop/H-PLAN-STEP-14.png)
+![Terraform Plan — Phần 15/16](/images/5-workshop/H-PLAN-STEP-15.png)
+![Terraform Plan — Phần 16/16](/images/5-workshop/H-PLAN-STEP-16.png)
 ![Bản kế hoạch Terraform Plan: 27 tài nguyên sẽ được tạo](/images/5-workshop/H-PLAN-01_M-03_terraform-plan.png)
 
 ---
@@ -35,8 +51,10 @@ terraform -chdir=terraform apply "deployment-lab.tfplan"
 | Sự kiện & Hàng đợi | 1 EventBridge Rule + Target, 2 hàng đợi SQS có mã hóa (`eventbridge-dlq`, `async-failure-dlq`, bật `prevent_destroy`), SQS queue policy |
 | Điều phối | 1 bảng DynamoDB on-demand (`aws-self-healing-agent-incident-coordination`, SSE, TTL, `prevent_destroy`) |
 
-Xác nhận đầu ra báo `Apply complete! Resources: 27 added, 0 changed, 0 destroyed.`:
+Xác nhận tiến trình khởi tạo lần lượt 27 tài nguyên và kết thúc với dòng `Apply complete! Resources: 27 added, 0 changed, 0 destroyed.`:
 
+![Terraform Apply — Phần 1/2: Tiến trình khởi tạo 27 tài nguyên (đã che Account ID)](/images/5-workshop/H-APPLY-STEP-01.png)
+![Terraform Apply — Phần 2/2: Hoàn tất triển khai và Outputs (đã che Account ID)](/images/5-workshop/H-APPLY-STEP-02.png)
 ![Triển khai thành công 27/27 tài nguyên AWS (đã che Account ID)](/images/5-workshop/H-APPLY-01_terraform-apply.png)
 
 ---
