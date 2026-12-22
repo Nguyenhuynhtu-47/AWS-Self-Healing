@@ -5,14 +5,12 @@ weight: 7
 chapter: false
 pre: " <b> 1.7. </b> "
 ---
-
 **Kỳ báo cáo:** 12/11/2026 – 18/11/2026  
-**Trạng thái tiến độ:** `Evidence and model controls implemented; deployment state is separately reported`
-
+**Trạng thái tiến độ:** `Trọng tâm học tập — Chuẩn bị Terraform state và quyền truy cập`
 
 ## Mục tiêu Tuần 7
 
-Chuẩn bị nền tảng AWS deployment qua bootstrap state, IAM, dependency Terraform và guardrail.
+Tôi tập trung vào các điều kiện cần có để triển khai lặp lại được. Tôi muốn biết Terraform lưu trạng thái tài nguyên ở đâu và nhận ra kế hoạch đang nhắm sai môi trường như thế nào.
 
 ## Công việc cần thực hiện trong tuần
 
@@ -20,7 +18,7 @@ Chuẩn bị nền tảng AWS deployment qua bootstrap state, IAM, dependency Te
 
 <div class="worklog-table">
 
-**Ghi chú về ngày và nội dung dựng lại:** Ngày bắt đầu và ngày hoàn tất được tính theo các ngày trong tuần (Thứ Hai–Thứ Sáu) nằm trong kỳ báo cáo hiện có ở trên. Với công việc trong một ngày, hai ngày này giống nhau. “Ngày 2”–“Ngày 6” là nhãn dòng, không phải tên thứ. Mô tả công việc hằng ngày được biên tập dựng lại từ nội dung tường thuật tuần và artifact dự án đã liên kết; đây không phải timesheet được ghi đồng thời. Kỳ báo cáo rút gọn 17–20/12 chỉ có Thứ Năm 17/12 và Thứ Sáu 18/12 là ngày trong tuần trước khi kết thúc kỳ thực tập; hai ngày cuối tuần không được tính thành dòng công việc.
+**Ghi chú:** Các mục hằng ngày sắp xếp hồi cứu chủ đề tôi học theo lịch thực tập. Báo cáo mô tả kết quả của nhóm. Tuần 12 giữ lại các hoạt động dự kiến từ bản cập nhật gần nhất.
 
 <table><thead><tr>
 <th scope="col">Ngày</th>
@@ -29,17 +27,17 @@ Chuẩn bị nền tảng AWS deployment qua bootstrap state, IAM, dependency Te
 <th scope="col">Ngày hoàn tất</th>
 <th scope="col">Tài liệu tham khảo</th>
 </tr></thead><tbody>
-<tr><td>Ngày 2</td><td>Kiểm tra Terraform bootstrap root riêng và xác định tài nguyên state dự kiến.</td><td>12/11/2026</td><td>12/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/terraform/bootstrap/">Terraform bootstrap</a></td></tr>
-<tr><td>Ngày 3</td><td>Rà soát remote-state, locking/versioning và prerequisite cho lần chạy được cấp quyền.</td><td>13/11/2026</td><td>13/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/workshop/deployment.md">Deployment guide</a></td></tr>
-<tr><td>Ngày 4</td><td>Rà soát IAM policy và quyền dịch vụ cần cho application stack.</td><td>16/11/2026</td><td>16/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/terraform/">Terraform configuration</a></td></tr>
-<tr><td>Ngày 5</td><td>Theo dõi dependency giữa Lambda, alarm, EventBridge, queue, DynamoDB và tài nguyên hỗ trợ.</td><td>17/11/2026</td><td>17/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/terraform/">Terraform configuration</a></td></tr>
-<tr><td>Ngày 6</td><td>Kiểm tra readiness và guardrail cost/cleanup trước khi xem deployment là hoàn tất.</td><td>18/11/2026</td><td>18/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/planning/aws-deployment-readiness.md">AWS deployment readiness</a></td></tr>
+<tr><td>Ngày 2</td><td>Đọc riêng thư mục bootstrap với cấu hình ứng dụng. Xác định tài nguyên dự kiến dùng để lưu state và giải thích vì sao chúng có thể cần tồn tại lâu hơn một lần chạy workshop.</td><td>12/11/2026</td><td>12/11/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/tree/main/terraform/bootstrap/">Bootstrap</a></td></tr>
+<tr><td>Ngày 3</td><td>Rà soát vị trí backend, state key, versioning và cơ chế locking. So sánh rủi ro khi hai người cùng ghi state với rủi ro chọn nhầm tệp state.</td><td>13/11/2026</td><td>13/11/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/workshop/deployment.md">Deployment</a></td></tr>
+<tr><td>Ngày 4</td><td>Nhóm quyền theo vai trò. So sánh quyền deployment identity cần để tạo tài nguyên với quyền Orchestrator cần để đọc bằng chứng và điều phối sự cố.</td><td>16/11/2026</td><td>16/11/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/tree/main/terraform/">Terraform</a></td></tr>
+<tr><td>Ngày 5</td><td>Theo dõi tham chiếu Terraform giữa function, IAM role, alarm, rule, queue và coordination table. Đánh dấu tài nguyên nào cần ID của tài nguyên khác trước khi hoàn tất cấu hình.</td><td>17/11/2026</td><td>17/11/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/tree/main/terraform/">Terraform</a></td></tr>
+<tr><td>Ngày 6</td><td>Rà soát tài khoản đích, Region, chi phí dự kiến và người phụ trách dọn dẹp. Xác định các thao tác thay thế hoặc xóa bất ngờ cần khiến việc rà soát triển khai tạm dừng.</td><td>18/11/2026</td><td>18/11/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/docs/planning/aws-deployment-readiness.md">Readiness</a></td></tr>
 </tbody></table>
 
 </div>
 
 ## Kết quả Tuần 7
 
-Artifact Terraform/bootstrap và hướng dẫn deployment hỗ trợ giai đoạn này. Chỉ có source không chứng minh AWS đã apply.
+Tôi hiểu vì sao vị trí backend cần nằm cùng checklist với tài khoản và Region. Nếu plan cho thấy mọi tài nguyên hiện có đều cần tạo lại, tôi sẽ kiểm tra state đang được chọn trước khi tiếp tục.
 
-[← Tuần 6](../1.6-week6/) · [Tuần 8 →](../1.8-week8/)
+[← Tổng quan Worklog](../) · [← Tuần 6](../1.6-Week6/) · [Tuần 8 →](../1.8-Week8/)

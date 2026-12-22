@@ -5,14 +5,12 @@ weight: 8
 chapter: false
 pre: " <b> 1.8. </b> "
 ---
-
 **Kỳ báo cáo:** 19/11/2026 – 25/11/2026  
-**Trạng thái tiến độ:** `Patch and GitHub safeguards implemented; review remains human-owned`
-
+**Trạng thái tiến độ:** `Trọng tâm học tập — Đọc kế hoạch triển khai và kiểm tra tài nguyên`
 
 ## Mục tiêu Tuần 8
 
-Rà soát trình tự deployment được cấp quyền và checkpoint evidence state, không mặc định AWS đã apply vào các ngày dựng lại này.
+Tôi muốn hiểu trình tự triển khai workshop từ bước kiểm tra danh tính đầu tiên đến dọn dẹp, đồng thời xác định bằng chứng cần lưu ở mỗi bước.
 
 ## Công việc cần thực hiện trong tuần
 
@@ -20,7 +18,7 @@ Rà soát trình tự deployment được cấp quyền và checkpoint evidence 
 
 <div class="worklog-table">
 
-**Ghi chú về ngày và nội dung dựng lại:** Ngày bắt đầu và ngày hoàn tất được tính theo các ngày trong tuần (Thứ Hai–Thứ Sáu) nằm trong kỳ báo cáo hiện có ở trên. Với công việc trong một ngày, hai ngày này giống nhau. “Ngày 2”–“Ngày 6” là nhãn dòng, không phải tên thứ. Mô tả công việc hằng ngày được biên tập dựng lại từ nội dung tường thuật tuần và artifact dự án đã liên kết; đây không phải timesheet được ghi đồng thời. Kỳ báo cáo rút gọn 17–20/12 chỉ có Thứ Năm 17/12 và Thứ Sáu 18/12 là ngày trong tuần trước khi kết thúc kỳ thực tập; hai ngày cuối tuần không được tính thành dòng công việc.
+**Ghi chú:** Các mục hằng ngày sắp xếp hồi cứu chủ đề tôi học theo lịch thực tập. Báo cáo mô tả kết quả của nhóm. Tuần 12 giữ lại các hoạt động dự kiến từ bản cập nhật gần nhất.
 
 <table><thead><tr>
 <th scope="col">Ngày</th>
@@ -29,17 +27,17 @@ Rà soát trình tự deployment được cấp quyền và checkpoint evidence 
 <th scope="col">Ngày hoàn tất</th>
 <th scope="col">Tài liệu tham khảo</th>
 </tr></thead><tbody>
-<tr><td>Ngày 2</td><td>Rà soát gate deployment được phê duyệt trước thao tác Terraform.</td><td>19/11/2026</td><td>19/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/planning/aws-deployment-readiness.md">AWS deployment readiness</a></td></tr>
-<tr><td>Ngày 3</td><td>Tìm hiểu trình tự bootstrap state và prerequisite account/region được tài liệu hóa.</td><td>20/11/2026</td><td>20/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/terraform/bootstrap/">Terraform bootstrap</a></td></tr>
-<tr><td>Ngày 4</td><td>Rà soát evidence plan/apply của application stack riêng với cấu hình source.</td><td>23/11/2026</td><td>23/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md">Handover report</a></td></tr>
-<tr><td>Ngày 5</td><td>Kiểm tra điểm verification cho Lambda, alarm, event routing, queue và tài nguyên điều phối.</td><td>24/11/2026</td><td>24/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/workshop/testing.md">Verification and testing</a></td></tr>
-<tr><td>Ngày 6</td><td>Rà soát teardown và an toàn state; không xem tài nguyên có thể xóa tùy ý khi chưa được cấp quyền.</td><td>25/11/2026</td><td>25/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/workshop/cleanup.md">Cleanup guide</a></td></tr>
+<tr><td>Ngày 2</td><td>Rà soát điều kiện bắt đầu triển khai. Đối chiếu tài khoản, Region và phạm vi dự kiến đã được duyệt với thao tác đề xuất, đồng thời xác định ai có quyền cho phép thay đổi.</td><td>19/11/2026</td><td>19/11/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/docs/planning/aws-deployment-readiness.md">Readiness</a></td></tr>
+<tr><td>Ngày 3</td><td>Đi qua hướng dẫn bootstrap theo đúng thứ tự. Xác định các giá trị backend ứng dụng cần và cách xử lý khi state store đã tồn tại.</td><td>20/11/2026</td><td>20/11/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/tree/main/terraform/bootstrap/">Bootstrap</a></td></tr>
+<tr><td>Ngày 4</td><td>So sánh Terraform plan với phần tóm tắt apply tương ứng trong tài liệu bàn giao. Tìm số lượng tài nguyên, thao tác thay thế bất ngờ hoặc thao tác kết thúc bằng lỗi.</td><td>23/11/2026</td><td>23/11/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md">Handover</a></td></tr>
+<tr><td>Ngày 5</td><td>Chuẩn bị kiểm tra cho demo Lambda, alarm, rule target, queue và DynamoDB table. Với mỗi mục, phân biệt việc tài nguyên tồn tại với bằng chứng cho thấy nó xử lý được event.</td><td>24/11/2026</td><td>24/11/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/workshop/testing.md">Verification</a></td></tr>
+<tr><td>Ngày 6</td><td>Tìm hiểu trình tự dọn dẹp. Phân biệt tài nguyên workshop với nơi lưu state dùng chung và xác định bản ghi cần kiểm tra để tìm tài nguyên còn sót sau teardown.</td><td>25/11/2026</td><td>25/11/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/workshop/cleanup.md">Cleanup</a></td></tr>
 </tbody></table>
 
 </div>
 
 ## Kết quả Tuần 8
 
-Bước deployment và evidence được phân biệt; phân bổ này không khẳng định thao tác Terraform diễn ra đúng ngày.
+Tôi học cách đọc một lượt triển khai theo từng giai đoạn. Plan mô tả thay đổi dự kiến, output apply ghi lại Terraform đã thử làm gì, còn event có kiểm soát cho thấy các thành phần có phối hợp hay không. Tôi sẽ lưu riêng các bản ghi này để xử lý sự cố.
 
-[← Tuần 7](../1.7-week7/) · [Tuần 9 →](../1.9-week9/)
+[← Tổng quan Worklog](../) · [← Tuần 7](../1.7-Week7/) · [Tuần 9 →](../1.9-Week9/)
