@@ -13,7 +13,7 @@ pre: " <b> 4.1. </b> "
 **Đơn vị tổ chức:** Các AWS Student Builder Group tại HUFLIT, HCMUTE, PTIT và SGU  
 **Đối tượng:** Sinh viên quan tâm đến Cloud Computing và AI
 
-Sự kiện kết nối các cộng đồng sinh viên để chia sẻ góc nhìn công nghệ thực tế và giao lưu với những người cùng học tập. Thông tin sự kiện được cung cấp xác định Cloud Security trong môi trường doanh nghiệp là một chủ đề kỹ thuật trọng tâm. Tôi chỉ ghi ngày và địa điểm, không nêu giờ kết thúc vì các mô tả hiện có chưa thống nhất chi tiết này.
+Tôi tham gia sự kiện để học từ các chia sẻ Cloud và AI thực tế, đồng thời kết nối với những người cùng học. Chương trình nhấn mạnh Cloud Security trong doanh nghiệp và việc chia sẻ kiến thức giữa các nhóm sinh viên. Tôi giữ ngày và địa điểm; các trang sự kiện hiện ghi giờ kết thúc chưa thống nhất.
 
 ## Mục tiêu sự kiện
 
@@ -28,13 +28,13 @@ Recap sự kiện hiện có xác nhận phần chia sẻ của chuyên gia về
 
 ## Điểm nổi bật
 
-Chương trình gồm phần chia sẻ của chuyên gia về Cloud Security trong doanh nghiệp, phần trình bày của đại diện bốn AWS Student Builder Group, hai minigame Quiz Quest và Word Quest, cùng thời gian để sinh viên trao đổi kinh nghiệm và kết nối với những người quan tâm AWS, Cloud và AI.
+Tôi nghe phần chia sẻ về Cloud Security trong doanh nghiệp, tìm hiểu cách bốn AWS Student Builder Group trao đổi kiến thức và tham gia các hoạt động cộng đồng. Tôi cũng nhớ khoảnh khắc lên sân khấu nhận quà; bức ảnh ghi lại khoảnh khắc đó nhưng không khẳng định kết quả cuộc thi.
 
 Một khoảnh khắc tôi nhớ trong ngày là được lên sân khấu nhận quà. Ảnh dưới đây được đưa vào làm minh chứng sự kiện theo xác nhận của tôi; ảnh không chứng minh món quà đến từ minigame nào hoặc tôi đã chiến thắng cuộc thi.
 
 <figure>
-  <img src="/images/4-events/event1-1.jpg" alt="Chau Võ Minh Danh lên sân khấu nhận quà tại AWS Student Community Day Vietnam 2026" loading="lazy" style="max-width:100%;height:auto;">
-  <figcaption>Khoảnh khắc lên sân khấu nhận quà tại AWS Student Community Day Vietnam 2026.</figcaption>
+  <img src="/images/4-events/event1-1.jpg" alt="Người tham dự nhận quà trên sân khấu tại AWS Student Community Day Vietnam 2026" loading="lazy" style="max-width:100%;height:auto;">
+  <figcaption>Một khoảnh khắc cộng đồng tại AWS Student Community Day Vietnam 2026.</figcaption>
 </figure>
 
 
@@ -46,13 +46,13 @@ Một khoảnh khắc tôi nhớ trong ngày là được lên sân khấu nhậ
 
 ## Bài học và cảm nhận cá nhân
 
-Sau sự kiện, tôi trân trọng hơn vai trò của cộng đồng sinh viên như một nơi trao đổi kiến thức thực tế, chứ không chỉ tham dự các buổi nói chuyện. Phần chia sẻ về Cloud Security giúp tôi mở rộng góc nhìn về những kiểm soát cần thiết trong môi trường doanh nghiệp; phần trình bày của các nhóm sinh viên cho thấy kiến thức kỹ thuật có thể được truyền đạt gần gũi và thiết thực.
+Tôi hiểu rõ hơn rằng Cloud Security phải gắn với công việc hằng ngày: quyền truy cập, cách xử lý dữ liệu và giám sát đều cần được cân nhắc cùng với tính năng. Các nhóm sinh viên chia sẻ dự án cũng cho tôi thấy cách giải thích rõ một ý tưởng kỹ thuật giúp người khác áp dụng kiến thức.
 
 Việc lên sân khấu nhận quà là một kỷ niệm đáng nhớ và giúp tôi tự tin hơn khi tham gia hoạt động cộng đồng. Tôi không suy diễn đây là kết quả của một cuộc thi.
 
 ## Liên hệ với kỳ thực tập
 
-Góc nhìn bảo mật tại sự kiện bổ trợ cho quá trình tìm hiểu AWS Self-Healing. Dự án sử dụng log và repository evidence có giới hạn, redaction, allowlist file, validation và yêu cầu con người review trước khi chấp nhận thay đổi đề xuất. Sự kiện giúp tôi đặt các biện pháp an toàn ở cấp dự án vào bối cảnh thảo luận rộng hơn về cloud security; điều đó không có nghĩa dự án đã là một nền tảng bảo mật production.
+Tôi liên hệ phần chia sẻ bảo mật với dự án AWS Self-Healing. Tôi xem lại cách workflow giới hạn log và repository evidence, redaction dữ liệu, allowlist file, validation patch và giữ bước con người review trước khi tiếp tục thay đổi. Nhờ đó, tôi nhìn bảo mật như một chuỗi kiểm soát xuyên suốt workflow.
 
 ## Tài liệu tham khảo
 

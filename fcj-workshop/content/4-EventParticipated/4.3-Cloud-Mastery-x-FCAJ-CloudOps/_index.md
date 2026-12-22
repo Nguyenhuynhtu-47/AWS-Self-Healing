@@ -52,16 +52,17 @@ The program recap also describes the “Đồng lòng diệt Boss” game, devel
 
 ## Key Takeaways and Personal Reflection
 
-The talks broadened my view of CloudOps beyond deployment alone: release safety, network design, failure detection and recovery all shape the reliability of a service. The “Build, Heal, Break” session was especially relevant to my internship topic because it framed operations as a lifecycle in which systems are built, deliberately tested against failure, and improved to recover safely.
+I learned to view CloudOps as a full service lifecycle. A safe release, a clear network boundary, early failure detection and a defined recovery objective all influence whether a system can be operated reliably. The “Build, Heal, Break” session connected most directly to my internship because it linked automation with deliberate failure testing and continuous improvement.
 
-The other sessions added useful context around this idea. Secure-release controls relate to validating a proposed change before approval; VPC connectivity highlights the need to understand trust boundaries; and the AZ-resilience discussion shows why recovery objectives and failure assumptions should be explicit. These are conceptual connections, not claims that my internship project implements Snyk, AWS FIS, Backstage, Transit Gateway or ARC Zonal Shift.
+I also connected the other sessions to practical design questions: how a change is checked before release, which networks can communicate, and what level of disruption a service is designed to tolerate. I used these questions to review the project’s human approval gate, IAM boundaries and failure-handling assumptions. The project does not implement the specific tools discussed in every talk.
 
 ## Relevance to My AWS Self-Healing Internship
 
-This event had the closest technical connection to AWS Self-Healing. The project’s documented workflow detects a controlled Lambda failure, routes an alarm to an Orchestrator, collects bounded evidence and prepares a validated GitHub pull request for human review. The “Build, Heal, Break” session placed this kind of response within broader Automated Cloud Operations and Agentic Operations: incident detection and response can feed a self-healing workflow, while deliberate failure injection through Chaos Engineering can test how that workflow behaves. Our project uses a controlled failure scenario, but the available artifacts do not show an implemented AWS Fault Injection Service or a general-purpose chaos-engineering platform. This remains a limited remediation-proposal workflow—not a complete autonomous operations platform or AZ failover solution.
+This event gave me a useful lens for the AWS Self-Healing workflow I studied. The project routes a controlled Lambda failure through an alarm to an Orchestrator, limits the evidence it collects, validates a proposed patch and opens a pull request for human review. I now think of that flow as one bounded part of CloudOps: it can prepare a remediation proposal, while release approval, deployment and health verification remain separate steps. The project scenario is not a general chaos-engineering or Availability Zone failover system.
 
 ## References
 
 - [Facebook event recap](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2369377673827191/)
+- [AWS Well-Architected: Automate responses to alarms](https://docs.aws.amazon.com/wellarchitected/latest/framework/rel06-bp04.html)
 
 [← Previous event: AWS re:Invent Watch & Build Party](../4.2-aws-reinvent-2026-watch-build-party-ho-chi-minh-city/) · [Events Participated](../)

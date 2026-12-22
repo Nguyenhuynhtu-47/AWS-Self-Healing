@@ -13,7 +13,7 @@ pre: " <b> 4.1. </b> "
 **Organizers:** AWS Student Builder Groups at HUFLIT, HCMUTE, PTIT and SGU  
 **Audience:** Students interested in Cloud Computing and AI
 
-The event brought together student communities to share practical technology perspectives and connect with other learners. The supplied event information identifies Cloud Security in enterprise environments as a central technical topic. I am recording the date and venue without specifying an end time because the available event descriptions differ on that detail.
+I joined this student community event to learn from practical Cloud and AI discussions and meet other learners. The program highlights enterprise Cloud Security and peer knowledge sharing. I keep the date and venue here because available event listings differ on the end time.
 
 ## Event Objectives
 
@@ -28,13 +28,11 @@ The available event recap identifies expert sharing on enterprise Cloud Security
 
 ## Key Highlights
 
-The program included expert sharing on enterprise Cloud Security, presentations from representatives of the four AWS Student Builder Groups, the Quiz Quest and Word Quest minigames, and opportunities for students to exchange experience and meet others interested in AWS, Cloud and AI.
-
-One moment I remember from the day was going on stage to receive a gift. The photograph below is included as the personal event evidence identified by me; it does not establish that the gift came from either minigame or that I won a contest.
+I listened to the enterprise Cloud Security discussion, learned how the four AWS Student Builder Groups share knowledge, and joined the community activities. I also remember going on stage to receive a gift; the photo records that moment without implying a contest result.
 
 <figure>
-  <img src="/images/4-events/event1-1.jpg" alt="Chau Võ Minh Danh receiving a gift on stage at AWS Student Community Day Vietnam 2026" loading="lazy" style="max-width:100%;height:auto;">
-  <figcaption>Receiving a gift on stage at AWS Student Community Day Vietnam 2026.</figcaption>
+  <img src="/images/4-events/event1-1.jpg" alt="A participant receiving a gift on stage at AWS Student Community Day Vietnam 2026" loading="lazy" style="max-width:100%;height:auto;">
+  <figcaption>A community moment at AWS Student Community Day Vietnam 2026.</figcaption>
 </figure>
 
 
@@ -46,13 +44,13 @@ One moment I remember from the day was going on stage to receive a gift. The pho
 
 ## Key Takeaways and Personal Reflection
 
-I came away with a stronger appreciation for student communities as places to exchange practical knowledge, not only to attend talks. The Cloud Security discussion gave me a broader view of the controls expected in enterprise environments, while hearing from student groups showed how peers can make technical topics approachable and relevant.
+I learned to treat Cloud Security as part of everyday design and operations: access, data handling and monitoring matter alongside the feature being built. Hearing student groups share their work also showed me how a clear technical explanation can help other learners apply an idea.
 
 Going on stage to receive a gift was a memorable personal moment and made me more comfortable taking part in community activities. I do not infer a contest result from that moment.
 
 ## Relevance to My Internship
 
-The event’s security perspective complements my AWS Self-Healing work. The project uses bounded log and repository evidence, redaction, allowlisted files, validation and mandatory human review before a proposed change can be accepted. The event helped me place those project-level safeguards within a wider conversation about cloud security; it did not demonstrate that the project was a production security platform.
+I connected the security discussion with my AWS Self-Healing project. I reviewed how the workflow limits log and repository evidence, applies redaction and file allowlists, validates proposed patches, and keeps human review before a change can proceed. This helped me see security as a sequence of controls across the workflow.
 
 ## References
 

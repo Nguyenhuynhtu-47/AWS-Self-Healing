@@ -12,7 +12,7 @@ pre: " <b> 4.2. </b> "
 **Venue:** Floor 26, Bitexco Financial Tower, Ho Chi Minh City, Vietnam  
 **Organizers:** IT An and Danh Hoàng Hiếu Nghị
 
-The event combined a short watch-party program about Kiro sessions at AWS re:Invent 2026 with a hands-on, time-limited build challenge. Participants were introduced to Kiro and AI-SDLC, then invited to build a full-stack refurbished-device shop in a 90-minute mini-hackathon, followed by a Lucky Spin, awards and closing.
+I attended the re:Invent watch party and Kiro / AI-SDLC introduction, then joined the time-limited refurbished-device shop challenge. The 90-minute build made me practice moving from a feature brief to a small plan and deciding what to verify first.
 
 ## Event Objectives
 
@@ -42,17 +42,18 @@ The public challenge repository contains backend, frontend, end-to-end test and 
 
 ## Key Takeaways and Personal Reflection
 
-The practical session gave me a clearer view of AI-assisted development as a workflow rather than a single code-generation step. A time-boxed build still depends on turning a brief into manageable requirements, keeping the agent’s work grounded in the project, and checking the result with tests. The repository’s separate requirements, planning and implementation materials made that process visible, while its unimplemented extras were a useful reminder that a demo can have explicit limits.
+I learned to treat Kiro as a development aid inside a workflow: first understand the request, break it into manageable features, then inspect and test what the tool produces. Under a short deadline, clear requirements and early agreement on interfaces matter as much as typing speed. Reading the challenge repository afterward helped me see how requirements, implementation notes and tests support that process.
 
-I also took away that a passing test report should be read with its scope and source in mind. It matters whether a result is documented by a submission, rerun independently, or verified in a deployed environment.
+The exercise also reminded me to check what a test actually covers. A result reported by a submission, one rerun independently and a feature verified in a deployed environment are different levels of evidence.
 
 ## Relevance to My Internship
 
-AWS Self-Healing uses structured input and response validation, bounded evidence, patch checks and a human-reviewed pull request. Those controls are relevant when AI participates in engineering work: a model-generated change should remain constrained, testable and reviewable. The event challenge was a separate web-shop exercise; it did not use or validate the AWS Self-Healing system, and the available repository evidence does not identify my personal implementation contribution.
+I connected the event exercise to my internship project through a shared engineering habit: keep AI-assisted output within a clear scope and review it before accepting it. In AWS Self-Healing, that means validating incident data and model responses, restricting patch paths and requiring a human-reviewed pull request. The shop challenge was a separate exercise; it helped me practice the development workflow, not test the AWS incident system.
 
 ## References
 
 - [Luma event page](https://luma.com/2ji5zv18)
+- [AWS Builder Center event listing](https://builder.aws.com/connect/event/4e30f835-e5e1-335e-824c-cb6f1d461f43)
 - [Facebook event recap](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2356010368497255/)
 - [Registration announcement](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2357176571713968/)
 - [Challenge repository README](https://github.com/PhucTien2103/take-ownership/blob/main/README.md)

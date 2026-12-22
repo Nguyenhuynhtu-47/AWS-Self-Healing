@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 4. </b> "
 ---
 
-Mục này tổng kết ba sự kiện cộng đồng công nghệ và cloud tôi đã tham gia trong kỳ thực tập. Nội dung phân biệt thông tin trong chương trình sự kiện với những gì repository dự án có thể xác nhận về đóng góp cá nhân của tôi.
+Tôi tham gia ba sự kiện cộng đồng công nghệ và cloud trong kỳ thực tập AWS. Mỗi sự kiện giúp tôi liên hệ dự án với một góc nhìn khác nhau: bảo mật cloud, phát triển có AI hỗ trợ và vận hành cloud.
 
 ## 1. AWS Student Community Day Vietnam 2026
 
@@ -16,7 +16,7 @@ Mục này tổng kết ba sự kiện cộng đồng công nghệ và cloud tô
 
 Đây là sự kiện cộng đồng dành cho sinh viên quan tâm đến Cloud Computing và AI, gồm chia sẻ thực tế về Cloud Security, góc nhìn từ các nhóm sinh viên, hai minigame Quiz Quest và Word Quest, cùng hoạt động giao lưu giữa những người học công nghệ.
 
-<img src="/images/4-events/event1-1.jpg" alt="Chau Võ Minh Danh lên sân khấu nhận quà tại AWS Student Community Day Vietnam 2026" width="360" loading="lazy" style="max-width:100%;height:auto;">
+<img src="/images/4-events/event1-1.jpg" alt="Người tham dự nhận quà tại AWS Student Community Day Vietnam 2026" width="360" loading="lazy" style="max-width:100%;height:auto;">
 
 [Đọc bài viết về sự kiện →](4.1-aws-student-community-day-vietnam-2026/)
 
@@ -26,7 +26,7 @@ Mục này tổng kết ba sự kiện cộng đồng công nghệ và cloud tô
 **Địa điểm:** Tầng 26, Bitexco Financial Tower, Thành phố Hồ Chí Minh, Việt Nam<br>
 **Đơn vị tổ chức:** IT An và Danh Hoàng Hiếu Nghị
 
-Chương trình kết hợp xem nhanh các session re:Invent, chia sẻ về Kiro / AI-SDLC, giới thiệu thử thách xây dựng cửa hàng thiết bị tân trang và mini-hackathon 90 phút.
+Tôi theo dõi các nội dung nổi bật từ re:Invent và phần chia sẻ Kiro / AI-SDLC, sau đó tham gia thử thách xây dựng cửa hàng thiết bị tân trang. Bài tập giới hạn thời gian giúp tôi luyện cách chuyển yêu cầu thành kế hoạch nhỏ, có thể kiểm tra.
 
 [Đọc bài viết về sự kiện →](4.2-aws-reinvent-2026-watch-build-party-ho-chi-minh-city/)
 
@@ -36,6 +36,6 @@ Chương trình kết hợp xem nhanh các session re:Invent, chia sẻ về Kir
 **Địa điểm:** Tầng 26, Bitexco Financial Tower, Thành phố Hồ Chí Minh, Việt Nam<br>
 **Đơn vị phối hợp:** Đại học FPT và First Cloud AI Journey (FCAJ)
 
-Bốn phiên chia sẻ kết nối chủ đề phát hành phần mềm an toàn, CloudOps tự động, kết nối VPC và khả năng chống chịu khi Availability Zone gặp sự cố. Sự kiện còn có hoạt động tương tác “Đồng lòng diệt Boss” do đội ngũ FCAJ phát triển.
+Các phiên chia sẻ kết nối phát hành phần mềm an toàn, CloudOps tự động, kết nối VPC và khả năng chống chịu khi Availability Zone gặp sự cố. Tôi dùng các chủ đề này để xem lại cách dự án self-healing kiểm soát phát hành và giả định recovery.
 
 [Đọc bài viết về sự kiện →](4.3-cloud-mastery-x-fcaj-cloudops/)

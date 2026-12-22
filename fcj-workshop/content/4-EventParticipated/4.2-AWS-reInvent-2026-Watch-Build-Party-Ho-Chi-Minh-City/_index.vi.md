@@ -12,7 +12,7 @@ pre: " <b> 4.2. </b> "
 **Địa điểm:** Tầng 26, Bitexco Financial Tower, Thành phố Hồ Chí Minh, Việt Nam  
 **Đơn vị tổ chức:** IT An và Danh Hoàng Hiếu Nghị
 
-Sự kiện kết hợp phần theo dõi nhanh các session về Kiro tại AWS re:Invent 2026 với thử thách xây dựng sản phẩm trong thời gian giới hạn. Người tham dự được giới thiệu về Kiro và AI-SDLC, sau đó là thử thách xây dựng cửa hàng thiết bị tân trang full-stack trong mini-hackathon 90 phút, tiếp nối bằng Lucky Spin, trao giải và bế mạc.
+Tôi tham dự phần xem nội dung nổi bật từ re:Invent và giới thiệu Kiro / AI-SDLC, sau đó tham gia thử thách cửa hàng thiết bị tân trang trong 90 phút. Bài tập giúp tôi luyện cách chuyển yêu cầu thành kế hoạch nhỏ và chọn phần cần kiểm tra trước.
 
 ## Mục tiêu sự kiện
 
@@ -42,17 +42,18 @@ Repository công khai có tài liệu hướng dẫn dự án, backend, frontend
 
 ## Bài học và cảm nhận cá nhân
 
-Phần thực hành giúp tôi hình dung rõ hơn phát triển có AI hỗ trợ là một quy trình chứ không chỉ là bước sinh mã. Ngay cả khi thời gian giới hạn, vẫn cần chuyển đề bài thành yêu cầu có thể quản lý, giữ công việc của agent bám theo dự án và kiểm tra kết quả bằng test. Các tài liệu requirements, planning và implementation riêng trong repository làm quy trình này dễ quan sát hơn; những phần mở rộng chưa làm cũng nhắc tôi rằng sản phẩm demo cần nêu rõ giới hạn.
+Tôi học cách dùng Kiro như một công cụ hỗ trợ trong quy trình phát triển: hiểu yêu cầu, chia thành tính năng vừa sức, rồi kiểm tra và thử nghiệm kết quả do công cụ tạo ra. Khi thời gian ngắn, yêu cầu rõ và thống nhất sớm về giao diện giữa các phần quan trọng không kém tốc độ viết mã. Đọc repository thử thách sau sự kiện giúp tôi thấy vai trò của tài liệu yêu cầu, kế hoạch và test.
 
-Tôi cũng rút ra rằng cần đọc kết quả test cùng phạm vi và nguồn của nó: kết quả do submission tự báo cáo, kết quả được chạy lại độc lập và kết quả được xác minh trên môi trường đã deploy là những mức evidence khác nhau.
+Tôi cũng nhớ cần xem test bao phủ điều gì. Kết quả do submission báo cáo, kết quả được chạy lại độc lập và tính năng được xác minh trên môi trường đã deploy là các mức evidence khác nhau.
 
 ## Liên hệ với kỳ thực tập
 
-AWS Self-Healing sử dụng validation cho input/response, evidence có giới hạn, kiểm tra patch và pull request cần con người review. Những biện pháp này có liên quan khi dùng AI trong công việc kỹ thuật: thay đổi do model đề xuất cần có giới hạn, kiểm thử được và review được. Thử thách tại sự kiện là một bài tập web shop riêng biệt; bài tập đó không sử dụng hay xác minh hệ thống AWS Self-Healing, và repository hiện có không xác định phần triển khai cá nhân của tôi.
+Tôi liên hệ bài tập với dự án thực tập qua một nguyên tắc chung: giới hạn đầu ra do AI hỗ trợ và review trước khi chấp nhận. Trong AWS Self-Healing, điều đó thể hiện qua validation dữ liệu incident và phản hồi model, giới hạn đường dẫn patch và pull request cần người review. Thử thách cửa hàng là bài tập riêng; nó giúp tôi thực hành quy trình phát triển, không phải kiểm thử hệ thống incident AWS.
 
 ## Tài liệu tham khảo
 
 - [Trang sự kiện Luma](https://luma.com/2ji5zv18)
+- [Trang sự kiện AWS Builder Center](https://builder.aws.com/connect/event/4e30f835-e5e1-335e-824c-cb6f1d461f43)
 - [Bài recap trên Facebook](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2356010368497255/)
 - [Thông báo đăng ký](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2357176571713968/)
 - [README của repository thử thách](https://github.com/PhucTien2103/take-ownership/blob/main/README.md)

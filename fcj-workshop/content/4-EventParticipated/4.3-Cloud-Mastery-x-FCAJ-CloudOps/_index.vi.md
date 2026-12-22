@@ -52,16 +52,17 @@ Recap chương trình cũng ghi nhận hoạt động “Đồng lòng diệt Bo
 
 ## Bài học và cảm nhận cá nhân
 
-Các phiên chia sẻ mở rộng góc nhìn của tôi về CloudOps: không chỉ có triển khai, mà cả an toàn khi phát hành, thiết kế mạng, phát hiện lỗi và khôi phục đều ảnh hưởng đến độ tin cậy của dịch vụ. Phiên “Build, Heal, Break” đặc biệt liên quan đến chủ đề thực tập vì mô tả vận hành như một vòng đời: xây dựng hệ thống, chủ động kiểm tra trước lỗi và cải thiện khả năng phục hồi an toàn.
+Tôi học cách nhìn CloudOps như toàn bộ vòng đời dịch vụ. Phát hành an toàn, ranh giới mạng rõ, phát hiện lỗi sớm và mục tiêu recovery đều ảnh hưởng đến khả năng vận hành tin cậy. Phiên “Build, Heal, Break” liên hệ trực tiếp nhất với chủ đề thực tập vì kết nối tự động hóa, chủ động kiểm thử lỗi và cải tiến liên tục.
 
-Các phiên còn lại bổ sung bối cảnh hữu ích. Kiểm soát phát hành an toàn liên hệ với việc validation thay đổi trước khi phê duyệt; kết nối VPC nhấn mạnh việc hiểu trust boundary; còn nội dung về AZ cho thấy cần nêu rõ mục tiêu recovery và giả định lỗi. Đây là các liên hệ về mặt tư duy, không phải khẳng định dự án thực tập của tôi triển khai Snyk, AWS FIS, Backstage, Transit Gateway hay ARC Zonal Shift.
+Tôi liên hệ các phiên còn lại với câu hỏi thiết kế thực tế: thay đổi được kiểm tra thế nào trước khi phát hành, mạng nào được phép kết nối và dịch vụ được thiết kế chịu mức gián đoạn nào. Tôi dùng các câu hỏi này để rà soát human approval gate, IAM boundary và giả định xử lý lỗi của dự án. Dự án không triển khai các công cụ cụ thể được nhắc trong mọi phiên.
 
 ## Liên hệ với kỳ thực tập AWS Self-Healing
 
-Đây là sự kiện có liên hệ chuyên môn gần nhất với AWS Self-Healing. Workflow được tài liệu dự án mô tả phát hiện lỗi Lambda có kiểm soát, chuyển alarm tới Orchestrator, thu thập evidence trong phạm vi giới hạn và chuẩn bị GitHub pull request đã validation để con người review. Phiên “Build, Heal, Break” đặt kiểu phản hồi này trong bối cảnh rộng hơn của Automated Cloud Operations và Agentic Operations: phát hiện và phản hồi incident có thể kích hoạt workflow self-healing, còn việc chủ động tạo lỗi bằng Chaos Engineering giúp kiểm tra cách workflow ứng phó. Dự án có tình huống lỗi có kiểm soát, nhưng artifact hiện có không cho thấy đã triển khai AWS Fault Injection Service hoặc một nền tảng chaos engineering tổng quát. Đây vẫn là workflow đề xuất remediation có phạm vi giới hạn — không phải nền tảng autonomous operations hoàn chỉnh hay giải pháp failover AZ.
+Sự kiện cho tôi một góc nhìn hữu ích để hiểu workflow AWS Self-Healing. Dự án chuyển lỗi Lambda có kiểm soát qua alarm tới Orchestrator, giới hạn evidence thu thập, validation bản vá đề xuất và mở pull request để con người review. Tôi nhìn đây là một phần có giới hạn của CloudOps: workflow có thể chuẩn bị đề xuất remediation, còn phê duyệt phát hành, triển khai và xác minh health là các bước riêng. Kịch bản dự án không phải nền tảng chaos engineering tổng quát hay giải pháp failover Availability Zone.
 
 ## Tài liệu tham khảo
 
 - [Bài recap sự kiện trên Facebook](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2369377673827191/)
+- [AWS Well-Architected: Tự động phản hồi alarm](https://docs.aws.amazon.com/wellarchitected/latest/framework/rel06-bp04.html)
 
 [← Sự kiện trước: AWS re:Invent Watch & Build Party](../4.2-aws-reinvent-2026-watch-build-party-ho-chi-minh-city/) · [Sự kiện đã tham gia](../)
