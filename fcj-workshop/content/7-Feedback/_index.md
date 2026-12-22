@@ -10,26 +10,26 @@ pre: " <b> 7. </b> "
 
 | Aspect | Reflection |
 |---|---|
-| **1. Working Environment** | The project materials gave me a practical technical setting to study a complete cloud workflow: infrastructure, event routing, application logic, validation and operational evidence. They do not document the day-to-day workplace, so I cannot use them to make claims about office conditions. |
-| **2. Support from Mentor / Team Admin** | The repository does not record mentor or team-admin interactions. I therefore cannot fairly describe the frequency or quality of support from those artifacts alone; my personal account of this aspect remains to be confirmed. |
-| **3. Relevance of Work to Academic Major** | As a Software Engineering student, I found the project closely related to my major. It connects requirements and architecture with Python services, Terraform, API integration, input validation, testing, security controls and technical documentation. |
-| **4. Learning & Skill Development Opportunities** | The work helped me connect AWS Lambda, CloudWatch, EventBridge, IAM, remote Terraform state and Amazon Bedrock as parts of one event-driven system rather than isolated services. It also made the boundaries between offline tests, deployment evidence and live execution important: a passing local suite or an opened PR alone cannot prove that a service has recovered. |
-| **5. Company Culture & Team Spirit** | Project files describe technical decisions and deliverables, not the workplace culture or the way colleagues collaborate. I have not inferred a positive or negative team experience from those materials; this part needs my direct confirmation. |
-| **6. Internship Policies / Benefits** | The project documentation does not establish internship policies, allowances, benefits or other employment terms. I have left those matters uncharacterized rather than infer them from participation in the program. |
+| **1. Working Environment** | My AWS internship gave me a practical setting to connect software development with cloud operations. Working through the Self-Healing project helped me see how infrastructure, event routing, code, tests and operational evidence fit together. |
+| **2. Support from Mentor / Team Admin** | I learned best when goals, review points and expected evidence were clear. Regular short check-ins on architecture and progress would help me identify gaps earlier and ask more focused questions. |
+| **3. Relevance of Work to Academic Major** | As a Software Engineering student, I found the project relevant to my major. It connected requirements and architecture with Python, Terraform, API integration, validation, testing, security controls and technical writing. |
+| **4. Learning & Skill Development Opportunities** | I learned how Lambda, CloudWatch, EventBridge, IAM, Terraform state and Amazon Bedrock work together in an event-driven system. The project also taught me to separate offline test results, deployment evidence and live behavior. |
+| **5. Company Culture & Team Spirit** | The community events and project work showed me the value of sharing technical knowledge and discussing design decisions. I would like more opportunities to present work in progress and learn from peers during review. |
+| **6. Internship Policies / Benefits** | I learned to plan around scope, access permissions and cost limits when working with cloud resources. A concise guide to internship deliverables, review milestones and account-use rules would help students plan their work from the start. |
 
 ## Additional Questions
 
 ### 1. What did you find most satisfying during the internship/project?
 
-What I found most satisfying was seeing how the pieces of an incident workflow fit together—from a controlled Lambda failure and its CloudWatch signal, through EventBridge and the Orchestrator, to a validated change proposal in a GitHub pull request. The most useful insight was the stopping point: automation can prepare a reviewable proposal, while a person remains responsible for approval and the later deployment and health check.
+What I found most satisfying was following one incident from a controlled Lambda failure to a GitHub pull request that a person can review. This helped me see how monitoring, event routing, code validation and human decision-making come together in a cloud workflow.
 
 ### 2. What was most challenging, and how was it addressed?
 
-The hardest part for me to reason about was the behavior between asynchronous services and external side effects. Duplicate event delivery, Lambda retries, DynamoDB coordination and GitHub PR creation do not form one transaction, so an ambiguous result needs deliberate status handling and sometimes manual reconciliation. I worked through the design by tracing the source modules, tests and recovery guidance together, while keeping offline test results separate from claims about live AWS behavior. This is a project-level account, not a claim that a particular production incident was personally resolved.
+The most challenging topic was reasoning about asynchronous work and actions outside one transaction. Duplicate events, Lambda retries, DynamoDB coordination and GitHub pull-request creation can produce uncertain outcomes. I addressed this by following the code, tests and recovery notes together, then recording which behavior still needs live verification.
 
 ### 3. What would you change or recommend? Would you recommend this program to a friend?
 
-I would make the project checkpoints and evidence expectations explicit from the beginning, then reserve time for an authorized end-to-end run and post-change health verification. I would recommend the program to a friend interested in practical cloud engineering, especially if each project pairs hands-on implementation with clear review gates and evidence-based reporting. The recommendation reflects the value I see in this project and should be confirmed against my overall personal experience.
+I would define milestones and evidence requirements at the start, then reserve time for an authorized end-to-end run and post-change health check. I would recommend the program to a friend who wants practical cloud experience because the project connected design, implementation, testing and operational thinking.
 
 ## Suggestions and Expectations
 
@@ -40,4 +40,3 @@ I would make the project checkpoints and evidence expectations explicit from the
 5. **Connect Workshop lessons to implementation and evidence.** A traceability map from each lesson to the architecture, source files, tests, expected output and runbook would make it easier to move from concept to verification.
 6. **Schedule structured review checkpoints.** Short reviews of technical progress and report evidence would help learners catch gaps early and improve both implementation quality and final communication.
 
-> **Author confirmation:** The reflections above draw on the documented project. Before submission, I should confirm that the satisfaction, challenge and recommendation statements match my own experience, and add only firsthand details about the work environment, mentor/team support, team culture or internship benefits if I wish to describe them.
