@@ -5,14 +5,12 @@ weight: 1
 chapter: false
 pre: " <b> 1.1. </b> "
 ---
-
 **Kỳ báo cáo:** 01/10/2026 – 07/10/2026  
-**Trạng thái tiến độ:** `Project scope documented; week placement reconstructed`
-
+**Trạng thái tiến độ:** `Trọng tâm học tập — Nền tảng AWS và quyền truy cập tài khoản`
 
 ## Mục tiêu Tuần 1
 
-Tìm hiểu nền tảng cloud computing và AWS, sau đó xác định yêu cầu học tập của dự án.
+Câu hỏi đầu tiên của tôi là cần kiểm tra ở đâu khi không tìm thấy một hàm Lambda. Tôi muốn hiểu danh tính tài khoản, Region và quyền truy cập ảnh hưởng thế nào đến những gì tôi nhìn thấy.
 
 ## Công việc cần thực hiện trong tuần
 
@@ -20,7 +18,7 @@ Tìm hiểu nền tảng cloud computing và AWS, sau đó xác định yêu c�
 
 <div class="worklog-table">
 
-**Ghi chú về ngày và nội dung dựng lại:** Ngày bắt đầu và ngày hoàn tất được tính theo các ngày trong tuần (Thứ Hai–Thứ Sáu) nằm trong kỳ báo cáo hiện có ở trên. Với công việc trong một ngày, hai ngày này giống nhau. “Ngày 2”–“Ngày 6” là nhãn dòng, không phải tên thứ. Mô tả công việc hằng ngày được biên tập dựng lại từ nội dung tường thuật tuần và artifact dự án đã liên kết; đây không phải timesheet được ghi đồng thời. Kỳ báo cáo rút gọn 17–20/12 chỉ có Thứ Năm 17/12 và Thứ Sáu 18/12 là ngày trong tuần trước khi kết thúc kỳ thực tập; hai ngày cuối tuần không được tính thành dòng công việc.
+**Ghi chú:** Các mục hằng ngày sắp xếp hồi cứu chủ đề tôi học theo lịch thực tập. Báo cáo mô tả kết quả của nhóm. Tuần 12 giữ lại các hoạt động dự kiến từ bản cập nhật gần nhất.
 
 <table><thead><tr>
 <th scope="col">Ngày</th>
@@ -29,17 +27,17 @@ Tìm hiểu nền tảng cloud computing và AWS, sau đó xác định yêu c�
 <th scope="col">Ngày hoàn tất</th>
 <th scope="col">Tài liệu tham khảo</th>
 </tr></thead><tbody>
-<tr><td>Ngày 2</td><td>Tìm hiểu cloud computing và AWS Global Infrastructure: Region, Availability Zone và edge location.</td><td>01/10/2026</td><td>01/10/2026</td><td><a href="https://aws.amazon.com/about-aws/global-infrastructure/">AWS Global Infrastructure</a></td></tr>
-<tr><td>Ngày 3</td><td>Rà soát AWS Console và mô hình shared responsibility để hiểu phân chia trách nhiệm bảo mật.</td><td>02/10/2026</td><td>02/10/2026</td><td><a href="https://aws.amazon.com/compliance/shared-responsibility-model/">AWS Shared Responsibility</a></td></tr>
-<tr><td>Ngày 4</td><td>Tìm hiểu IAM user, role, policy và AWS CLI như cách nền tảng để tương tác dịch vụ AWS.</td><td>05/10/2026</td><td>05/10/2026</td><td><a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html">IAM documentation</a></td></tr>
-<tr><td>Ngày 5</td><td>Làm quen với bảo mật cloud và serverless computing liên quan hệ thống event-driven quy mô nhỏ.</td><td>06/10/2026</td><td>06/10/2026</td><td><a href="https://docs.aws.amazon.com/lambda/latest/dg/welcome.html">AWS Lambda documentation</a></td></tr>
-<tr><td>Ngày 6</td><td>Liên hệ kiến thức nền tảng với dự án và liệt kê yêu cầu học tập, không xem thiết kế là triển khai.</td><td>07/10/2026</td><td>07/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/fcj-workshop/content/2-Proposal/_index.md">Project Proposal</a></td></tr>
+<tr><td>Ngày 2</td><td>So sánh Region, Availability Zone và edge location. Dùng ví dụ hai đồng đội cùng tìm một hàm nhưng không thấy, rồi xác định vị trí nào họ nên so sánh trước.</td><td>01/10/2026</td><td>01/10/2026</td><td><a href="https://aws.amazon.com/about-aws/global-infrastructure/">AWS infrastructure</a></td></tr>
+<tr><td>Ngày 3</td><td>Ôn mô hình trách nhiệm chung qua một hàm Python. Phân biệt hạ tầng AWS vận hành với mã nguồn, cấu hình và quyền truy cập do nhóm quản lý.</td><td>02/10/2026</td><td>02/10/2026</td><td><a href="https://aws.amazon.com/compliance/shared-responsibility-model/">Shared responsibility</a></td></tr>
+<tr><td>Ngày 4</td><td>So sánh IAM user, role và policy. Theo dõi cách nhà phát triển chọn AWS CLI profile và cách Lambda nhận quyền qua execution role.</td><td>05/10/2026</td><td>05/10/2026</td><td><a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html">AWS IAM</a></td></tr>
+<tr><td>Ngày 5</td><td>Đọc ví dụ gọi Lambda. Xác định event đầu vào, handler xử lý event và các giá trị cấu hình được cung cấp riêng với mã nguồn Python.</td><td>06/10/2026</td><td>06/10/2026</td><td><a href="https://docs.aws.amazon.com/lambda/latest/dg/welcome.html">AWS Lambda</a></td></tr>
+<tr><td>Ngày 6</td><td>Đọc đề xuất dự án từ góc nhìn người vận hành nhận cảnh báo. Liệt kê các câu hỏi cần trả lời về hàm bị ảnh hưởng, lỗi và người phê duyệt thay đổi.</td><td>07/10/2026</td><td>07/10/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/fcj-workshop/content/2-Proposal/_index.md">Project proposal</a></td></tr>
 </tbody></table>
 
 </div>
 
 ## Kết quả Tuần 1
 
-Đã xác định chủ đề nền tảng và yêu cầu học tập. Đây là phân bổ dựng lại, không phải bằng chứng hoàn tất khóa học cụ thể.
+Tôi học được cần kiểm tra tài khoản và Region trước khi kết luận tài nguyên bị thiếu. Tôi cũng phân biệt quyền cần để kiểm tra một hàm với quyền hàm cần khi chạy. Nhờ vậy, tôi xác định được chủ đề tiếp theo là cách lỗi trở nên quan sát được.
 
-[← Tổng quan Worklog](../) · [Tuần 2 →](../1.2-week2/)
+[← Tổng quan Worklog](../) · [Tuần 2 →](../1.2-Week2/)
