@@ -5,14 +5,12 @@ weight: 6
 chapter: false
 pre: " <b> 1.6. </b> "
 ---
-
 **Reporting period:** 05 Nov 2026 – 11 Nov 2026  
-**Progress status:** `Event/coordination controls implemented; offline verification reported at later checkpoints`
-
+**Progress status:** `Learning focus — Duplicate events and failed deliveries`
 
 ## Week 6 Objectives
 
-Complete development of event and coordination controls, then exercise behavior with offline tests.
+I wanted to understand what happens when the same alarm arrives twice and how to locate a failure when the workflow stops before opening a pull request.
 
 ## Tasks to be carried out this week
 
@@ -20,7 +18,7 @@ Complete development of event and coordination controls, then exercise behavior 
 
 <div class="worklog-table">
 
-**Date and reconstruction note:** Start Date and Completion Date are calculated from the calendar weekdays (Monday–Friday) that fall within the existing reporting period above. A one-day activity has the same start and completion date. “Day 2”–“Day 6” are row labels, not weekday names. Daily task descriptions are editorial reconstructions from the existing weekly narrative and linked project artifacts; they are not contemporaneous timesheet records. The partial 17–20 December reporting period contains only Thursday 17 December and Friday 18 December as weekdays within the internship; weekend dates are not assigned work rows.
+**Note:** Daily entries group my learning topics retrospectively within the internship calendar. The reports describe team results. Week 12 retains the planned activities from the last available update.
 
 <table><thead><tr>
 <th scope="col">Day</th>
@@ -29,17 +27,17 @@ Complete development of event and coordination controls, then exercise behavior 
 <th scope="col">Completion Date</th>
 <th scope="col">Reference Material</th>
 </tr></thead><tbody>
-<tr><td>Day 2</td><td>Review CloudWatch alarm configuration and the controlled error signal for the demo function.</td><td>05/11/2026</td><td>05/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/terraform/">Terraform configuration</a></td></tr>
-<tr><td>Day 3</td><td>Trace the EventBridge rule, target, invocation permissions, and contract tests.</td><td>06/11/2026</td><td>06/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/tests/test_infrastructure_contract.py">Infrastructure contract tests</a></td></tr>
-<tr><td>Day 4</td><td>Review DynamoDB-backed coordination and duplicate-event handling in the Orchestrator flow.</td><td>09/11/2026</td><td>09/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/lambda/orchestrator/coordination.py">Coordination module</a></td></tr>
-<tr><td>Day 5</td><td>Compare EventBridge DLQ behavior with Lambda asynchronous failure destinations.</td><td>10/11/2026</td><td>10/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/troubleshooting.md">Troubleshooting guide</a></td></tr>
-<tr><td>Day 6</td><td>Summarize retry/routing assumptions, separating offline coverage from later reported live behavior.</td><td>11/11/2026</td><td>11/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md">Handover report</a></td></tr>
+<tr><td>Day 2</td><td>Inspect the alarm definition for the metric, function dimension, threshold and evaluation settings. Explain how choosing the wrong function dimension could hide the demo error.</td><td>05/11/2026</td><td>05/11/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/tree/main/terraform/">Terraform</a></td></tr>
+<tr><td>Day 3</td><td>Compare the rule pattern, target and invocation permission against the infrastructure tests. Trace a matching event and an event from an unrelated alarm through these checks.</td><td>06/11/2026</td><td>06/11/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/tests/test_infrastructure_contract.py">Infrastructure tests</a></td></tr>
+<tr><td>Day 4</td><td>Read the coordination logic with two workers processing the same incident. Identify the DynamoDB operation that decides who can proceed and the information a later retry needs.</td><td>09/11/2026</td><td>09/11/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/lambda/orchestrator/coordination.py">Coordination</a></td></tr>
+<tr><td>Day 5</td><td>Compare a failure to deliver an event to Lambda with a failure inside an accepted asynchronous invocation. Identify when to inspect the EventBridge dead-letter queue and when to inspect the Lambda failure destination.</td><td>10/11/2026</td><td>10/11/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/docs/troubleshooting.md">Troubleshooting</a></td></tr>
+<tr><td>Day 6</td><td>Organize troubleshooting around the last confirmed action. Check alarm history, delivery, invocation and the incident record before deciding whether replaying an event could duplicate work.</td><td>11/11/2026</td><td>11/11/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md">Handover</a></td></tr>
 </tbody></table>
 
 </div>
 
 ## Week 6 Achievements
 
-Event/coordination controls exist in source and contract tests. Later offline checkpoints are not backdated to these dates.
+I learned to ask whether Lambda accepted the event before looking for a Python exception. I also learned why a retry must consult the incident record. An earlier attempt may have reached GitHub even if the caller never received the response.
 
-[← Week 5](../1.5-week5/) · [Week 7 →](../1.7-week7/)
+[← Worklog overview](../) · [← Week 5](../1.5-Week5/) · [Week 7 →](../1.7-Week7/)

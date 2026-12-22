@@ -5,14 +5,12 @@ weight: 5
 chapter: false
 pre: " <b> 1.5. </b> "
 ---
-
 **Kỳ báo cáo:** 29/10/2026 – 04/11/2026  
-**Trạng thái tiến độ:** `Core application source implemented; exact week allocation reconstructed`
-
+**Trạng thái tiến độ:** `Trọng tâm học tập — Đọc quy trình xử lý bằng Python`
 
 ## Mục tiêu Tuần 5
 
-Phát triển luồng Python Lambda cốt lõi và liên hệ trách nhiệm module với yêu cầu đã xác định.
+Mục tiêu của tôi là hiểu mã Python đủ để dự đoán thành phần nào chạy tiếp với sự kiện hợp lệ và sự kiện không hợp lệ cần dừng ở đâu.
 
 ## Công việc cần thực hiện trong tuần
 
@@ -20,7 +18,7 @@ Phát triển luồng Python Lambda cốt lõi và liên hệ trách nhiệm mod
 
 <div class="worklog-table">
 
-**Ghi chú về ngày và nội dung dựng lại:** Ngày bắt đầu và ngày hoàn tất được tính theo các ngày trong tuần (Thứ Hai–Thứ Sáu) nằm trong kỳ báo cáo hiện có ở trên. Với công việc trong một ngày, hai ngày này giống nhau. “Ngày 2”–“Ngày 6” là nhãn dòng, không phải tên thứ. Mô tả công việc hằng ngày được biên tập dựng lại từ nội dung tường thuật tuần và artifact dự án đã liên kết; đây không phải timesheet được ghi đồng thời. Kỳ báo cáo rút gọn 17–20/12 chỉ có Thứ Năm 17/12 và Thứ Sáu 18/12 là ngày trong tuần trước khi kết thúc kỳ thực tập; hai ngày cuối tuần không được tính thành dòng công việc.
+**Ghi chú:** Các mục hằng ngày sắp xếp hồi cứu chủ đề tôi học theo lịch thực tập. Báo cáo mô tả kết quả của nhóm. Tuần 12 giữ lại các hoạt động dự kiến từ bản cập nhật gần nhất.
 
 <table><thead><tr>
 <th scope="col">Ngày</th>
@@ -29,17 +27,17 @@ Phát triển luồng Python Lambda cốt lõi và liên hệ trách nhiệm mod
 <th scope="col">Ngày hoàn tất</th>
 <th scope="col">Tài liệu tham khảo</th>
 </tr></thead><tbody>
-<tr><td>Ngày 2</td><td>Kiểm tra demo handler và lỗi cấu hình có kiểm soát dùng tạo tín hiệu incident.</td><td>29/10/2026</td><td>29/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/lambda/demo/handler.py">Demo Lambda handler</a></td></tr>
-<tr><td>Ngày 3</td><td>Theo dõi bước parse và validation event của Orchestrator trước khi xử lý workflow.</td><td>30/10/2026</td><td>30/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/lambda/orchestrator/handler.py">Orchestrator source</a></td></tr>
-<tr><td>Ngày 4</td><td>Rà soát module điều phối, thu evidence, tương tác model và tạo đề xuất.</td><td>02/11/2026</td><td>02/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/lambda/orchestrator/handler.py">Orchestrator source</a></td></tr>
-<tr><td>Ngày 5</td><td>Đọc pipeline test để hiểu hành vi được chạy bằng client có kiểm soát và fake.</td><td>03/11/2026</td><td>03/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/tests/test_pipeline.py">Pipeline tests</a></td></tr>
-<tr><td>Ngày 6</td><td>Đối chiếu module với yêu cầu, không diễn giải offline test thành xác minh AWS live.</td><td>04/11/2026</td><td>04/11/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/tests/">Offline tests</a></td></tr>
+<tr><td>Ngày 2</td><td>Theo dõi demo handler với hai đầu vào mẫu, giữ nguyên event và chỉ thay đổi cấu hình bắt buộc. Xác định điểm đầu tiên khiến kết quả khác nhau.</td><td>29/10/2026</td><td>29/10/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/lambda/demo/handler.py">Demo handler</a></td></tr>
+<tr><td>Ngày 3</td><td>Theo dõi điểm vào của Orchestrator. So sánh alarm event hợp lệ với event thiếu phần detail và xác định các bước kiểm tra cần thực hiện trước khi gọi dịch vụ bên ngoài.</td><td>30/10/2026</td><td>30/10/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/lambda/orchestrator/handler.py">Orchestrator</a></td></tr>
+<tr><td>Ngày 4</td><td>Theo dõi một sự cố qua bước điều phối, thu thập bằng chứng, Bedrock và chuẩn bị đề xuất. Ghi lại kết quả nào đến từ AWS và quyết định nào do mã Python đưa ra tại chỗ.</td><td>02/11/2026</td><td>02/11/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/lambda/orchestrator/handler.py">Orchestrator</a></td></tr>
+<tr><td>Ngày 5</td><td>Đọc một pipeline test từ bước chuẩn bị đến assertion. Xác định phản hồi dịch vụ được mô phỏng và tìm assertion đảm bảo đầu vào bị từ chối không tạo yêu cầu ghi lên GitHub.</td><td>03/11/2026</td><td>03/11/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/tests/test_pipeline.py">Pipeline tests</a></td></tr>
+<tr><td>Ngày 6</td><td>Đối chiếu yêu cầu của Tuần 4 với các test hiện có. Phân biệt hành vi fake client có thể kiểm tra với các câu hỏi về role đã triển khai và event thực sự được phân phối.</td><td>04/11/2026</td><td>04/11/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/tree/main/tests/">Offline tests</a></td></tr>
 </tbody></table>
 
 </div>
 
 ## Kết quả Tuần 5
 
-Module ứng dụng cốt lõi và offline pipeline test có trong repository; thời điểm được dựng lại, không quy kết cá nhân.
+Tôi thấy dễ đọc handler hơn khi lần theo dữ liệu truyền giữa các module. Với event bị từ chối, dấu hiệu hữu ích nhất thường là những lời gọi dịch vụ ngoài nào đã được bỏ qua. Điều này giúp tôi đọc các bài kiểm tra điều phối ở tuần sau.
 
-[← Tuần 4](../1.4-week4/) · [Tuần 6 →](../1.6-week6/)
+[← Tổng quan Worklog](../) · [← Tuần 4](../1.4-Week4/) · [Tuần 6 →](../1.6-Week6/)
