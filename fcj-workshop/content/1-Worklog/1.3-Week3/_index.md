@@ -5,14 +5,12 @@ weight: 3
 chapter: false
 pre: " <b> 1.3. </b> "
 ---
-
 **Reporting period:** 15 Oct 2026 – 21 Oct 2026  
-**Progress status:** `Design artifacts present; weekly allocation reconstructed`
-
+**Progress status:** `Learning focus — Choosing services for incident analysis`
 
 ## Week 3 Objectives
 
-Research supporting technologies and define the incident problem, architecture, requirements, and safety boundaries.
+I wanted to understand which parts of an incident workflow need a queue, a persistent record or a notification, and where an AI-generated suggestion belongs.
 
 ## Tasks to be carried out this week
 
@@ -20,7 +18,7 @@ Research supporting technologies and define the incident problem, architecture, 
 
 <div class="worklog-table">
 
-**Date and reconstruction note:** Start Date and Completion Date are calculated from the calendar weekdays (Monday–Friday) that fall within the existing reporting period above. A one-day activity has the same start and completion date. “Day 2”–“Day 6” are row labels, not weekday names. Daily task descriptions are editorial reconstructions from the existing weekly narrative and linked project artifacts; they are not contemporaneous timesheet records. The partial 17–20 December reporting period contains only Thursday 17 December and Friday 18 December as weekdays within the internship; weekend dates are not assigned work rows.
+**Note:** Daily entries group my learning topics retrospectively within the internship calendar. The reports describe team results. Week 12 retains the planned activities from the last available update.
 
 <table><thead><tr>
 <th scope="col">Day</th>
@@ -29,17 +27,17 @@ Research supporting technologies and define the incident problem, architecture, 
 <th scope="col">Completion Date</th>
 <th scope="col">Reference Material</th>
 </tr></thead><tbody>
-<tr><td>Day 2</td><td>Research SQS, SNS, and DynamoDB roles in asynchronous processing, notifications, and coordination.</td><td>15/10/2026</td><td>15/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/fcj-workshop/content/2-Proposal/_index.md">Project Proposal</a></td></tr>
-<tr><td>Day 3</td><td>Review Python Lambda and GitHub API concepts needed for a controlled remediation-proposal workflow.</td><td>16/10/2026</td><td>16/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/workshop/architecture.vi-en.md">Architecture</a></td></tr>
-<tr><td>Day 4</td><td>Study Amazon Bedrock and AI-assisted development as a reasoning component with validated outputs.</td><td>19/10/2026</td><td>19/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/fcj-workshop/content/2-Proposal/_index.md">Project Proposal</a></td></tr>
-<tr><td>Day 5</td><td>Research Terraform and Infrastructure as Code, including separate state-bootstrap and application concerns.</td><td>20/10/2026</td><td>20/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/tree/main/terraform/">Terraform configuration</a></td></tr>
-<tr><td>Day 6</td><td>Define the controlled incident, requirements, and safety boundary: propose a PR for human review, not automatic production recovery.</td><td>21/10/2026</td><td>21/10/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/fcj-workshop/content/2-Proposal/_index.md">Project Proposal</a></td></tr>
+<tr><td>Day 2</td><td>Compare three needs in the same incident. Consider SQS for pending messages, SNS for notifying subscribers and DynamoDB for recording whether a worker has already handled the incident.</td><td>15/10/2026</td><td>15/10/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/fcj-workshop/content/2-Proposal/_index.md">Project proposal</a></td></tr>
+<tr><td>Day 3</td><td>Follow the information a Python function would need to propose a GitHub change. Identify the repository, base revision, affected file and description a reviewer would need.</td><td>16/10/2026</td><td>16/10/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/workshop/architecture.vi-en.md">Architecture</a></td></tr>
+<tr><td>Day 4</td><td>Outline a small Amazon Bedrock request using a relevant error excerpt and configuration context. Identify information to omit and decide how to handle a response that lacks a usable change.</td><td>19/10/2026</td><td>19/10/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/fcj-workshop/content/2-Proposal/_index.md">Project proposal</a></td></tr>
+<tr><td>Day 5</td><td>Compare the Terraform files that prepare state storage with those describing the application. Trace why the application needs a working backend before it can use remote state.</td><td>20/10/2026</td><td>20/10/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/tree/main/terraform/">Terraform</a></td></tr>
+<tr><td>Day 6</td><td>Define the demo around a missing configuration value. Describe the expected error, the evidence that would support the diagnosis and the decision reserved for the pull request reviewer.</td><td>21/10/2026</td><td>21/10/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/fcj-workshop/content/2-Proposal/_index.md">Project proposal</a></td></tr>
 </tbody></table>
 
 </div>
 
 ## Week 3 Achievements
 
-Technology choices, architecture, and safety boundaries are documented at project level. This week is allocated to research and design; instructional delivery is reserved for the final phase.
+The most useful design choice was keeping the incident record separate from the proposed fix. A worker can record that it has seen an event while the cause is still uncertain. A reviewer needs both the evidence and the proposed change before deciding whether to proceed.
 
-[← Week 2](../1.2-week2/) · [Week 4 →](../1.4-week4/)
+[← Worklog overview](../) · [← Week 2](../1.2-Week2/) · [Week 4 →](../1.4-Week4/)
