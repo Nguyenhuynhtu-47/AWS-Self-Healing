@@ -1,4 +1,4 @@
-baseURL = "https://mzanh289.github.io/AWS-Self-Healing/"
+baseURL = "https://nguyenhuynhtu-47.github.io/AWS-Self-Healing/"
 relativeURLs = false
 canonifyURLs = true
 defaultContentLanguage = "en"
@@ -28,7 +28,7 @@ languageName = "English"
 [[Languages.en.menu.shortcuts]]
 name = "<i class='fab fa-github'></i> Project Repository"
 identifier = "Project Repo"
-url = "https://github.com/mzanh289/AWS-Self-Healing"
+url = "https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing"
 weight = 10
 
 [[Languages.en.menu.shortcuts]]
@@ -51,7 +51,7 @@ languageName = "Tiếng Việt"
 [[Languages.vi.menu.shortcuts]]
 name = "<i class='fab fa-github'></i> Kho mã nguồn dự án"
 identifier = "Project Repo"
-url = "https://github.com/mzanh289/AWS-Self-Healing"
+url = "https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing"
 weight = 10
 
 [[Languages.vi.menu.shortcuts]]
