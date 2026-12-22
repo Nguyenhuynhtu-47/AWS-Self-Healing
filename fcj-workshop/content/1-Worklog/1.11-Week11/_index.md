@@ -5,14 +5,12 @@ weight: 11
 chapter: false
 pre: " <b> 1.11. </b> "
 ---
-
 **Reporting period:** 10 Dec 2026 – 16 Dec 2026  
-**Progress status:** `Partially completed; offline checks reported and live outcome reported in handover`
-
+**Progress status:** `Learning focus — Interpreting test reports and the live demonstration`
 
 ## Week 11 Objectives
 
-Consolidate dated verification and handover evidence, reporting offline checks and live outcomes with limits.
+My goal was to explain exactly how far the documented workflow progressed. I compared the offline reports with the handover account of the AWS run and looked for the last confirmed result.
 
 ## Tasks to be carried out this week
 
@@ -20,7 +18,7 @@ Consolidate dated verification and handover evidence, reporting offline checks a
 
 <div class="worklog-table">
 
-**Date and reconstruction note:** Start Date and Completion Date are calculated from the calendar weekdays (Monday–Friday) that fall within the existing reporting period above. A one-day activity has the same start and completion date. “Day 2”–“Day 6” are row labels, not weekday names. Daily task descriptions are editorial reconstructions from the existing weekly narrative and linked project artifacts; they are not contemporaneous timesheet records. The partial 17–20 December reporting period contains only Thursday 17 December and Friday 18 December as weekdays within the internship; weekend dates are not assigned work rows.
+**Note:** Daily entries group my learning topics retrospectively within the internship calendar. The reports describe team results. Week 12 retains the planned activities from the last available update.
 
 <table><thead><tr>
 <th scope="col">Day</th>
@@ -29,17 +27,17 @@ Consolidate dated verification and handover evidence, reporting offline checks a
 <th scope="col">Completion Date</th>
 <th scope="col">Reference Material</th>
 </tr></thead><tbody>
-<tr><td>Day 2</td><td>Compare Phase A–G, Phase L, and Phase M/O snapshots without combining their dates or scopes.</td><td>10/12/2026</td><td>10/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/phase-a-g-readiness-report.md">Phase A–G readiness report</a></td></tr>
-<tr><td>Day 3</td><td>Record the reported 224-pass Phase L checkpoint as offline verification, not AWS integration.</td><td>11/12/2026</td><td>11/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/phase-l-completion-report.md">Phase L completion report</a></td></tr>
-<tr><td>Day 4</td><td>Record 225 passing tests across 19 modules as the Phase M/O offline checkpoint.</td><td>14/12/2026</td><td>14/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/docs/reports/phase-m-o-completion-report.md">Phase M/O completion report</a></td></tr>
-<tr><td>Day 5</td><td>Review handover-reported AWS/Bedrock flow reaching PR #2 and note failure/retry and later resolution evidence.</td><td>15/12/2026</td><td>15/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md">Handover report</a></td></tr>
-<tr><td>Day 6</td><td>State limits: PR reported unmerged, no automatic merge/apply, and post-fix service recovery unverified.</td><td>16/12/2026</td><td>16/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md">Handover report</a></td></tr>
+<tr><td>Day 2</td><td>Arrange the Phase A–G, L and M/O reports by scope. Identify which report addresses readiness and which reports provide later test totals, keeping each result tied to its own checkpoint.</td><td>10/12/2026</td><td>10/12/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/docs/reports/phase-a-g-readiness-report.md">Phase A–G</a></td></tr>
+<tr><td>Day 3</td><td>Read the Phase L result of 224 passing offline tests. Examine what simulated clients let the tests control and list the permissions and external responses that remain outside that result.</td><td>11/12/2026</td><td>11/12/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/docs/reports/phase-l-completion-report.md">Phase L</a></td></tr>
+<tr><td>Day 4</td><td>Review the Phase M/O result of 225 passing tests across 19 modules. Compare it with the earlier snapshot and avoid adding the totals because the suites may overlap.</td><td>14/12/2026</td><td>14/12/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/docs/reports/phase-m-o-completion-report.md">Phase M/O</a></td></tr>
+<tr><td>Day 5</td><td>Trace the reported AWS and Bedrock run to GitHub pull request #2. Follow the failure and retry notes and identify what the handover records about the eventual proposal.</td><td>15/12/2026</td><td>15/12/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md">Handover</a></td></tr>
+<tr><td>Day 6</td><td>Check the reported pull request status. List the evidence still needed to confirm a fix, including approval, an applied change, a successful repeat invocation and subsequent alarm behavior.</td><td>16/12/2026</td><td>16/12/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md">Handover</a></td></tr>
 </tbody></table>
 
 </div>
 
 ## Week 11 Achievements
 
-Offline reports record separate checkpoints. Handover reports a deployed Bedrock-to-GitHub PR run; PR #2 remained unmerged and post-change recovery is not established.
+I can now explain the two offline checkpoints separately and describe the live result in one sentence. The handover reports that the workflow reached PR #2, which remained unmerged at that checkpoint. Whether the affected function recovered after a fix remains unverified.
 
-[← Week 10](../1.10-week10/) · [Week 12 →](../1.12-week12/)
+[← Worklog overview](../) · [← Week 10](../1.10-Week10/) · [Week 12 →](../1.12-Week12/)

@@ -5,14 +5,12 @@ weight: 12
 chapter: false
 pre: " <b> 1.12. </b> "
 ---
-
 **Kỳ báo cáo:** 17/12/2026 – 20/12/2026  
-**Trạng thái tiến độ:** `Planned — final period has not started as of 13 Dec 2026`
-
+**Trạng thái tiến độ:** `Đã lên kế hoạch — Hướng dẫn workshop và bàn giao`
 
 ## Mục tiêu Tuần 12
 
-Dự kiến: hoàn tất Workshop và handover sau kỳ còn lại; chỉ cập nhật từ evidence ghi nhận đồng thời.
+Trong hai ngày làm việc cuối, tôi dự định chuyển phần điều tra thành workshop để thực tập sinh tiếp theo có thể làm theo. Người đọc cần biết nên kiểm tra gì trước khi bắt đầu, khi nào cần dừng và cách đọc pull request cuối cùng.
 
 ## Công việc cần thực hiện trong tuần
 
@@ -20,7 +18,7 @@ Dự kiến: hoàn tất Workshop và handover sau kỳ còn lại; chỉ cập 
 
 <div class="worklog-table">
 
-**Ghi chú về ngày và nội dung dựng lại:** Ngày bắt đầu và ngày hoàn tất được tính theo các ngày trong tuần (Thứ Hai–Thứ Sáu) nằm trong kỳ báo cáo hiện có ở trên. Với công việc trong một ngày, hai ngày này giống nhau. “Ngày 2”–“Ngày 6” là nhãn dòng, không phải tên thứ. Mô tả công việc hằng ngày được biên tập dựng lại từ nội dung tường thuật tuần và artifact dự án đã liên kết; đây không phải timesheet được ghi đồng thời. Kỳ báo cáo rút gọn 17–20/12 chỉ có Thứ Năm 17/12 và Thứ Sáu 18/12 là ngày trong tuần trước khi kết thúc kỳ thực tập; hai ngày cuối tuần không được tính thành dòng công việc.
+**Ghi chú:** Các mục hằng ngày sắp xếp hồi cứu chủ đề tôi học theo lịch thực tập. Báo cáo mô tả kết quả của nhóm. Tuần 12 giữ lại các hoạt động dự kiến từ bản cập nhật gần nhất.
 
 <table><thead><tr>
 <th scope="col">Ngày</th>
@@ -29,14 +27,14 @@ Dự kiến: hoàn tất Workshop và handover sau kỳ còn lại; chỉ cập 
 <th scope="col">Ngày hoàn tất</th>
 <th scope="col">Tài liệu tham khảo</th>
 </tr></thead><tbody>
-<tr><td>Ngày 2</td><td>Dự kiến: rà soát prerequisite và bảo đảm account, quyền, guardrail chi phí rõ ràng.</td><td>17/12/2026</td><td>17/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/fcj-workshop/content/5-Workshop/5.2-Prerequisites/_index.md">Workshop prerequisites</a></td></tr>
-<tr><td>Ngày 3</td><td>Dự kiến: sắp xếp hướng dẫn bootstrap/deployment, gồm state và gate cấp quyền.</td><td>18/12/2026</td><td>18/12/2026</td><td><a href="https://github.com/mzanh289/AWS-Self-Healing/blob/main/fcj-workshop/content/5-Workshop/_index.md">Workshop sequence</a></td></tr>
+<tr><td>Ngày 2</td><td>Rà soát điều kiện tiên quyết từ góc nhìn người tham gia lần đầu. Giải thích cách xác định tài khoản và Region đích, xác nhận quyền, kiểm tra giới hạn chi phí và không để lộ giá trị nhạy cảm trong ảnh chụp màn hình.</td><td>17/12/2026</td><td>17/12/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/fcj-workshop/content/5-Workshop/5.2-Prerequisites/_index.md">Prerequisites</a></td></tr>
+<tr><td>Ngày 3</td><td>Sắp xếp hướng dẫn theo trình tự thực hiện từ bootstrap, triển khai ứng dụng, tạo lỗi có kiểm soát, rà soát proposal đến dọn dẹp. Thêm kết quả cần quan sát ở mỗi giai đoạn và đánh dấu nội dung còn cần xác nhận.</td><td>18/12/2026</td><td>18/12/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/fcj-workshop/content/5-Workshop/_index.md">Workshop</a></td></tr>
 </tbody></table>
 
 </div>
 
 ## Kết quả Tuần 12
 
-Chỉ là kế hoạch tại checkpoint 13/12. Không khẳng định Workshop hoàn tất hay có đóng góp cá nhân mới.
+Kế hoạch bàn giao gồm checklist điều kiện tiên quyết, hướng dẫn theo đúng trình tự và hướng dẫn ngắn để đọc PR số 2. Lần rà soát cuối cũng cần xác định người có quyền duyệt thay đổi và tài nguyên nào có thể xóa. Tài liệu được cung cấp chưa xác nhận các mục này đã hoàn tất.
 
-[← Tuần 11](../1.11-week11/)
+[← Tổng quan Worklog](../) · [← Tuần 11](../1.11-Week11/)
