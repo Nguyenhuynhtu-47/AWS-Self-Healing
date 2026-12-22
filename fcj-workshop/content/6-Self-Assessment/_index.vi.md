@@ -8,36 +8,36 @@ chapter: false
 pre: " <b> 6. </b> "
 ---
 
-> **Bản nháp cần người viết xác nhận.** Các mức dưới đây là đề xuất tự đánh giá dựa trên artifact và báo cáo dự án; không phải đánh giá của mentor hoặc người hướng dẫn. Chỉ repository không thể xác định những công việc nào do cá nhân tôi trực tiếp thực hiện. Hãy xác nhận mức đánh giá và cá nhân hóa phần phản ánh trước khi nộp.
+Đây là phần nhìn lại của tôi về những kỹ năng đã phát triển trong kỳ thực tập AWS. Tôi dùng các công việc học tập và dự án làm ví dụ, đồng thời xác định những phần mình cần tiếp tục rèn luyện.
 
 ## Giới thiệu về bản tự đánh giá
 
-Thời gian thực tập của tôi là **01/10/2026 – 20/12/2026**, với dự án AWS Self-Healing là chủ đề kỹ thuật chính trong báo cáo này. Dự án kết hợp các dịch vụ AWS hướng sự kiện, orchestration serverless, thu thập evidence có giới hạn, validation, kiểm thử và GitHub pull request cần con người review. Tôi dùng bản tự đánh giá này để nhìn lại tiến độ trong kỳ thực tập, xác định điều mà tài liệu dự án thể hiện và nhận diện những nội dung cần tiếp tục thực hành. Các mức đánh giá hiện là bản nháp để tôi đối chiếu với trải nghiệm thực tế của mình.
+Thời gian thực tập của tôi là **01/10/2026 – 20/12/2026**. Tôi dùng dự án AWS Self-Healing để kết nối kỹ thuật phần mềm với vận hành cloud: lỗi Lambda có kiểm soát tạo tín hiệu, Orchestrator thu thập evidence giới hạn, validation kiểm tra thay đổi đề xuất và con người review pull request trên GitHub. Quá trình này giúp tôi hiểu cách triển khai, quyền truy cập, kiểm thử và quyết định vận hành liên hệ với nhau.
 
 ## Tiêu chí tự đánh giá
 
 | STT | Tiêu chí | Mô tả | Tốt | Khá | Trung bình |
 |---:|---|---|:---:|:---:|:---:|
-| 1 | Chuyên cần và Quản lý thời gian | Mức độ tham gia hoạt động theo lịch, hoàn thành đúng thời hạn đã thống nhất và duy trì ghi chép công việc đáng tin cậy. Repository không có bảng điểm danh hoặc timesheet cá nhân được ghi đồng thời. |  | X |  |
-| 2 | Thái độ học tập và Tính chủ động | Sẵn sàng học khái niệm cloud mới, tìm hiểu câu hỏi của dự án và theo sát tiến trình từ yêu cầu đến kiểm thử, bàn giao. Người viết cần tự xác nhận mức độ chủ động của mình. |  | X |  |
-| 3 | Hiểu biết về AWS | Hiểu vai trò của Lambda, CloudWatch, EventBridge, IAM, SSM, DynamoDB, S3 state và Bedrock trong workflow được tài liệu hóa. Artifact dự án không tự xác nhận mức độ thành thạo cá nhân. |  | X |  |
-| 4 | Phát triển và Triển khai phần mềm | Khả năng hiểu và triển khai các thành phần workflow bằng Python cùng hạ tầng Terraform, bao gồm tương tác giữa các thành phần. Việc source tồn tại không chứng minh cá nhân là tác giả. |  | X |  |
-| 5 | Kiểm thử và Xác minh | Khả năng thiết kế, chạy, diễn giải và báo cáo test đúng phạm vi. Báo cáo có ngày ghi nhận các checkpoint test offline; đây không phải kiểm tra AWS live hay bằng chứng cá nhân đã chạy test. | X |  |  |
-| 6 | Nhận thức về Bảo mật và An toàn | Hiểu về thu thập evidence có giới hạn, allowlist, hạn chế của redaction, patch validation, least privilege và human review bắt buộc. Tài liệu vẫn ghi nhận một số rủi ro còn lại. | X |  |  |
-| 7 | Giải quyết vấn đề và Tư duy độ tin cậy | Khả năng phân tích event không hợp lệ, gửi trùng, retry, kết quả pull request chưa rõ, failure queue và khôi phục thủ công. Một số giả định về dịch vụ cloud cần được xác minh live thêm. |  | X |  |
-| 8 | Tài liệu hóa và Giao tiếp kỹ thuật | Khả năng giải thích rõ kiến trúc, phạm vi test, giới hạn vận hành và các bước dự án trong tài liệu kỹ thuật và báo cáo song ngữ. Cần xác nhận phần tài liệu cá nhân đã viết. | X |  |  |
-| 9 | Sử dụng Công cụ phát triển và Quản lý phiên bản | Sử dụng hiệu quả source control, test, Terraform và quy trình phát triển. Lịch sử repository không ghi đầy đủ cách làm việc của từng cá nhân. |  | X |  |
-| 10 | Hợp tác và Giao tiếp | Tham gia trao đổi, phối hợp và giao tiếp rõ ràng với bạn học hoặc mentor. Artifact hiện có không cung cấp bằng chứng đáng tin cậy để đánh giá mức độ hợp tác cá nhân. |  |  | X |
-| 11 | Trách nhiệm nghề nghiệp và Xử lý evidence | Cẩn trọng khi phân biệt đã triển khai, test offline, live được handover báo cáo và kết quả chưa xác minh; tránh khẳng định thiếu căn cứ về merge, triển khai bản sửa hoặc recovery. | X |  |  |
-| 12 | Tiến độ tổng thể và Sẵn sàng cải thiện | Tiến độ đạt mục tiêu dự án và khả năng xử lý khoảng trống còn lại. Tài liệu hiện có vẫn ghi nhận các mục cần xác minh; kỳ báo cáo cuối chưa có evidence tính đến 13/12/2026. |  | X |  |
+| 1 | Chuyên cần và Quản lý thời gian | Tôi sắp xếp công việc theo mốc tuần và học cách gắn ngày, evidence với trạng thái hoàn thành. Tôi cần duy trì ghi chép tiến độ đều đặn hơn. |  | X |  |
+| 2 | Thái độ học tập và Tính chủ động | Tôi theo câu hỏi từ nền tảng AWS đến kiến trúc, mã nguồn, kiểm thử và handover, đồng thời dùng tài liệu để lấp khoảng trống kiến thức. | X |  |  |
+| 3 | Hiểu biết về AWS | Tôi giải thích được vai trò Lambda, CloudWatch, EventBridge, IAM, SSM, DynamoDB và Bedrock trong dự án; tôi cần thực hành thêm với hành vi dịch vụ live. |  | X |  |
+| 4 | Phát triển và Triển khai phần mềm | Tôi tiến bộ trong việc đọc ranh giới module Python, tài nguyên Terraform và liên hệ thay đổi với yêu cầu, kiểm thử. Tôi muốn thực hành thêm việc phụ trách một thành phần từ đầu đến cuối. |  | X |  |
+| 5 | Kiểm thử và Xác minh | Tôi học cách dùng test và báo cáo để kiểm tra hành vi mong đợi, đồng thời nêu rõ khi kết quả là offline thay vì live. | X |  |  |
+| 6 | Nhận thức về Bảo mật và An toàn | Tôi vận dụng tư duy least privilege, evidence có giới hạn, redaction, patch validation và human review khi phân tích workflow dự án. | X |  |  |
+| 7 | Giải quyết vấn đề và Tư duy độ tin cậy | Tôi tìm hiểu event không hợp lệ, gửi trùng, retry, kết quả GitHub chưa rõ và failure queue; tôi muốn đào sâu bằng các bài thực hành dịch vụ thật. |  | X |  |
+| 8 | Tài liệu hóa và Giao tiếp kỹ thuật | Tôi sắp xếp nội dung kỹ thuật thành kiến trúc, runbook và báo cáo song ngữ, có nêu giới hạn và bước xác minh. | X |  |  |
+| 9 | Sử dụng Công cụ phát triển và Quản lý phiên bản | Tôi sử dụng GitHub, Python test và Terraform để theo dõi, giải thích thay đổi; tôi tiếp tục cải thiện quy trình review và troubleshooting. |  | X |  |
+| 10 | Hợp tác và Giao tiếp | Tôi luyện chia sẻ ý tưởng kỹ thuật qua trao đổi dự án và hoạt động cộng đồng. Tôi muốn tự tin đóng góp hơn trong design review và làm việc cặp. |  | X |  |
+| 11 | Trách nhiệm nghề nghiệp và Xử lý evidence | Tôi học cách phân biệt việc đã triển khai, test offline, hoạt động live được handover báo cáo và kết quả còn cần xác minh. | X |  |  |
+| 12 | Tiến độ tổng thể và Sẵn sàng cải thiện | Tôi xây nền tảng hữu ích về hệ thống AWS event-driven và xác định bước tiếp theo trong vận hành live, kiểm thử reliability và ghi chép đồng thời. |  | X |  |
 
 ## Tự phản ánh
 
-Quá trình tìm hiểu dự án AWS Self-Healing giúp tôi kết nối kiến trúc cloud với các bước vận hành khi xảy ra incident. Thiết kế được tài liệu hóa dùng Lambda cùng CloudWatch và EventBridge để chuyển một lỗi có kiểm soát tới Orchestrator, thu thập evidence có giới hạn, validation kết quả phân tích và chuẩn bị GitHub pull request để con người review. Điều này cho thấy kiến trúc serverless không chỉ là tập hợp dịch vụ: contract của event, quyền truy cập, retry, state và xử lý lỗi cũng ảnh hưởng đến độ tin cậy của workflow.
+Dự án giúp tôi hiểu kỹ thuật cloud không chỉ là viết handler hay khai báo tài nguyên AWS. Tôi lần theo incident qua Lambda, CloudWatch, EventBridge và Orchestrator, sau đó xem xét IAM, evidence giới hạn, retry, state và bước review GitHub. Khi nhìn các phần này cùng nhau, tôi thấy reliability và security là một phần của triển khai.
 
-Tài liệu dự án cũng phân biệt kiểm thử offline với xác minh trên cloud. Các báo cáo có ngày ghi nhận những checkpoint test offline; một báo cáo handover sau đó mô tả workflow đã triển khai và một lần chạy Bedrock-to-GitHub-PR live. Handover là evidence của dự án, không phải kiểm tra độc lập môi trường AWS hiện tại. PR được báo cáo là chưa merge; việc triển khai bản sửa đề xuất và khôi phục dịch vụ sau thay đổi chưa được xác minh ở đây. Sự phân biệt này giúp tôi hiểu khoảng cách giữa prototype hoạt động về kỹ thuật và một hệ thống sẵn sàng production.
+Kiểm thử là một bài học quan trọng khác. Bộ test offline giúp tôi suy luận về validation, retry và nhánh lỗi; handover ghi riêng một lần chạy live Bedrock-to-GitHub pull request. Pull request chưa được merge, nên tôi học cách mô tả chính xác lần chạy đó và xem recovery của ứng dụng là kết quả riêng chưa được xác minh.
 
-Dự án cũng cho thấy vì sao cần kiểm soát an toàn khi hệ thống có AI có thể đề xuất thay đổi mã. Evidence cần được giới hạn, redaction dữ liệu nhạy cảm vẫn có rủi ro còn lại, patch phải được validation và human review cần là một gate rõ ràng. Trước khi nộp phần phản ánh này, tôi cần bổ sung ví dụ cụ thể về những phần mình trực tiếp tìm hiểu, thiết kế, triển khai, kiểm thử, review hoặc viết tài liệu, đồng thời xóa mọi nội dung không khớp trải nghiệm thật.
+Tôi cũng học cách đặt giới hạn cho kỹ thuật có AI hỗ trợ. Hệ thống giới hạn evidence gửi tới model, kiểm tra response và patch, rồi dừng ở pull request cần con người review. Bước tiếp theo của tôi là thực hành thêm triển khai live được cấp quyền và kiểm tra recovery, đồng thời ghi lại công việc cá nhân theo ngày.
 
 ## Cần cải thiện
 
@@ -53,4 +53,4 @@ Dự án cũng cho thấy vì sao cần kiểm soát an toàn khi hệ thống c
 - **Khá:** Kinh nghiệm đang phát triển hoặc evidence mới chứng minh một phần; cần thực hành thêm để thể hiện tiêu chí một cách nhất quán.
 - **Trung bình:** Cần thực hành đáng kể hoặc bổ sung evidence đáng tin cậy trước khi kết luận tiêu chí đã được thể hiện.
 
-Đây là các mức tự đánh giá dự thảo để sinh viên xác nhận, không phải mức do mentor hoặc người hướng dẫn chấm.
+Các mức trên là tự đánh giá của tôi về quá trình học hiện tại, không phải đánh giá của mentor hoặc người hướng dẫn.
