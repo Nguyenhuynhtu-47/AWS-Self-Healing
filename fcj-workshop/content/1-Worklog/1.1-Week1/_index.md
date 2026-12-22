@@ -5,39 +5,38 @@ weight: 1
 chapter: false
 pre: " <b> 1.1. </b> "
 ---
-**Reporting period:** 01 Oct 2026 – 07 Oct 2026  
-**Progress status:** `Learning focus — AWS foundations and account access`
+# Week 1: AWS fundamentals, IAM, CLI and service selection (01/10/2026 – 07/10/2026)
 
-## Week 1 Objectives
+### Week 1 Objectives
 
-My first question was where to look when a Lambda function appears to be missing. I wanted to understand how account identity, Region and permissions affect what I can see.
+- Identify the account and Region.
+- Study MFA and least privilege.
+- Compare operating EC2 and Lambda.
 
-## Tasks to be carried out this week
-
-### Daily Worklog
+### Tasks to be carried out this week
 
 <div class="worklog-table">
-
-**Note:** Daily entries group my learning topics retrospectively within the internship calendar. The reports describe team results. Week 12 retains the planned activities from the last available update.
-
-<table><thead><tr>
-<th scope="col">Day</th>
-<th scope="col">Task</th>
-<th scope="col">Start Date</th>
-<th scope="col">Completion Date</th>
-<th scope="col">Reference Material</th>
-</tr></thead><tbody>
-<tr><td>Day 2</td><td>Compare Regions, Availability Zones and edge locations. Use the example of two teammates looking for the same function and identify which location setting they should compare first.</td><td>01/10/2026</td><td>01/10/2026</td><td><a href="https://aws.amazon.com/about-aws/global-infrastructure/">AWS infrastructure</a></td></tr>
-<tr><td>Day 3</td><td>Review the shared responsibility model using a Python function. Separate the infrastructure AWS operates from the code, configuration and access permissions the team manages.</td><td>02/10/2026</td><td>02/10/2026</td><td><a href="https://aws.amazon.com/compliance/shared-responsibility-model/">Shared responsibility</a></td></tr>
-<tr><td>Day 4</td><td>Compare an IAM user, a role and a policy. Follow how a developer selects an AWS CLI profile and how Lambda obtains permissions through its execution role.</td><td>05/10/2026</td><td>05/10/2026</td><td><a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html">AWS IAM</a></td></tr>
-<tr><td>Day 5</td><td>Read a Lambda invocation example. Identify the incoming event, the handler that processes it and the configuration values supplied separately from the Python source.</td><td>06/10/2026</td><td>06/10/2026</td><td><a href="https://docs.aws.amazon.com/lambda/latest/dg/welcome.html">AWS Lambda</a></td></tr>
-<tr><td>Day 6</td><td>Read the project proposal from the perspective of an operator receiving an alert. List the questions I need to answer about the affected function, the error and the person who approves a change.</td><td>07/10/2026</td><td>07/10/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/fcj-workshop/content/2-Proposal/_index.md">Project proposal</a></td></tr>
-</tbody></table>
-
+<table>
+<thead><tr><th scope="col">Day</th><th scope="col">Task</th><th scope="col">Start Date</th><th scope="col">Completion Date</th><th scope="col">Reference Material</th></tr></thead>
+<tbody>
+<tr><td>5</td><td>- Consider why two teammates see different function lists.<br>&emsp;+ Compare their selected Regions and distinguish a Region from an Availability Zone.</td><td>01/10/2026</td><td>01/10/2026</td><td><a href="https://aws.amazon.com/about-aws/global-infrastructure/">AWS Global Infrastructure</a></td></tr>
+<tr><td>6</td><td>- Read a sample aws sts get-caller-identity response.<br>&emsp;+ Use Account and Arn to compare the CLI identity with the console session.</td><td>02/10/2026</td><td>02/10/2026</td><td><a href="https://docs.aws.amazon.com/cli/latest/reference/sts/get-caller-identity.html">STS GetCallerIdentity</a></td></tr>
+<tr><td>2</td><td>- Study MFA and task-specific permissions.<br>&emsp;+ Compare deployment access with the permissions an application needs to read logs.</td><td>05/10/2026</td><td>05/10/2026</td><td><a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html">IAM best practices</a></td></tr>
+<tr><td>3</td><td>- Trace an invocation from the caller to Python code.<br>&emsp;+ Identify when Lambda uses its execution role to access another service.</td><td>06/10/2026</td><td>06/10/2026</td><td><a href="https://docs.aws.amazon.com/lambda/latest/dg/lambda-intro-execution-role.html">Lambda execution roles</a></td></tr>
+<tr><td>4</td><td>- Compare an EC2 web server with an event-driven Lambda function.<br>&emsp;+ Identify responsibility for operating system updates, application settings and cost monitoring.</td><td>07/10/2026</td><td>07/10/2026</td><td><a href="https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EC2_GetStarted.html">Amazon EC2</a></td></tr>
+</tbody>
+</table>
 </div>
 
-## Week 1 Achievements
+### Week 1 Achievements
 
-I learned to check the account and Region before assuming a resource is missing. I also separated the permissions I need to inspect a function from the permissions it needs while running. That distinction helped me narrow the next topic to how a failure becomes visible.
+- When a function appears to be missing, I check the account and Region before examining IAM policies.
+- I can distinguish event data, function settings and execution permissions when reading a handler.
 
-[← Worklog overview](../) · [Week 2 →](../1.2-Week2/)
+### References
+
+- [AWS Global Infrastructure](https://aws.amazon.com/about-aws/global-infrastructure/)
+- [STS GetCallerIdentity](https://docs.aws.amazon.com/cli/latest/reference/sts/get-caller-identity.html)
+- [IAM best practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)
+- [Lambda execution roles](https://docs.aws.amazon.com/lambda/latest/dg/lambda-intro-execution-role.html)
+- [Amazon EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EC2_GetStarted.html)

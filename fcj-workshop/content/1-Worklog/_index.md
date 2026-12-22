@@ -5,35 +5,25 @@ weight: 1
 chapter: false
 pre: " <b> 1. </b> "
 ---
-# Internship Worklog — AWS Self-Healing Agent
+# Internship Worklog
 
-**Nguyễn Huỳnh Tự** · 01 October – 20 December 2026
+**Nguyen Huynh Tu** · 01/10/2026 – 20/12/2026
 
-What happens between a Lambda error and a proposed fix on GitHub? I used this question to guide my AWS internship. I followed a demo function with missing configuration through monitoring, event delivery, incident analysis and human review. My main interest was learning how to tell where the workflow stopped when an expected result was missing.
+I started with an EC2 web architecture to study networking, load balancing, storage and databases. I then explored serverless deployment with Terraform through the AWS Self-Healing Agent case study. A Lambda function expects REQUIRED_BUCKET, but the example configuration supplies REQUIRED_BUKET. I used this single missing letter to explore where a failure starts, what evidence to send to Bedrock and how to evaluate a proposed GitHub change.
 
-## How to read the weekly entries
-
-Daily entries group my learning topics retrospectively within the internship calendar. The reports describe team results. Week 12 retains the planned activities from the last available update.
+I grouped the topics retrospectively by internship week. Test figures come from team reports. The Day column uses the Vietnamese convention of 2 for Monday through 6 for Friday. The final two rows show planned dates.
 
 ## Weekly entries
 
-- [Week 1 — 01 Oct 2026 – 07 Oct 2026](1.1-Week1/) — AWS foundations and account access
-- [Week 2 — 08 Oct 2026 – 14 Oct 2026](1.2-Week2/) — From a Lambda error to an alarm
-- [Week 3 — 15 Oct 2026 – 21 Oct 2026](1.3-Week3/) — Choosing services for incident analysis
-- [Week 4 — 22 Oct 2026 – 28 Oct 2026](1.4-Week4/) — Requirements for a controlled failure
-- [Week 5 — 29 Oct 2026 – 04 Nov 2026](1.5-Week5/) — Reading the Python workflow
-- [Week 6 — 05 Nov 2026 – 11 Nov 2026](1.6-Week6/) — Duplicate events and failed deliveries
-- [Week 7 — 12 Nov 2026 – 18 Nov 2026](1.7-Week7/) — Preparing Terraform state and permissions
-- [Week 8 — 19 Nov 2026 – 25 Nov 2026](1.8-Week8/) — Reading a deployment plan and checking resources
-- [Week 9 — 26 Nov 2026 – 02 Dec 2026](1.9-Week9/) — Testing failures and uncertain GitHub responses
-- [Week 10 — 03 Dec 2026 – 09 Dec 2026](1.10-Week10/) — Planning a controlled AWS verification
-- [Week 11 — 10 Dec 2026 – 16 Dec 2026](1.11-Week11/) — Interpreting test reports and the live demonstration
-- [Week 12 — 17 Dec 2026 – 20 Dec 2026](1.12-Week12/) — Workshop instructions and handover
-
-## Project progression at a glance
-
-- **Weeks 1–3** — Follow an error from a Python handler to an AWS alarm and choose services for the incident workflow.
-- **Weeks 4–6** — Define expected outcomes, read the code and trace duplicate events.
-- **Weeks 7–9** — Review Terraform state, deployment checks and recovery from uncertain GitHub requests.
-- **Weeks 10–11** — Plan a controlled demonstration and compare test reports with the recorded AWS run.
-- **Week 12** — Prepare the workshop and handover materials for the next participant.
+- [Week 1 — AWS fundamentals, IAM, CLI and service selection](1.1-Week1/) (01/10/2026 – 07/10/2026)
+- [Week 2 — Designing a VPC and deploying an EC2 web server](1.2-Week2/) (08/10/2026 – 14/10/2026)
+- [Week 3 — Load balancing, S3 storage and Amazon RDS](1.3-Week3/) (15/10/2026 – 21/10/2026)
+- [Week 4 — Incident response with Lambda, CloudWatch and EventBridge](1.4-Week4/) (22/10/2026 – 28/10/2026)
+- [Week 5 — Following the Python Orchestrator from event to proposal](1.5-Week5/) (29/10/2026 – 04/11/2026)
+- [Week 6 — Separating delivery failures from execution failures](1.6-Week6/) (05/11/2026 – 11/11/2026)
+- [Week 7 — Terraform state and permissions by component](1.7-Week7/) (12/11/2026 – 18/11/2026)
+- [Week 8 — Deploying Lambda with Terraform and verifying the result](1.8-Week8/) (19/11/2026 – 25/11/2026)
+- [Week 9 — Investigating a GitHub pull request timeout](1.9-Week9/) (26/11/2026 – 02/12/2026)
+- [Week 10 — Post-deployment testing, rollback and AWS costs](1.10-Week10/) (03/12/2026 – 09/12/2026)
+- [Week 11 — Reconciling test reports with PR #2](1.11-Week11/) (10/12/2026 – 16/12/2026)
+- [Week 12 — Bilingual workshop and handover](1.12-Week12/) (17/12/2026 – 20/12/2026)

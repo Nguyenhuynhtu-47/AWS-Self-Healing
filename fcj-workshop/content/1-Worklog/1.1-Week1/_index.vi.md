@@ -5,39 +5,38 @@ weight: 1
 chapter: false
 pre: " <b> 1.1. </b> "
 ---
-**Kỳ báo cáo:** 01/10/2026 – 07/10/2026  
-**Trạng thái tiến độ:** `Trọng tâm học tập — Nền tảng AWS và quyền truy cập tài khoản`
+# Tuần 1: AWS căn bản, IAM, AWS CLI và lựa chọn dịch vụ (01/10/2026 – 07/10/2026)
 
-## Mục tiêu Tuần 1
+### Mục tiêu Tuần 1
 
-Câu hỏi đầu tiên của tôi là cần kiểm tra ở đâu khi không tìm thấy một hàm Lambda. Tôi muốn hiểu danh tính tài khoản, Region và quyền truy cập ảnh hưởng thế nào đến những gì tôi nhìn thấy.
+- Xác định tài khoản và Region.
+- Tìm hiểu MFA và nguyên tắc quyền tối thiểu.
+- So sánh cách vận hành EC2 và Lambda.
 
-## Công việc cần thực hiện trong tuần
-
-### Nhật ký công việc hằng ngày
+### Công việc cần thực hiện trong tuần
 
 <div class="worklog-table">
-
-**Ghi chú:** Các mục hằng ngày sắp xếp hồi cứu chủ đề tôi học theo lịch thực tập. Báo cáo mô tả kết quả của nhóm. Tuần 12 giữ lại các hoạt động dự kiến từ bản cập nhật gần nhất.
-
-<table><thead><tr>
-<th scope="col">Ngày</th>
-<th scope="col">Công việc</th>
-<th scope="col">Ngày bắt đầu</th>
-<th scope="col">Ngày hoàn tất</th>
-<th scope="col">Tài liệu tham khảo</th>
-</tr></thead><tbody>
-<tr><td>Ngày 2</td><td>So sánh Region, Availability Zone và edge location. Dùng ví dụ hai đồng đội cùng tìm một hàm nhưng không thấy, rồi xác định vị trí nào họ nên so sánh trước.</td><td>01/10/2026</td><td>01/10/2026</td><td><a href="https://aws.amazon.com/about-aws/global-infrastructure/">AWS infrastructure</a></td></tr>
-<tr><td>Ngày 3</td><td>Ôn mô hình trách nhiệm chung qua một hàm Python. Phân biệt hạ tầng AWS vận hành với mã nguồn, cấu hình và quyền truy cập do nhóm quản lý.</td><td>02/10/2026</td><td>02/10/2026</td><td><a href="https://aws.amazon.com/compliance/shared-responsibility-model/">Shared responsibility</a></td></tr>
-<tr><td>Ngày 4</td><td>So sánh IAM user, role và policy. Theo dõi cách nhà phát triển chọn AWS CLI profile và cách Lambda nhận quyền qua execution role.</td><td>05/10/2026</td><td>05/10/2026</td><td><a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html">AWS IAM</a></td></tr>
-<tr><td>Ngày 5</td><td>Đọc ví dụ gọi Lambda. Xác định event đầu vào, handler xử lý event và các giá trị cấu hình được cung cấp riêng với mã nguồn Python.</td><td>06/10/2026</td><td>06/10/2026</td><td><a href="https://docs.aws.amazon.com/lambda/latest/dg/welcome.html">AWS Lambda</a></td></tr>
-<tr><td>Ngày 6</td><td>Đọc đề xuất dự án từ góc nhìn người vận hành nhận cảnh báo. Liệt kê các câu hỏi cần trả lời về hàm bị ảnh hưởng, lỗi và người phê duyệt thay đổi.</td><td>07/10/2026</td><td>07/10/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/fcj-workshop/content/2-Proposal/_index.md">Project proposal</a></td></tr>
-</tbody></table>
-
+<table>
+<thead><tr><th scope="col">Thứ</th><th scope="col">Công việc</th><th scope="col">Ngày bắt đầu</th><th scope="col">Ngày hoàn tất</th><th scope="col">Tài liệu tham khảo</th></tr></thead>
+<tbody>
+<tr><td>5</td><td>- Đặt tình huống hai người cùng tìm một hàm nhưng thấy danh sách khác nhau.<br>&emsp;+ Đối chiếu Region trên Console và phân biệt Region với Availability Zone.</td><td>01/10/2026</td><td>01/10/2026</td><td><a href="https://aws.amazon.com/about-aws/global-infrastructure/">AWS Global Infrastructure</a></td></tr>
+<tr><td>6</td><td>- Đọc kết quả mẫu của aws sts get-caller-identity.<br>&emsp;+ Tìm trường Account và Arn để đối chiếu danh tính CLI với phiên Console.</td><td>02/10/2026</td><td>02/10/2026</td><td><a href="https://docs.aws.amazon.com/cli/latest/reference/sts/get-caller-identity.html">STS GetCallerIdentity</a></td></tr>
+<tr><td>2</td><td>- Tìm hiểu MFA cho tài khoản và cách giới hạn quyền theo công việc.<br>&emsp;+ So sánh quyền của người triển khai với quyền đọc nhật ký của ứng dụng.</td><td>05/10/2026</td><td>05/10/2026</td><td><a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html">IAM best practices</a></td></tr>
+<tr><td>3</td><td>- Theo dõi một lần gọi hàm từ người gửi đến mã Python.<br>&emsp;+ Xác định khi nào Lambda sử dụng vai trò thực thi để truy cập dịch vụ khác.</td><td>06/10/2026</td><td>06/10/2026</td><td><a href="https://docs.aws.amazon.com/lambda/latest/dg/lambda-intro-execution-role.html">Lambda execution roles</a></td></tr>
+<tr><td>4</td><td>- So sánh máy chủ EC2 chạy ứng dụng web với Lambda xử lý sự kiện.<br>&emsp;+ Xác định bên chịu trách nhiệm cập nhật hệ điều hành, cấu hình ứng dụng và theo dõi chi phí.</td><td>07/10/2026</td><td>07/10/2026</td><td><a href="https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EC2_GetStarted.html">Amazon EC2</a></td></tr>
+</tbody>
+</table>
 </div>
 
-## Kết quả Tuần 1
+### Kết quả Tuần 1
 
-Tôi học được cần kiểm tra tài khoản và Region trước khi kết luận tài nguyên bị thiếu. Tôi cũng phân biệt quyền cần để kiểm tra một hàm với quyền hàm cần khi chạy. Nhờ vậy, tôi xác định được chủ đề tiếp theo là cách lỗi trở nên quan sát được.
+- Khi thiếu một hàm trong danh sách, tôi kiểm tra tài khoản và Region trước khi xem chính sách IAM.
+- Tôi phân biệt được ba nguồn gây nhầm lẫn khi đọc mã là dữ liệu đầu vào, cấu hình hàm và quyền thực thi.
 
-[← Tổng quan Worklog](../) · [Tuần 2 →](../1.2-Week2/)
+### Tài liệu tham khảo
+
+- [AWS Global Infrastructure](https://aws.amazon.com/about-aws/global-infrastructure/)
+- [STS GetCallerIdentity](https://docs.aws.amazon.com/cli/latest/reference/sts/get-caller-identity.html)
+- [IAM best practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)
+- [Lambda execution roles](https://docs.aws.amazon.com/lambda/latest/dg/lambda-intro-execution-role.html)
+- [Amazon EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EC2_GetStarted.html)

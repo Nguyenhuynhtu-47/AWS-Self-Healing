@@ -5,39 +5,38 @@ weight: 6
 chapter: false
 pre: " <b> 1.6. </b> "
 ---
-**Reporting period:** 05 Nov 2026 – 11 Nov 2026  
-**Progress status:** `Learning focus — Duplicate events and failed deliveries`
+# Week 6: Separating delivery failures from execution failures (05/11/2026 – 11/11/2026)
 
-## Week 6 Objectives
+### Week 6 Objectives
 
-I wanted to understand what happens when the same alarm arrives twice and how to locate a failure when the workflow stops before opening a pull request.
+- Find the last successful step.
+- Examine two attempts at the same incident.
+- Choose what to inspect before retrying.
 
-## Tasks to be carried out this week
-
-### Daily Worklog
+### Tasks to be carried out this week
 
 <div class="worklog-table">
-
-**Note:** Daily entries group my learning topics retrospectively within the internship calendar. The reports describe team results. Week 12 retains the planned activities from the last available update.
-
-<table><thead><tr>
-<th scope="col">Day</th>
-<th scope="col">Task</th>
-<th scope="col">Start Date</th>
-<th scope="col">Completion Date</th>
-<th scope="col">Reference Material</th>
-</tr></thead><tbody>
-<tr><td>Day 2</td><td>Inspect the alarm definition for the metric, function dimension, threshold and evaluation settings. Explain how choosing the wrong function dimension could hide the demo error.</td><td>05/11/2026</td><td>05/11/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/tree/main/terraform/">Terraform</a></td></tr>
-<tr><td>Day 3</td><td>Compare the rule pattern, target and invocation permission against the infrastructure tests. Trace a matching event and an event from an unrelated alarm through these checks.</td><td>06/11/2026</td><td>06/11/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/tests/test_infrastructure_contract.py">Infrastructure tests</a></td></tr>
-<tr><td>Day 4</td><td>Read the coordination logic with two workers processing the same incident. Identify the DynamoDB operation that decides who can proceed and the information a later retry needs.</td><td>09/11/2026</td><td>09/11/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/lambda/orchestrator/coordination.py">Coordination</a></td></tr>
-<tr><td>Day 5</td><td>Compare a failure to deliver an event to Lambda with a failure inside an accepted asynchronous invocation. Identify when to inspect the EventBridge dead-letter queue and when to inspect the Lambda failure destination.</td><td>10/11/2026</td><td>10/11/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/docs/troubleshooting.md">Troubleshooting</a></td></tr>
-<tr><td>Day 6</td><td>Organize troubleshooting around the last confirmed action. Check alarm history, delivery, invocation and the incident record before deciding whether replaying an event could duplicate work.</td><td>11/11/2026</td><td>11/11/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/evidence/HANDOVER-REPORT.md">Handover</a></td></tr>
-</tbody></table>
-
+<table>
+<thead><tr><th scope="col">Day</th><th scope="col">Task</th><th scope="col">Start Date</th><th scope="col">Completion Date</th><th scope="col">Reference Material</th></tr></thead>
+<tbody>
+<tr><td>5</td><td>- Read the function dimension and alarm evaluation window.<br>&emsp;+ Match the failure time to the correct demo function.</td><td>05/11/2026</td><td>05/11/2026</td><td><a href="https://docs.aws.amazon.com/lambda/latest/dg/monitoring-metrics-types.html">Lambda metrics</a></td></tr>
+<tr><td>6</td><td>- Follow a matching rule whose target cannot receive the event.<br>&emsp;+ Locate the error code and target details in the configured dead-letter queue.</td><td>06/11/2026</td><td>06/11/2026</td><td><a href="https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-rule-dlq.html">EventBridge DLQ</a></td></tr>
+<tr><td>2</td><td>- Consider two workers reading one incident ID.<br>&emsp;+ Find the write condition that lets a single worker hold a time-limited lease.</td><td>09/11/2026</td><td>09/11/2026</td><td><a href="https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Expressions.ConditionExpressions.html">DynamoDB condition expressions</a></td></tr>
+<tr><td>3</td><td>- Examine a handler exception after Lambda accepts an event.<br>&emsp;+ Compare a Lambda retry with an EventBridge delivery retry.</td><td>10/11/2026</td><td>10/11/2026</td><td><a href="https://docs.aws.amazon.com/lambda/latest/dg/invocation-async-error-handling.html">Lambda asynchronous retries</a></td></tr>
+<tr><td>4</td><td>- Order the checks that precede a replay.<br>&emsp;+ Compare the DynamoDB record, GitHub branch and open PRs for that incident.</td><td>11/11/2026</td><td>11/11/2026</td><td><a href="https://docs.github.com/en/rest/pulls/pulls">GitHub Pull Requests API</a></td></tr>
+</tbody>
+</table>
 </div>
 
-## Week 6 Achievements
+### Week 6 Achievements
 
-I learned to ask whether Lambda accepted the event before looking for a Python exception. I also learned why a retry must consult the incident record. An earlier attempt may have reached GitHub even if the caller never received the response.
+- My first question about a missing PR is whether Lambda accepted the event.
+- That answer guides me to the EventBridge dead-letter queue or the Lambda execution logs.
 
-[← Worklog overview](../) · [← Week 5](../1.5-Week5/) · [Week 7 →](../1.7-Week7/)
+### References
+
+- [Lambda metrics](https://docs.aws.amazon.com/lambda/latest/dg/monitoring-metrics-types.html)
+- [EventBridge DLQ](https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-rule-dlq.html)
+- [DynamoDB condition expressions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Expressions.ConditionExpressions.html)
+- [Lambda asynchronous retries](https://docs.aws.amazon.com/lambda/latest/dg/invocation-async-error-handling.html)
+- [GitHub Pull Requests API](https://docs.github.com/en/rest/pulls/pulls)

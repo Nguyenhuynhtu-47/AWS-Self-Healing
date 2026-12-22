@@ -5,39 +5,37 @@ weight: 7
 chapter: false
 pre: " <b> 1.7. </b> "
 ---
-**Reporting period:** 12 Nov 2026 – 18 Nov 2026  
-**Progress status:** `Learning focus — Preparing Terraform state and permissions`
+# Week 7: Terraform state and permissions by component (12/11/2026 – 18/11/2026)
 
-## Week 7 Objectives
+### Week 7 Objectives
 
-I focused on the prerequisites for a repeatable deployment. I wanted to know where Terraform keeps its record of resources and how to recognize a plan aimed at the wrong environment.
+- Separate state storage from application infrastructure.
+- Recognize a backend mismatch.
+- Match permissions to runtime actions.
 
-## Tasks to be carried out this week
-
-### Daily Worklog
+### Tasks to be carried out this week
 
 <div class="worklog-table">
-
-**Note:** Daily entries group my learning topics retrospectively within the internship calendar. The reports describe team results. Week 12 retains the planned activities from the last available update.
-
-<table><thead><tr>
-<th scope="col">Day</th>
-<th scope="col">Task</th>
-<th scope="col">Start Date</th>
-<th scope="col">Completion Date</th>
-<th scope="col">Reference Material</th>
-</tr></thead><tbody>
-<tr><td>Day 2</td><td>Read the bootstrap directory separately from the application configuration. Identify the resources intended to hold state and explain why their lifetime can extend beyond a single workshop run.</td><td>12/11/2026</td><td>12/11/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/tree/main/terraform/bootstrap/">Bootstrap</a></td></tr>
-<tr><td>Day 3</td><td>Review the backend location, state key, versioning and locking arrangements. Compare the risks of two people writing simultaneously with those of selecting the wrong state file.</td><td>13/11/2026</td><td>13/11/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/workshop/deployment.md">Deployment</a></td></tr>
-<tr><td>Day 4</td><td>Group permissions by actor. Compare what the deployment identity needs to create resources with what the Orchestrator needs to read evidence and coordinate an incident.</td><td>16/11/2026</td><td>16/11/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/tree/main/terraform/">Terraform</a></td></tr>
-<tr><td>Day 5</td><td>Trace Terraform references among functions, IAM roles, alarms, rules, queues and the coordination table. Mark which resources require an identifier from another resource before configuration can finish.</td><td>17/11/2026</td><td>17/11/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/tree/main/terraform/">Terraform</a></td></tr>
-<tr><td>Day 6</td><td>Review the target account, Region, expected spending and cleanup owner. Identify unexpected replacements or deletions that would require pausing the deployment review.</td><td>18/11/2026</td><td>18/11/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/docs/planning/aws-deployment-readiness.md">Readiness</a></td></tr>
-</tbody></table>
-
+<table>
+<thead><tr><th scope="col">Day</th><th scope="col">Task</th><th scope="col">Start Date</th><th scope="col">Completion Date</th><th scope="col">Reference Material</th></tr></thead>
+<tbody>
+<tr><td>5</td><td>- Read the bootstrap and application configurations separately.<br>&emsp;+ Locate the bucket, object key and Region used by the S3 backend.</td><td>12/11/2026</td><td>12/11/2026</td><td><a href="https://developer.hashicorp.com/terraform/language/backend/s3">Terraform S3 backend</a></td></tr>
+<tr><td>6</td><td>- Compare concurrent writes with accidental overwrites.<br>&emsp;+ Study use_lockfile and how S3 object versions support recovery.</td><td>13/11/2026</td><td>13/11/2026</td><td><a href="https://developer.hashicorp.com/terraform/language/backend/s3">Terraform S3 backend</a></td></tr>
+<tr><td>2</td><td>- Follow a parameter path to the component that needs GitHub credentials.<br>&emsp;+ Distinguish the parameter name from its protected SecureString value.</td><td>16/11/2026</td><td>16/11/2026</td><td><a href="https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-parameter-store.html">SSM Parameter Store</a></td></tr>
+<tr><td>3</td><td>- Group permissions by deployer, demo function and Orchestrator.<br>&emsp;+ Map log reads, parameter access and state writes to the appropriate roles.</td><td>17/11/2026</td><td>17/11/2026</td><td><a href="https://docs.aws.amazon.com/lambda/latest/dg/lambda-intro-execution-role.html">Lambda execution roles</a></td></tr>
+<tr><td>4</td><td>- Examine a plan that proposes recreating existing resources.<br>&emsp;+ Check the account, Region and state key before considering an apply.</td><td>18/11/2026</td><td>18/11/2026</td><td><a href="https://developer.hashicorp.com/terraform/cli/commands/plan">Terraform plan</a></td></tr>
+</tbody>
+</table>
 </div>
 
-## Week 7 Achievements
+### Week 7 Achievements
 
-I now understand why the backend location belongs on the same checklist as the account and Region. A plan suggesting that every existing resource needs to be created again would prompt me to check the selected state before proceeding.
+- I can explain the different purposes of locking and versioning.
+- I can explain why infrastructure deployment permissions exceed the demo function’s needs.
 
-[← Worklog overview](../) · [← Week 6](../1.6-Week6/) · [Week 8 →](../1.8-Week8/)
+### References
+
+- [Terraform S3 backend](https://developer.hashicorp.com/terraform/language/backend/s3)
+- [SSM Parameter Store](https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-parameter-store.html)
+- [Lambda execution roles](https://docs.aws.amazon.com/lambda/latest/dg/lambda-intro-execution-role.html)
+- [Terraform plan](https://developer.hashicorp.com/terraform/cli/commands/plan)

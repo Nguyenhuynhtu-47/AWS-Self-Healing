@@ -17,7 +17,7 @@ AWS Self-Healing is an event-driven serverless project on AWS (`us-east-1`). It 
 
 <div class="student-profile">
   <div class="student-profile-fields">
-    <p><strong>Full Name:</strong> HuynhTu</p>
+    <p><strong>Full Name:</strong> Nguyen Huynh Tu</p>
     <p><strong>Phone Number:</strong> 0706050900</p>
     <p><strong>Email:</strong> 23110361@student.hcmute.edu.vn</p>
     <p><strong>University:</strong> Ho Chi Minh City University of Technology and Education (HCMUTE)</p>
@@ -26,7 +26,7 @@ AWS Self-Healing is an event-driven serverless project on AWS (`us-east-1`). It 
     <p><strong>Internship Position:</strong> Workforce Bootcamp - First Cloud AI Journey</p>
     <p><strong>Internship Duration:</strong> 01 October 2026 – 20 December 2026</p>
   </div>
-  <img class="student-profile-photo" src="/images/HuynhTu.png" alt="Profile photo of HuynhTu" loading="lazy">
+  <img class="student-profile-photo" src="/images/HuynhTu.png" alt="Profile photo of Nguyen Huynh Tu" loading="lazy">
 </div>
 
 ### Report Content

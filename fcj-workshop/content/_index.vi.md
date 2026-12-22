@@ -17,7 +17,7 @@ AWS Self-Healing là dự án serverless hướng sự kiện trên AWS (`us-eas
 
 <div class="student-profile">
   <div class="student-profile-fields">
-    <p><strong>Họ và tên:</strong> HuynhTu</p>
+    <p><strong>Họ và tên:</strong> Nguyễn Huỳnh Tự</p>
     <p><strong>Số điện thoại:</strong> 0706050900</p>
     <p><strong>Email:</strong> 23110361@student.hcmute.edu.vn</p>
     <p><strong>Trường:</strong> Trường Đại học Sư phạm Kỹ thuật Thành phố Hồ Chí Minh (HCMUTE)</p>
@@ -26,7 +26,7 @@ AWS Self-Healing là dự án serverless hướng sự kiện trên AWS (`us-eas
     <p><strong>Vị trí thực tập:</strong> Workforce Bootcamp - First Cloud AI Journey</p>
     <p><strong>Thời gian thực tập:</strong> 01/10/2026 – 20/12/2026</p>
   </div>
-  <img class="student-profile-photo" src="/images/HuynhTu.png" alt="Ảnh chân dung HuynhTu" loading="lazy">
+  <img class="student-profile-photo" src="/images/HuynhTu.png" alt="Ảnh chân dung Nguyễn Huỳnh Tự" loading="lazy">
 </div>
 
 ### Nội dung báo cáo

@@ -5,39 +5,36 @@ weight: 9
 chapter: false
 pre: " <b> 1.9. </b> "
 ---
-**Kỳ báo cáo:** 26/11/2026 – 02/12/2026  
-**Trạng thái tiến độ:** `Trọng tâm học tập — Kiểm thử lỗi và xử lý phản hồi GitHub chưa rõ kết quả`
+# Tuần 9: Xử lý yêu cầu tạo PR bị hết thời gian chờ (26/11/2026 – 02/12/2026)
 
-## Mục tiêu Tuần 9
+### Mục tiêu Tuần 9
 
-Tôi tập trung vào các tình huống gửi lại yêu cầu có thể tạo ra thay đổi thứ hai. Ví dụ chính là kết nối bị timeout ngay sau khi gửi yêu cầu tạo pull request lên GitHub.
+- Phân biệt lỗi đầu vào với lỗi phản hồi.
+- Xác định khi nào có nguy cơ tạo PR trùng.
+- Đánh giá giới hạn của kiểm thử mô phỏng.
 
-## Công việc cần thực hiện trong tuần
-
-### Nhật ký công việc hằng ngày
+### Công việc cần thực hiện trong tuần
 
 <div class="worklog-table">
-
-**Ghi chú:** Các mục hằng ngày sắp xếp hồi cứu chủ đề tôi học theo lịch thực tập. Báo cáo mô tả kết quả của nhóm. Tuần 12 giữ lại các hoạt động dự kiến từ bản cập nhật gần nhất.
-
-<table><thead><tr>
-<th scope="col">Ngày</th>
-<th scope="col">Công việc</th>
-<th scope="col">Ngày bắt đầu</th>
-<th scope="col">Ngày hoàn tất</th>
-<th scope="col">Tài liệu tham khảo</th>
-</tr></thead><tbody>
-<tr><td>Ngày 2</td><td>So sánh đầu vào không hợp lệ như thiếu event detail, source bất thường và alarm không liên quan. Xác định điểm cần dừng và các lời gọi phía sau không nên xảy ra.</td><td>26/11/2026</td><td>26/11/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/tree/main/tests/">Offline tests</a></td></tr>
-<tr><td>Ngày 3</td><td>Đọc các bài kiểm tra vòng đời pull request. Theo dõi cách lần xử lý sau tìm thấy proposal đã có và so sánh với sự cố chưa có proposal tương ứng.</td><td>27/11/2026</td><td>27/11/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/tests/test_pr_lifecycle_recovery.py">PR lifecycle</a></td></tr>
-<tr><td>Ngày 4</td><td>Xem xét tình huống GitHub timeout. Kiểm tra branch, pull request hiện có và coordination record trước khi chọn retry, chờ hoặc nhờ maintainer điều tra.</td><td>30/11/2026</td><td>30/11/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/docs/troubleshooting.md">Troubleshooting</a></td></tr>
-<tr><td>Ngày 5</td><td>So sánh assertion Terraform với các kiểm tra cần môi trường đã triển khai. Dùng rule target và quyền gọi làm ví dụ về cấu hình chưa đủ để xác nhận phân phối event.</td><td>01/12/2026</td><td>01/12/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/tests/test_infrastructure_contract.py">Infrastructure tests</a></td></tr>
-<tr><td>Ngày 6</td><td>Chuẩn bị câu hỏi cho buổi trình diễn trực tiếp. Xác định cách liên kết alarm đầu tiên với một lần gọi cụ thể, nhận biết phân phối lặp và đếm số proposal được tạo.</td><td>02/12/2026</td><td>02/12/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/docs/reports/phase-m-o-completion-report.md">Phase M/O</a></td></tr>
-</tbody></table>
-
+<table>
+<thead><tr><th scope="col">Thứ</th><th scope="col">Công việc</th><th scope="col">Ngày bắt đầu</th><th scope="col">Ngày hoàn tất</th><th scope="col">Tài liệu tham khảo</th></tr></thead>
+<tbody>
+<tr><td>5</td><td>- So sánh ba đầu vào gồm thiếu detail, sai nguồn và sai tên cảnh báo.<br>&emsp;+ Ghi điểm dự kiến dừng và những lời gọi bên ngoài cần bỏ qua.</td><td>26/11/2026</td><td>26/11/2026</td><td><a href="https://docs.aws.amazon.com/lambda/latest/dg/testing-guide.html">Testing Lambda functions</a></td></tr>
+<tr><td>6</td><td>- Đọc ca kiểm thử khôi phục khi nhánh sửa đã tồn tại.<br>&emsp;+ Kiểm tra cách phân biệt nhánh chưa có PR với nhánh đã gửi yêu cầu duyệt.</td><td>27/11/2026</td><td>27/11/2026</td><td><a href="https://docs.github.com/en/rest/pulls/pulls">GitHub Pull Requests API</a></td></tr>
+<tr><td>2</td><td>- Phân tích tình huống GitHub nhận yêu cầu nhưng phản hồi về quá chậm.<br>&emsp;+ Tìm PR theo nhánh nguồn và nhánh đích trước khi đề xuất gửi lại.</td><td>30/11/2026</td><td>30/11/2026</td><td><a href="https://docs.github.com/en/rest/pulls/pulls">GitHub Pull Requests API</a></td></tr>
+<tr><td>3</td><td>- Đối chiếu kiểm thử cấu hình đích với việc giao sự kiện thật.<br>&emsp;+ Chỉ ra những vấn đề về quyền hoặc kết nối mà dữ liệu mô phỏng có thể bỏ sót.</td><td>01/12/2026</td><td>01/12/2026</td><td><a href="https://docs.aws.amazon.com/lambda/latest/dg/testing-guide.html">Testing Lambda functions</a></td></tr>
+<tr><td>4</td><td>- Soạn ba câu hỏi cho người xem demo.<br>&emsp;+ Sự cố nào tạo PR, có bao nhiêu đề xuất cùng nguồn và ai được quyền duyệt?</td><td>02/12/2026</td><td>02/12/2026</td><td><a href="https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/about-pull-request-reviews">GitHub PR reviews</a></td></tr>
+</tbody>
+</table>
 </div>
 
-## Kết quả Tuần 9
+### Kết quả Tuần 9
 
-Timeout khiến kết quả của thao tác ghi chưa rõ ràng. Tôi học cách tìm branch hoặc pull request đã tồn tại trước khi đề xuất retry. Đây trở thành điểm chính trong checklist đánh giá buổi trình diễn.
+- Tôi nhận ra rằng hết thời gian chờ chưa cho biết thao tác ghi thành công hay thất bại.
+- Nếu tìm thấy PR phù hợp, tôi sẽ đối chiếu nội dung và trạng thái trước khi cân nhắc tạo thêm PR.
 
-[← Tổng quan Worklog](../) · [← Tuần 8](../1.8-Week8/) · [Tuần 10 →](../1.10-Week10/)
+### Tài liệu tham khảo
+
+- [Testing Lambda functions](https://docs.aws.amazon.com/lambda/latest/dg/testing-guide.html)
+- [GitHub Pull Requests API](https://docs.github.com/en/rest/pulls/pulls)
+- [GitHub PR reviews](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/about-pull-request-reviews)

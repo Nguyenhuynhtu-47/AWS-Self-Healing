@@ -14,7 +14,7 @@ pre: " <b> 7. </b> "
 | **2. Sự hỗ trợ từ Mentor / Team Admin** | Tôi học hiệu quả hơn khi mục tiêu, mốc review và evidence cần có được nêu rõ. Các buổi trao đổi ngắn, đều đặn về kiến trúc và tiến độ sẽ giúp tôi phát hiện thiếu sót sớm và đặt câu hỏi tập trung hơn. |
 | **3. Mức độ liên quan của công việc với chuyên ngành** | Là sinh viên Kỹ thuật phần mềm, tôi thấy dự án phù hợp với chuyên ngành. Dự án kết nối yêu cầu và kiến trúc với Python, Terraform, tích hợp API, validation, kiểm thử, kiểm soát bảo mật và viết tài liệu kỹ thuật. |
 | **4. Cơ hội học tập và phát triển kỹ năng** | Tôi học cách Lambda, CloudWatch, EventBridge, IAM, Terraform state và Amazon Bedrock phối hợp trong hệ thống event-driven. Dự án cũng giúp tôi tách kết quả test offline, evidence triển khai và hành vi live. |
-| **5. Văn hóa công ty và tinh thần đội nhóm** | Sự kiện cộng đồng và công việc dự án cho tôi thấy giá trị của việc chia sẻ kiến thức kỹ thuật và thảo luận quyết định thiết kế. Tôi muốn có thêm cơ hội trình bày tiến độ và học hỏi từ bạn học trong các buổi review. |
+| **5. Văn hóa công ty và tinh thần đội nhóm** | Công việc dự án cho tôi thấy giá trị của việc chia sẻ kiến thức kỹ thuật và thảo luận quyết định thiết kế. Tôi muốn có thêm cơ hội trình bày tiến độ và học hỏi từ bạn học trong các buổi review. |
 | **6. Chính sách / quyền lợi thực tập** | Tôi học cách lập kế hoạch theo phạm vi công việc, quyền truy cập và giới hạn chi phí khi dùng tài nguyên cloud. Một hướng dẫn ngắn về deliverable, mốc review và quy tắc sử dụng account sẽ giúp sinh viên chuẩn bị tốt ngay từ đầu. |
 
 ## Câu hỏi bổ sung

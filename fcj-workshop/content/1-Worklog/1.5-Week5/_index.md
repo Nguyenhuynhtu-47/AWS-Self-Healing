@@ -5,39 +5,38 @@ weight: 5
 chapter: false
 pre: " <b> 1.5. </b> "
 ---
-**Reporting period:** 29 Oct 2026 – 04 Nov 2026  
-**Progress status:** `Learning focus — Reading the Python workflow`
+# Week 5: Following the Python Orchestrator from event to proposal (29/10/2026 – 04/11/2026)
 
-## Week 5 Objectives
+### Week 5 Objectives
 
-My goal was to understand the Python code well enough to predict which component would run next for a valid event and where an invalid one should stop.
+- Trace data across modules.
+- Locate stopping points for incomplete input.
+- Read tests for Bedrock responses.
 
-## Tasks to be carried out this week
-
-### Daily Worklog
+### Tasks to be carried out this week
 
 <div class="worklog-table">
-
-**Note:** Daily entries group my learning topics retrospectively within the internship calendar. The reports describe team results. Week 12 retains the planned activities from the last available update.
-
-<table><thead><tr>
-<th scope="col">Day</th>
-<th scope="col">Task</th>
-<th scope="col">Start Date</th>
-<th scope="col">Completion Date</th>
-<th scope="col">Reference Material</th>
-</tr></thead><tbody>
-<tr><td>Day 2</td><td>Follow the demo handler with two example inputs, keeping the event identical and varying only the required configuration. Identify the first point where the outcomes should differ.</td><td>29/10/2026</td><td>29/10/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/lambda/demo/handler.py">Demo handler</a></td></tr>
-<tr><td>Day 3</td><td>Trace the Orchestrator entry point. Compare an expected alarm event with one missing its detail section and identify which checks should precede any external calls.</td><td>30/10/2026</td><td>30/10/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/lambda/orchestrator/handler.py">Orchestrator</a></td></tr>
-<tr><td>Day 4</td><td>Follow one incident through coordination, evidence collection, Bedrock and proposal preparation. Note which results come from AWS and which decisions the Python code makes locally.</td><td>02/11/2026</td><td>02/11/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/lambda/orchestrator/handler.py">Orchestrator</a></td></tr>
-<tr><td>Day 5</td><td>Read a pipeline test from setup to assertion. Identify the simulated service responses and look for assertions that a rejected input cannot trigger a GitHub write.</td><td>03/11/2026</td><td>03/11/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/blob/main/tests/test_pipeline.py">Pipeline tests</a></td></tr>
-<tr><td>Day 6</td><td>Match the requirements from Week 4 to the available tests. Separate the behavior a fake client can demonstrate from questions about deployed roles and actual event delivery.</td><td>04/11/2026</td><td>04/11/2026</td><td><a href="https://github.com/Nguyenhuynhtu-47/AWS-Self-Healing/tree/main/tests/">Offline tests</a></td></tr>
-</tbody></table>
-
+<table>
+<thead><tr><th scope="col">Day</th><th scope="col">Task</th><th scope="col">Start Date</th><th scope="col">Completion Date</th><th scope="col">Reference Material</th></tr></thead>
+<tbody>
+<tr><td>5</td><td>- Compare the inputs and expected results of the demo and orchestration functions.<br>&emsp;+ Locate the original failure and the start of incident analysis.</td><td>29/10/2026</td><td>29/10/2026</td><td><a href="https://docs.aws.amazon.com/lambda/latest/dg/configuration-envvars.html">Lambda environment variables</a></td></tr>
+<tr><td>6</td><td>- Read the handler with a complete event and one missing detail.<br>&emsp;+ Identify the checks that should precede a log query.</td><td>30/10/2026</td><td>30/10/2026</td><td><a href="https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-event-patterns.html">EventBridge event patterns</a></td></tr>
+<tr><td>2</td><td>- Choose a log window around the alarm transition.<br>&emsp;+ Consider how to cap the line count while retaining the relevant exception.</td><td>02/11/2026</td><td>02/11/2026</td><td><a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/WhatIsCloudWatchLogs.html">CloudWatch Logs</a></td></tr>
+<tr><td>3</td><td>- Separate explanation, evidence, patch and test instructions in a JSON example.<br>&emsp;+ Consider valid JSON that omits the target file.</td><td>03/11/2026</td><td>03/11/2026</td><td><a href="https://docs.aws.amazon.com/bedrock/latest/userguide/conversation-inference.html">Bedrock Converse API</a></td></tr>
+<tr><td>4</td><td>- Read a pipeline test with a simulated response.<br>&emsp;+ Look for an assertion that a rejected patch causes no GitHub write.</td><td>04/11/2026</td><td>04/11/2026</td><td><a href="https://docs.aws.amazon.com/lambda/latest/dg/testing-guide.html">Testing Lambda functions</a></td></tr>
+</tbody>
+</table>
 </div>
 
-## Week 5 Achievements
+### Week 5 Achievements
 
-I found it easier to read the handler by following the data passed between modules. For rejected events, the most informative check is often which external calls were skipped. This gave me a concrete way to read the coordination tests in the following week.
+- I can work backwards from a missing PR to input checks or model validation.
+- I understand why a test should also verify which service calls were skipped.
 
-[← Worklog overview](../) · [← Week 4](../1.4-Week4/) · [Week 6 →](../1.6-Week6/)
+### References
+
+- [Lambda environment variables](https://docs.aws.amazon.com/lambda/latest/dg/configuration-envvars.html)
+- [EventBridge event patterns](https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-event-patterns.html)
+- [CloudWatch Logs](https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/WhatIsCloudWatchLogs.html)
+- [Bedrock Converse API](https://docs.aws.amazon.com/bedrock/latest/userguide/conversation-inference.html)
+- [Testing Lambda functions](https://docs.aws.amazon.com/lambda/latest/dg/testing-guide.html)
